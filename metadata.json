@@ -1,0 +1,8 @@
+{
+  "name": "MindPath",
+  "description": "Personal self-paced adaptive study platform with Knowledge Component mastery tracking, interactive lessons, spaced-repetition flashcards, exam prep planner, and source-grounded AI tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

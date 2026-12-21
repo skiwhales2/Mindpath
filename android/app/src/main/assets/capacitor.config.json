@@ -1,0 +1,25 @@
+{
+	"appId": "com.mindpath.study",
+	"appName": "MindPath",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"backgroundColor": "#FAF8F4",
+		"allowMixedContent": false
+	},
+	"plugins": {
+		"SplashScreen": {
+			"backgroundColor": "#257A64",
+			"launchShowDuration": 1500,
+			"launchAutoHide": false,
+			"androidScaleType": "CENTER_INSIDE",
+			"showSpinner": false
+		},
+		"StatusBar": {
+			"style": "LIGHT",
+			"backgroundColor": "#FAF8F4"
+		}
+	}
+}

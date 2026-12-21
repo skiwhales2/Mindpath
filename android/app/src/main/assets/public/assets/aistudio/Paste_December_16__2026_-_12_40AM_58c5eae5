@@ -1,0 +1,3273 @@
+# **Product research & PRD: Building a next-generation AI study platform**
+
+COMPETITIVE PRODUCT RESEARCH · PRODUCT STRATEGY · SOFTWARE REQUIREMENTS · 16 DECEMBER 2026
+
+The goal should not be to build another AI chatbot with flashcards attached. It should be to build a complete learning environment that takes a student from **not understanding a subject to genuinely mastering it**, while making the process structured, engaging, measurable and significantly easier.
+
+I've identified three different product philosophies in these competitors:
+
+- **Sizzle:** Understand how a student learns, break subjects into individual skills, and adapt practice to their weaknesses.
+- **Studley AI:** Turn practically any learning material into multiple useful study formats.
+- **Morso:** Turn a learning goal into a structured course, then use short lessons, quizzes and progression to establish a learning habit.
+
+My recommendation is to combine these philosophies rather than simply reproduce their feature lists.
+
+One important research distinction: Sizzle's website currently announces that the CampusLearn app (formerly Sizzle) is winding down, with a September 1, 2026 date. That makes its learning methodology particularly interesting to study, but its current product availability should not be confused with Studley's or Morso's.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://web.szl.ai\&sz=32)
+
+Learn anything+1
+
+
+
+## **1. Research methodology and competitor analysis**
+
+I treated this as product intelligence rather than a simple feature comparison. I examined:
+
+- Official product websites and feature descriptions.
+- Product onboarding and learning workflows as described by the companies.
+- Pricing and free-versus-paid restrictions.
+- Mobile app listings and customer feedback.
+- Product positioning and differentiation.
+- Published explanations of the underlying learning methodologies.
+- Technical and AI-generation approaches disclosed by the companies.
+- Strategic strengths, weaknesses and opportunities for a new entrant.
+
+A limitation worth making explicit: I can inspect public product information, demonstrations, documentation and reviews, but I cannot claim to have personally tested every authenticated screen or undocumented interaction in these applications.
+
+### **1.1 Sizzle AI — the learning-science approach**
+
+[Sizzle - Learn Anything, Learning AI App -       AI Companion](https://images.openai.com/static-rsc-4/wzr4nY95IieqQ5zTMQGdu6i9lU_2ny1YpCC2JTTxjMJhqFB70BQHBZY4dKumfMYOaSQt2WsFoIpg5zw9Zy0PAPZgnmgL0fv-K0qYhRSSgw88EvULbhHWsSRe3S1CiGlP-O1OZPC4A4r6881YxHKCqjrUBOasBUvSWr7_n2ImYQE?purpose=inline)
+
+**Sizzle AI**
+
+Formerly Sizzle; subsequently CampusLearn
+
+[Official website](https://web.szl.ai/?utm_source=chatgpt.com) · [Engineering and product philosophy](https://forever21.campus.edu/blog/ai-at-campus/from-sizzle-ai-to-campus?utm_source=chatgpt.com)
+
+**The fundamental idea**
+
+Sizzle doesn't primarily think about studying as reading documents, making flashcards or answering random questions.
+
+It thinks about studying as acquiring individual units of knowledge.
+
+Consider a student learning quadratic equations.
+
+A conventional study application might create:
+
+- A summary of quadratic equations.
+- Ten flashcards.
+- A multiple-choice quiz.
+
+Sizzle takes a different approach. It breaks the subject into smaller Knowledge Components (KCs):
+
+1. Recognising a quadratic equation.
+2. Identifying its coefficients.
+3. Understanding the quadratic formula.
+4. Substituting values into the formula.
+5. Calculating the discriminant.
+6. Interpreting the roots.
+7. Applying the formula to word problems.
+
+Each component represents something the student needs to understand or perform.
+
+The platform can then evaluate each component separately instead of assigning one broad score to the entire subject.
+
+This is arguably the most important idea to take from Sizzle.
+
+**A. The Deconstructor**
+
+[Download and run Sizzle - Learn Anything on PC & Mac (Emulator)](https://images.openai.com/static-rsc-4/UsRyGJlrQKxzumQRt2rg4zRWaQINE8pZXZZ3PcUJgQw_ObLu-d0hU2Te1oGiNLUVlNCI0Zr8B7uwsSVOKg-qftD6rOj6dTGqaaLiWRWeSHSG6vPML-WiG4h4_PCHU01_pYDh_zuvWHDsql4R31Enrzv2xgi3YTy4TGA9HgVEKVg?purpose=inline)
+
+[bluestacks.com](https://www.bluestacks.com/apps/education/sizzle-learn-anything-on-pc.html?utm_source=chatgpt.com)
+
+Sizzle's disclosed architecture starts with a document-processing pipeline.
+
+The student provides:
+
+- A PDF.
+- Lecture slides.
+- A textbook chapter.
+- A video or its transcript.
+- A topic.
+
+The system then:
+
+1. Extracts and processes the material.
+2. Splits it into manageable chunks.
+3. Identifies individual Knowledge Components.
+4. Determines relationships between those components.
+5. Organises the components into a curriculum graph.
+6. Generates a course based on that graph.
+
+Its team describes using multiple LLMs and parallel document processing to build the curriculum graph in under 30 seconds.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://forever21.campus.edu\&sz=32)
+
+Campus.edu+1
+
+
+
+The interesting detail is the curriculum graph.
+
+Rather than treating a course as a flat list of chapters, the platform can represent dependencies.
+
+For example:
+
+**Example: Understanding electrical circuits**
+
+**Basic electrical quantities**
+
+Voltage · Current · Resistance
+
+**Ohm's Law**
+
+V = IR
+
+**Series and parallel circuits**
+
+**Circuit analysis**
+
+Apply multiple concepts together
+
+Illustrative curriculum dependency graph, not a reproduction of Sizzle's interface.
+
+This means the application can identify prerequisite weaknesses.
+
+If a student cannot solve a parallel-circuit problem, the problem might not be parallel circuits themselves. The student might not understand reciprocal calculations or equivalent resistance.
+
+A good study application should identify that distinction.
+
+**B. The Content Factory**
+
+Sizzle disclosed seven exercise formats:
+
+[Quizlet 101 | Quizlet](https://images.openai.com/static-rsc-4/mXQxA3HyscghYPzksfmT2ojoY4svstxL2cmd3flKMwL4jXmTl7iq-kHhYIFU8ctyuWDpVD-FbVBHMzv7w4bfmKr7u_3R8EqxaRuo_fhcn8yduczfUTUmLDOa4jh1KYGO_svxF9Ikt1thDMZyhuGdwQBhXEYOmL2zzlQYEcvkRzU?purpose=inline)
+
+**1. Multiple choice**
+
+Test recognition and discrimination between correct and incorrect answers.
+
+[קורס אמירנט אונליין של אבי יולזרי](https://images.openai.com/static-rsc-4/z3HocL8Yv2_DmE_KnUesnEJvtc69dK5di5SnJ2z2d99qhymNBIPvT4LwI2jcCtkqXXmO3GG_lllrSeBPBjn4n1L_voqw3JYrtxXulRgtMHVo-vmpjP2IVZ0dwZ160Zs8HMHQsABhY2l7lxfKPt3vQDAnVDUDJKYweTcAiIYfTeU?purpose=inline)
+
+**2. Image-supported exercises**
+
+Use diagrams and images to reinforce visual concepts.
+
+[Cell Division: Mitosis – Understanding How Cells Reproduce - Reading Passage with Quiz for Teachers, Parents & Homeschoolers | Interactive + Printable](https://images.openai.com/static-rsc-4/NZsQg4c_UXR7wDBgbmSLVHHtRwhW2_MmOB0r56CcsftX65rEcgJX4ZQLXar_A-t0ICQxl3Mpk7B6HlAENWTLU3VNfJlk3yHMcep-VUbJyk4WLKL7XSWjjgcX7KAU7-Ql4d2FvVIuSHO_rh0_ws1lgYPalWOKe1kuwI5bkK1sT8c?purpose=inline)
+
+**3. Lessons**
+
+Provide scaffolding before students attempt more difficult questions.
+
+[Fill in the Blanks](https://images.openai.com/static-rsc-4/8bLem1Zc_VFl1zV18YKmn91dBbV8DywzUYwYWI2aM4btDb4SbXG4-aBi_ZtTfDJz0Ng-R7tw6gV9P5tCKOZLA9Nynyjtt2CjdQdCPs3JegcpxCHsxiSK-PynUedd4PYkYnn2H6sywq4egtJsrln_T1naYIN7j9HYxxejf5jYR04?purpose=inline)
+
+**4. Fill in the blanks**
+
+Require the student to recall missing information.
+
+[Flag Match: Match countries with their flags | Product Hunt](https://images.openai.com/static-rsc-4/v-ZZvVduc-Nujlj7Hb_5Jbiai1iEPw-OZ0UYRiLw0xaNOv6ec8Mbc9O4MHETkWv5x2H_u8_bWv9MBWCitKZvkvmJ7fD-wU5TSIIkKJdEhPjMPvRs9wkUSMdjdRG7J5hnGb4bTNxqWYrAZXZCHfGPpWr6GnlAFAYViZf0yOZTZzw?purpose=inline)
+
+**5. Matching**
+
+Test relationships between terms, definitions, processes and concepts.
+
+[Grade 6 Grammar | Night Zookeeper](https://images.openai.com/static-rsc-4/dt0XHWJiGJXgTz6anQoRY-zYlTgmkfyCucj7suolRD6kaJMmlvxK-PN3bOAJBFZLT_jItI-JtM9j2VDbw1Gs4nOD7uqhtHE0BADtlxoXq2makWqUxZRVG5FXMYyJMW6qbyOT69PllrnetVMJ3ZNBSN4JK2ux-f8OT7Pf-7GvhYk?purpose=inline)
+
+**6. Highlight the mistake**
+
+Identify errors in explanations, calculations or processes.
+
+[Solara with Class Companion | Panorama Education](https://images.openai.com/static-rsc-4/W1D5ilK0nxJsELjPB4HFC5fogFklN4z3knlQJLboUq8jUfsW8e5qU2VOmFnHQQL1uId4iu3h5U-4Pu8QnTngddkURQrHEP_G7WChkaQ1IHjV8rxTpXuzv1aWx7On83bOm0ZGSgBNVFVS0GM8ADosl6PifQXJi9zrj2e2HNWEVC0?purpose=inline)
+
+**7. Explain it**
+
+Students construct their own explanations rather than selecting supplied answers.
+
+The important thing is not simply having seven question formats.
+
+It is using different formats to test different kinds of understanding.
+
+Sizzle explicitly connects this approach to the ICAP learning framework: Passive, Active, Constructive and Interactive learning.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://forever21.campus.edu\&sz=32)
+
+Campus.edu+1
+
+
+
+**C. AI judging AI — an especially important feature**
+
+This is one of the strongest technical ideas in Sizzle's disclosed system.
+
+An AI model generates a question. Another AI model evaluates that question.
+
+Sizzle describes a multi-stage quality-control system using a Panel of LLMs (PoLL).
+
+The evaluators assess:
+
+- Factual accuracy.
+- Relevance to the learning material.
+- Structural integrity.
+- Whether the exercise is actually testing the intended knowledge component.
+
+The company reports that its evaluation system achieved over 95% accuracy against human AP teacher assessments and rejected approximately 36% of generated exercises. These are company-reported results, not independently established guarantees for a new implementation.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://forever21.campus.edu\&sz=32)
+
+Campus.edu
+
+
+
+**Why this matters**
+
+A study application that generates hundreds of questions is not necessarily useful.
+
+It could generate hundreds of incorrect questions.
+
+Your product should prioritise the quality of its learning material over the quantity of generated material.
+
+**D. The Feed Composer**
+
+This is probably Sizzle's most sophisticated product concept.
+
+Rather than simply allowing students to choose their next exercise, the application decides what they should practise next.
+
+Sizzle describes prioritising:
+
+- Knowledge components with insufficient practice.
+- Concepts that need additional reinforcement.
+- Semantically diverse exercises to avoid repetitive practice.
+- Components based on the learner's previous performance.
+
+Its team also reports analysing more than one million practice attempts to inform this approach.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://forever21.campus.edu\&sz=32)
+
+Campus.edu
+
+
+
+The distinction is important:
+
+A conventional quiz system asks:
+
+*What question should I give this student?*
+
+Sizzle's approach asks:
+
+*What knowledge component should this student practise next, and which exercise will help?*
+
+That is the system I would borrow almost directly at the conceptual level.
+
+**E. Additional product discoveries**
+
+Historical CampusLearn release notes also mention:
+
+- Skill Overview, showing the Knowledge Components behind a skill.
+- Question history for each skill.
+- Explain It through typed or spoken answers.
+- Printable course cheat sheets.
+- Editable course outlines.
+- Personalised onboarding.
+- Course-building progress explanations.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://apps.apple.com\&sz=32)
+
+  App Store
+
+
+
+These are valuable details because they reveal how Sizzle moved from an AI question-answering application toward a complete learning environment.
+
+**F. The business lesson**
+
+Sizzle's transition is equally important to study.
+
+In March 2026, Campus disclosed that it had acquired Sizzle. Its explanation described a product that had developed a dedicated user base but struggled to scale quickly enough as a standalone business. CampusLearn subsequently announced its September 2026 shutdown as a standalone application.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://forever21.campus.edu\&sz=32)
+
+Campus.edu+1
+
+
+
+The lesson isn't that its learning technology was bad.
+
+It is that an impressive educational engine doesn't automatically create a sustainable consumer product.
+
+Your product must also solve:
+
+- User acquisition.
+- Student retention.
+- Pricing.
+- Cost of AI generation.
+- A compelling reason to return.
+- A sufficiently clear initial use case.
+
+**What I would take from Sizzle**
+
+Adopt
+
+1. Knowledge Component extraction.
+2. Curriculum dependency graphs.
+3. Individual skill mastery.
+4. Adaptive question sequencing.
+5. Multiple exercise formats.
+6. AI quality evaluation.
+7. Skill-level performance history.
+8. Remedial learning paths.
+
+### **1.2 Studley AI — the all-in-one study toolkit**
+
+[Studley AI Study Tool – Ace Your Exams & Crush Your Homework](https://images.openai.com/static-rsc-4/AjJyPiKSIenrTkY8qcJwIvzjn9gVfuv5Nhka60J6GYcVqZil-Rx7clQnWQ5xkKpEaN08380uUFLk0pYQeQa2e-_lat3RMLFrZhUGn1iLn2Pv_gcgCukdzQg6rTtU1B7INlbdakndIQUuSo0gdUKPrVm9YkuaD_CabsZmOpXZOtU?purpose=inline)
+
+**Studley AI**
+
+All-in-one study productivity platform
+
+[Official website](https://www.studley.ai/?utm_source=chatgpt.com) · [Pricing](https://www.studley.ai/pricing?utm_source=chatgpt.com)
+
+Studley takes almost the opposite approach to Sizzle.
+
+Its central promise is:
+
+**Give us your learning material, and we will turn it into whatever study format you need.**
+
+Its website advertises more than four million students, and its Google Play listing reports over one million downloads and more than 100,000 reviews. These are different platform metrics and should not be added together.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.studley.ai\&sz=32)
+
+studley.ai+1
+
+
+
+#### **A. The input system**
+
+[最佳AI笔记生成器（2026）：讲义文档转为结构化笔记](https://images.openai.com/static-rsc-4/PVU5DPwjhW_a1M-_DfzN0IwEEt5OKAhRcA7ezedHX71eDDQGyQKX9w_8Om0Au39LeBzyd9-uLFxPTejmykbZMfP__ieQKvTCe_LuqhPwdXEnJN_OsMqTFlRlmj0j339fC4eIKTdCHC5yGzEmNrTJ9BQ82DkoFMzTfgQ5__xZyvY?purpose=inline)
+
+[alignify.co](https://alignify.co/zh/tools/notes-generator?utm_source=chatgpt.com)
+
+Studley accepts a broad range of learning inputs:
+
+- PDFs.
+- Lecture slides.
+- Written notes.
+- Documents.
+- Audio recordings.
+- Video recordings.
+- YouTube videos.
+- Articles and webpages.
+- Text pasted directly into the application.
+
+The mobile application also advertises photo-based question solving.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://apps.apple.com\&sz=32)
+
+App Store+1
+
+
+
+This is a strong product decision.
+
+Students don't always have neatly organised PDF documents. Some have photographs of a whiteboard, some have handwritten notes, and others have lecture recordings.
+
+Your application should not force users to reorganise their material before it becomes useful.
+
+#### **B. The study generation engine**
+
+[Studley AI Study Tool – Ace Your Exams & Crush Your Homework](https://images.openai.com/static-rsc-4/Xavy5qRZME3dGUmZqiF1dRYpzmA6qxOw8mJbWBNO3ZaF92R6EDjwgBWxvseVWtDvfCt_ZfDxsYaT_rsWedSYBfTxy71Wtl2OBSSYlNBMXWpr1NRkv0rgEaqznsKgcO2AoAJGccVAQS-N0QDxAbtnp-VeKbY-Jfv0ZUpZoA1gkBA?purpose=inline)
+
+[studley.ai](https://www.studley.ai/?utm_source=chatgpt.com)
+
+Studley offers several transformations of the same study material.
+
+| Output             | Purpose                               |
+| ------------------ | ------------------------------------- |
+| AI notes           | Organised explanations and summaries  |
+| Flashcards         | Active recall and spaced repetition   |
+| Quizzes            | Knowledge assessment                  |
+| Written tests      | Constructed answers                   |
+| Fill in the blanks | Recall without answer options         |
+| AI tutor           | Ask questions about supplied material |
+| Tutor lessons      | Step-by-step teaching                 |
+| Podcasts           | Audio-based revision                  |
+| Live Tutor         | Conversational study assistance       |
+| Solve              | Step-by-step homework problem solving |
+
+[image](https://www.google.com/s2/favicons?domain=https://www.studley.ai\&sz=32)
+
+studley.ai+1
+
+The underlying product insight is that the student should not have to decide which third-party application to use for each learning activity.
+
+One document becomes a complete collection of study resources.
+
+#### **C. Exam preparation**
+
+[AI Study Studio](https://images.openai.com/static-rsc-4/EncJy7mQtSf6EtfS9ktu3PDQwPjpvie5ahrNmZgIwD-o8FPsNMKGtybAep6anfttMza7MO0pYQqjaCc5iQDKeNWsRrqT1D27AFr_3j0ST5g1lGHEiG3TYfqPM3K-CkwhwsmkIJWpXs8o_Ax-M3B0pQ-aav2D2QPkcguUTX3ZYhU?purpose=inline)
+
+[aistudystudio.com](https://aistudystudio.com/?utm_source=chatgpt.com)
+
+This is one of Studley's most valuable features.
+
+The student supplies:
+
+- Course material.
+- Subject.
+- Exam date.
+
+Studley generates a study plan containing:
+
+1. Topics to study.
+2. Recommended daily sessions.
+3. Review sessions.
+4. Weak-topic practice.
+5. A timed mock examination.
+6. A final revision session.
+
+Its website also describes ranking topics according to their likelihood of appearing in the examination.
+
+This is an excellent opportunity for your product.
+
+Most students don't just need help understanding content. They need help deciding what to study today, what to study tomorrow and whether they are prepared for an examination.
+
+One caution: predicted exam importance should be presented as an estimate, not a promise that a topic will appear in an actual examination.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.studley.ai\&sz=32)
+
+studley.ai
+
+
+
+#### **D. The AI tutor**
+
+Studley's AI tutor is designed to answer follow-up questions using the student's uploaded material.
+
+This is an important distinction from a generic chatbot.
+
+A generic chatbot may answer a question using its general knowledge.
+
+A study-specific tutor should understand:
+
+- The student's course.
+- The uploaded source material.
+- The current lesson.
+- Previous questions.
+- Known areas of difficulty.
+- The student's learning level.
+
+The product also offers Live Tutor functionality for conversational assistance.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.studley.ai\&sz=32)
+
+studley.ai+1
+
+
+
+For your application, I would make the tutor contextual rather than treating it as a separate generic chat page.
+
+For example:
+
+A student is studying electromagnetic induction and gets confused about Lenz's law.
+
+They should be able to click **Ask my tutor** inside the lesson.
+
+The tutor should understand exactly which concept they are studying.
+
+#### **E. Simulations**
+
+[The Role of Simulations in Team-Based Healthcare](https://images.openai.com/static-rsc-4/LBI8MOHNzXKEj3-koYTeSQ4eExkHL_UbkgHpZNxuEoLkebzKaLs3eC6xpGCQs1PaONlG9iwuEOGVkn_ZkEXxCXco6C1dzOsHg7-me6S4_FRd6e_Jo8I5LblZe36OqOJZEQhNhXrNzq-RWfOQ-JG3sHdrICiJUJM9mcG3q_OglJg?purpose=inline)
+
+[New AI predicts how enzymes behave - eliminates the need for live cell experiments - The Brighter Side of News](https://images.openai.com/static-rsc-4/BmIr9IoVk0H5SFQFShanxuBKaphzs2bkwE3mrsi8OIllnGmcz-kBaTPn5g_NfvirSAg4jw4bluZm4u8xwK9_TefUi0TJ0whNEBGBaCovhESx4mbK4-5Qv-kVIHQUXUmEcXyjp4Ru-r9VL2o26zK1ntnhWoPKeqsL7D7TP-fH8AI?purpose=inline)
+
+[Physical Sciences Simulations](https://images.openai.com/static-rsc-4/0se-wYRBnY4pVtyXlN5siAWcFRH_biN-iMANj7Pob0ybU5shD41pBR9rAtHxmLO6ldMrlVvffWtmAxDJlYgSb-jewWlHFuOH41-3K43BPyC5jukARPXkZoEdHW7znqtXkAhwE-BO0nyaaome9rHi16sXGfVJeS_sySgJDqJBwSA?purpose=inline)
+
+16
+
+Studley goes beyond conventional study tools by providing interactive 3D learning experiences.
+
+Its advertised simulations include:
+
+- Human Body Atlas.
+- Cell Explorer.
+- Chemistry Explorer.
+- Solar System Explorer.
+
+Students can explore the models and test their knowledge within them. The website also describes turning simulation exploration into study sets.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.studley.ai\&sz=32)
+
+studley.ai
+
+
+
+This is a particularly interesting expansion for science, engineering and medical subjects.
+
+For example:
+
+- Rotate a human heart and explore its chambers.
+- Explore a cell and identify its organelles.
+- Examine a molecule in three dimensions.
+- Explore planetary positions.
+
+However, building high-quality simulations is expensive. I would not make this a launch requirement.
+
+I would design the learning engine to support interactive visual content later.
+
+#### **F. Cross-device experience**
+
+Studley advertises synchronisation between web, iPhone, iPad and Android.
+
+It specifically demonstrates starting a quiz on one device and continuing on another without losing progress.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.studley.ai\&sz=32)
+
+studley.ai
+
+
+
+This is an important architectural requirement.
+
+The web application should not treat each study session as a temporary browser activity. Progress, generated resources and study history must be stored centrally.
+
+#### **G. Pricing and business model**
+
+**Studley pricing structure**
+
+# **$0**
+
+**Free**
+
+Weekly AI allowance
+
+# **Pro**
+
+**Premium**
+
+100×+ free usage
+
+# **Max**
+
+**Power user**
+
+8× Pro usage
+
+**Free**
+
+- Flashcards, quizzes, notes and podcasts.
+- Small weekly AI allowance.
+- Three-minute Live Tutor trial.
+- Limited file and media sizes.
+
+**Pro**
+
+- Higher generation limits.
+- Better AI models.
+- Priority generation.
+- Longer podcasts and tutor sessions.
+- Larger uploads.
+
+**Max**
+
+- Eight times Pro usage allowances.
+- Highest-capability models.
+- No yearly commitment.
+
+Source: Studley's live pricing page, checked December 2026. Exact monetary prices were not consistently exposed in the retrieved pricing content.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.studley.ai\&sz=32)
+
+studley.ai
+
+
+
+**H. What the product does particularly well**
+
+- Broad input compatibility.
+- Large selection of study formats.
+- One central study workspace.
+- Dedicated exam preparation.
+- Contextual tutoring.
+- Cross-device synchronisation.
+- Free entry point.
+- Clear usage-based subscription differentiation.
+
+**Potential weaknesses and opportunities**
+
+These are product-design observations, not claims that every Studley user experiences these problems.
+
+1. **Feature overload:** A large collection of tools can make it difficult for new users to know where to start.
+2. **Fragmented studying:** Generating a flashcard deck, a quiz and a podcast does not automatically create a coherent learning journey.
+3. **Content quality:** AI-generated summaries and questions still need validation against the original source.
+4. **Progress measurement:** Completing a generated resource does not necessarily mean the underlying concept has been mastered.
+5. **Pricing accessibility:** Its Nigerian App Store listing includes feedback from a user who experienced difficulties paying for a subscription. That is a useful regional-market consideration, not proof that every Nigerian user will encounter the same problem.&#x20;
+
+   [image](https://www.google.com/s2/favicons?domain=https://apps.apple.com\&sz=32)
+
+   App Store
+
+
+
+**What I would take from Studley**
+
+Adopt
+
+1. Multi-format document ingestion.
+2. Automatic generation of study materials.
+3. Flashcards, quizzes and written tests.
+4. Context-aware AI tutoring.
+5. Audio revision.
+6. Exam preparation and scheduling.
+7. Cross-device synchronisation.
+8. Expandable interactive simulations.
+
+### **1.3 Morso — the structured micro-learning approach**
+
+[Free AI Study App to Learn Anything in 30s | Morso](https://images.openai.com/static-rsc-4/oPa_6FM9aVHZtaTR5g79eAiSZEQt_s4cEzUKuTfHcRmM1CM6rtRmnUKS3OTRUdFZg1LjAAl7eNr0URw2WmxXgnVJ6xy9_jKbLOwqgRqzAFmfEuawp5V78YWJ9xPnZBavr2F66YmsHwMXhbPoLBdYJCAH2cJX5m0YIkygAGZYj4g?purpose=inline)
+
+**Morso**
+
+Structured courses and short daily lessons
+
+[Official website](https://www.morso.app/?utm_source=chatgpt.com) · [AI study app](https://www.morso.app/ai-study-app?utm_source=chatgpt.com)
+
+For this comparison, I'm referring to Morso at morso.app.
+
+Morso has a very simple proposition:
+
+**Give us a topic, and we will create a course you can learn in a few minutes every day.**
+
+It does not attempt to overwhelm students with dozens of tools.
+
+Instead, it focuses on:
+
+- Course generation.
+- Bite-sized lessons.
+- Quizzes.
+- Daily habits.
+- Progression.
+- Gamification.
+
+[image](https://www.google.com/s2/favicons?domain=https://www.morso.app\&sz=32)
+
+Morso+1
+
+#### **A. Course generation**
+
+[Free AI Study App to Learn Anything in 30s | Morso](https://images.openai.com/static-rsc-4/4cfXf90LovH8qbGoRkohNNoXZF-B6iTPz5yrTFXCIuuLGc0jyfPZmYL8a5S4TWpVCoh7ILz-Ov2BHKipWEurvHAd-DuOglw2PHdOQnJHEsFCQD0z3MMtyXsGLMia1h11G19SFdrdY1GqksIqKwR7-ruMyjUy4abtF6bEGJHjyPI?purpose=inline)
+
+[morso.app](https://www.morso.app/?utm_source=chatgpt.com)
+
+The user can begin with a topic such as:
+
+- Python programming.
+- Cell biology.
+- Personal finance.
+- Electrical engineering.
+- World history.
+- Entrepreneurship.
+
+The application asks a few questions to shape the course.
+
+It considers:
+
+- What the learner wants to study.
+- Their current level.
+- How deeply they want to understand the subject.
+
+It then creates a structured course in approximately 30 seconds, according to its website.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.morso.app\&sz=32)
+
+Morso+1
+
+
+
+The critical difference from Studley is that Morso treats the course as the primary product, not the generated study material.
+
+#### **B. Short lessons**
+
+[Best Microlearning Apps in 2026: 10 Tested and Ranked](https://images.openai.com/static-rsc-4/pWZtx_9YjiUlzRCUTGifW0dciSApQzLNUCjnK8RvkcuT1Sg_9fOUlbTmGd2SwlM0KobMBiSXZAW_YgJ2zUKNMTI4JOmHXNlz0nIphsY3eN78j1ZS0TvTeRaaluwiczRmwKLKGA_86vGgTsIFJrSeAbcqMy4UQ0JDe3DPruNrE7g?purpose=inline)
+
+[morso.app](https://www.morso.app/blog/best-microlearning-apps-in-2026-ranked-for-real-learners?utm_source=chatgpt.com)
+
+Morso's lessons are designed to take approximately three to five minutes.
+
+This is clever because it reduces the psychological barrier to starting.
+
+A student might avoid a two-hour study session but willingly complete a four-minute lesson.
+
+The short lesson structure also creates a predictable learning experience.
+
+A typical session might contain:
+
+1. A short introduction.
+2. One central concept.
+3. A simple explanation.
+4. An example.
+5. An interactive question.
+6. Immediate feedback.
+
+The idea is to create a series of manageable learning experiences instead of dumping an entire chapter on the student.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.morso.app\&sz=32)
+
+Morso+1
+
+
+
+#### **C. Interactive quiz formats**
+
+Morso advertises:
+
+- Matching pairs.
+- Fill-in-the-blank questions.
+- Ordering steps.
+- Immediate explanations.
+- Flashcard reviews.
+
+The important design principle is that students do something during every lesson.
+
+They aren't simply scrolling through an AI-generated article.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.morso.app\&sz=32)
+
+Morso
+
+
+
+#### **D. Habit formation**
+
+[Full-time learning. | Mate academy](https://images.openai.com/static-rsc-4/-EWADZ74v0NMdQSOB8-6RAdWNRW7JjIKlcS-SDEEpTH-_oeomcyvWwRDVo0xrk0ImD1lu5FbCKX-nkTr5wsqIEMeaOTCo0aLVncCAcRyELEGKoxOvFYN8mdJcE6OK36weuQnzLvlWZGmItRpM1_Lkxr4roDH-WECKkSIZMod-7I?purpose=inline)
+
+[mate.academy](https://mate.academy/en/courses/fulltime?utm_source=chatgpt.com)
+
+Morso has a progression system:
+
+- Daily streaks.
+- XP.
+- Achievements.
+- Ranks.
+- Weekly leaderboards.
+- Daily three-question challenges.
+
+This turns learning into a recurring activity.
+
+The student has a reason to return tomorrow.
+
+However, your product should be careful not to make streak maintenance more important than learning. A student who has mastered a subject should not be encouraged to spend unnecessary time in the application just to preserve a number.
+
+#### **E. Intellect Score**
+
+[PDF to Flashcards AI Tool - Convert PDFs to Flashcards](https://images.openai.com/static-rsc-4/6HSmyQRqh3LLenBM_c0z11potUy5g99vFtq5hsJzfpNrw5MDdMKzCdLPQy4KV6NKDV2-3SG_aWpXO_yrTV4HS1llQOwjgAqzqrQ_sMyqCjWsw4LDvjB8u8OGqhYUp-FSE0eLFbc70RTHjmV2hW7WMPsNsNgKBud5q1l2THxdhwE?purpose=inline)
+
+[remnote.com](https://www.remnote.com/pdf_to_cards?utm_source=chatgpt.com)
+
+One of Morso's most interesting ideas is its Intellect Score.
+
+Instead of measuring only the number of lessons completed, it presents progress across several dimensions:
+
+- Depth.
+- Recall.
+- Consistency.
+- Range.
+
+It also displays an overall score and progression through ranks.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.morso.app\&sz=32)
+
+Morso+1
+
+
+
+I particularly like the underlying direction.
+
+A good learning platform should help students understand how their knowledge is developing, not just how many activities they have completed.
+
+I would, however, make the underlying score explainable. An unexplained number can create the illusion of precision.
+
+#### **F. Pricing**
+
+**Morso's published web pricing**
+
+# **$0**
+
+**Free**
+
+Two courses, three lessons monthly
+
+# **$49.99**
+
+**Pro yearly**
+
+Equivalent to approximately $4.17/month
+
+| Feature          | Free       | Pro       |
+| ---------------- | ---------- | --------- |
+| Courses          | 2 lifetime | Unlimited |
+| Lessons          | 3/month    | 15/day    |
+| XP and streaks   | Yes        | Yes       |
+| Leaderboard      | Yes        | Yes       |
+| PDF uploads      | No         | Yes       |
+| YouTube courses  | No         | Yes       |
+| Advanced quizzes | No         | Yes       |
+
+Pricing shown on the official website at research time. Pricing and allowances can change.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://www.morso.app\&sz=32)
+
+Morso+1
+
+
+
+**G. What Morso does particularly well**
+
+1. Very clear onboarding proposition.
+2. Short, manageable learning sessions.
+3. Automatic curriculum generation.
+4. Simple, repeatable study experience.
+5. Daily challenges.
+6. Gamified progression.
+7. Focus on understanding rather than content consumption.
+8. A relatively simple product architecture compared with a full study-tool suite.
+
+**Potential weaknesses and opportunities**
+
+1. Short lessons may not be enough for advanced subjects.
+2. A general course generator may not adequately reflect a student's exact school syllabus.
+3. Limited source-based functionality on the free tier.
+4. XP and streaks don't independently establish mastery.
+5. Students preparing for difficult examinations may need longer practice sessions, written assessments and detailed explanations.
+6. The experience could benefit from a deeper connection between individual lesson performance and long-term adaptive practice.
+
+**What I would take from Morso**
+
+Adopt
+
+1. Course-first architecture.
+2. Three-to-five-minute lessons.
+3. Guided onboarding.
+4. Daily challenges.
+5. XP and achievement systems.
+6. A meaningful progress dashboard.
+7. Simple learning journeys.
+8. A clear free entry point.
+
+## **2. The competitive comparison**
+
+Here is how I would evaluate the three products as potential foundations for a new application.
+
+| Capability              | Sizzle                        | Studley                  | Morso                |
+| ----------------------- | ----------------------------- | ------------------------ | -------------------- |
+| Knowledge decomposition | Excellent                     | Less central             | Less central         |
+| Course generation       | Excellent                     | Good                     | Excellent            |
+| Document ingestion      | Yes                           | Excellent                | Pro                  |
+| Flashcards              | Yes                           | Excellent                | Yes                  |
+| Quizzes                 | Excellent                     | Excellent                | Excellent            |
+| Written answers         | Yes                           | Excellent                | More limited         |
+| AI tutoring             | Historical product capability | Excellent                | More limited         |
+| Audio learning          | Not central                   | Excellent                | Pro                  |
+| Adaptive learning       | Excellent                     | Less central             | More limited         |
+| Exam planning           | Study-oriented                | Excellent                | Less central         |
+| Gamification            | Progress-focused              | Progress tracking        | Excellent            |
+| 3D simulations          | Not central                   | Excellent                | Not central          |
+| Skill-level mastery     | Excellent                     | Available progress tools | Topic-level progress |
+| Daily learning habit    | Yes                           | Available study plans    | Excellent            |
+
+These are qualitative assessments of advertised product capabilities, not independently measured performance scores.
+
+### **What each competitor teaches us**
+
+**Sizzle**
+
+Best learning engine
+
+The application should understand what the student knows and what they don't know.
+
+**Studley**
+
+Best study toolkit
+
+The application should eliminate the tedious work of converting learning materials into useful study resources.
+
+**Morso**
+
+Best daily experience
+
+The application should make learning approachable, structured and easy to repeat.
+
+### **My proposed winning combination**
+
+I would not give each competitor equal influence.
+
+I would use:
+
+- **45% Sizzle:** Learning intelligence, skill decomposition, adaptive learning and quality assurance.
+- **35% Studley:** Material ingestion, study tools, AI tutoring and examination preparation.
+- **20% Morso:** Course experience, bite-sized lessons, gamification and habit formation.
+
+These percentages are my proposed allocation of product-development emphasis, not market-share or performance measurements.
+
+The reason for this distribution is straightforward:
+
+Many applications can generate flashcards. Fewer can reliably identify a student's underlying knowledge gaps and build a learning experience around them.
+
+That should become your competitive advantage.
+
+## **3. The scientific foundation**
+
+Before defining the product, there is one more important distinction.
+
+A study application should not optimise for how much content a student consumes. It should optimise for what the student can remember, explain and apply.
+
+Three research concepts should influence the product.
+
+### **3.1 Retrieval practice**
+
+Roediger and Karpicke's 2006 study, *Test-Enhanced Learning*, found that testing yourself can improve delayed retention compared with repeated studying, even when repeated studying produces greater short-term confidence.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://journals.sagepub.com\&sz=32)
+
+Sage Journals+1
+
+
+
+**Product implication:**
+
+Every lesson should include an opportunity to retrieve information from memory.
+
+Don't let students complete an entire course by just reading.
+
+### **3.2 Knowledge components and adaptive instruction**
+
+The Knowledge-Learning-Instruction framework explains how complex subjects can be decomposed into smaller knowledge components, and how learning activities should be selected based on the knowledge and learning process involved.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://pubmed.ncbi.nlm.nih.gov\&sz=32)
+
+PubMed+1
+
+
+
+**Product implication:**
+
+Don't track only whether a student completed a chapter.
+
+Track whether they can perform the individual tasks that make up that chapter.
+
+### **3.3 Spaced practice**
+
+Learning science supports distributing practice over time rather than concentrating all practice into one session. The KLI research discusses spacing and testing as important learning principles.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://onlinelibrary.wiley.com\&sz=32)
+
+Wiley Online Library
+
+
+
+**Product implication:**
+
+A student who understands a concept today should encounter it again later, with the interval influenced by their performance.
+
+The platform should remember what needs revisiting.
+
+# **4. Product Requirements Document (PRD)**
+
+PROPOSED PRODUCT · WORKING NAME
+
+# **Project Athena**
+
+An intelligent, adaptive, AI-powered learning and examination preparation platform.
+
+| Document property | Specification                            |
+| ----------------- | ---------------------------------------- |
+| Document type     | Product Requirements Document            |
+| Version           | 1.0                                      |
+| Status            | Proposed                                 |
+| Platform          | Responsive web application               |
+| Primary users     | Secondary school and university students |
+| Secondary users   | Independent learners                     |
+| Business model    | Freemium with subscription               |
+| Primary language  | English                                  |
+| Core experience   | Personalised, adaptive learning          |
+| Product category  | AI EdTech                                |
+
+*Athena is a working name, not a recommendation to commit to that brand.*
+
+## **4.1 Product vision**
+
+Build an AI-powered learning platform that transforms any learning material into a personalised, structured and adaptive educational experience.
+
+The platform should be capable of:
+
+1. Understanding the material a student needs to learn.
+2. Identifying the individual concepts and skills within it.
+3. Creating a structured learning curriculum.
+4. Teaching those concepts through engaging lessons.
+5. Generating multiple forms of interactive practice.
+6. Identifying knowledge gaps.
+7. Adjusting the learning experience according to performance.
+8. Preparing students for examinations.
+9. Measuring actual learning progress.
+10. Helping students retain knowledge over time.
+
+### **The product promise**
+
+**Upload anything. Learn everything. Master what matters.**
+
+The application should feel like a combination of:
+
+- A personal teacher.
+- An intelligent study planner.
+- A course-generation platform.
+- An examination preparation assistant.
+- A personal knowledge tracker.
+
+However, these should operate as one connected system rather than five disconnected products.
+
+## **4.2 The problem statement**
+
+Students experience several interconnected problems.
+
+| Problem                  | Existing situation                                  | Our solution                    |
+| ------------------------ | --------------------------------------------------- | ------------------------------- |
+| Information overload     | Large PDFs and lecture notes                        | Automatic content decomposition |
+| Poor organisation        | Students don't know what to study first             | Structured curriculum           |
+| Passive learning         | Students repeatedly reread notes                    | Interactive exercises           |
+| Knowledge gaps           | Students don't know what they don't understand      | Skill-level diagnostics         |
+| Poor retention           | Students forget previously studied topics           | Spaced repetition               |
+| Lack of personal support | Students struggle when teachers aren't available    | Context-aware AI tutor          |
+| Examination anxiety      | Students don't know whether they're prepared        | Adaptive exam preparation       |
+| Inconsistent studying    | Students postpone learning                          | Daily sessions and reminders    |
+| Unclear progress         | Pages completed are mistaken for knowledge acquired | Mastery tracking                |
+
+## **4.3 Target audience**
+
+The initial product should target three main groups.
+
+**Primary: Secondary school students**
+
+Typical needs:
+
+- Learning school subjects.
+- Preparing for tests.
+- Understanding difficult topics.
+- Practising examination questions.
+- Revising class notes.
+
+**Secondary: University students**
+
+Typical needs:
+
+- Understanding lecture slides.
+- Studying large textbooks.
+- Preparing for semester examinations.
+- Learning complex technical concepts.
+- Revising large volumes of information.
+
+**Tertiary: Independent learners**
+
+Typical needs:
+
+- Learning programming.
+- Acquiring technical skills.
+- Exploring new disciplines.
+- Following structured courses.
+- Tracking personal learning progress.
+
+### **Initial market recommendation**
+
+Launch with students who have actual course materials and upcoming examinations.
+
+This is a stronger initial use case than trying to serve everybody who wants to learn anything.
+
+The application can subsequently expand into general learning.
+
+# **5. Product architecture and navigation**
+
+The platform should have a clean, application-like interface.
+
+It should not resemble a generic chatbot with a sidebar.
+
+### **5.1 Main navigation**
+
+**ATHENA**
+
+**Dashboard**
+
+My courses
+
+Study planner
+
+Flashcards
+
+Practice
+
+AI tutor
+
+My progress
+
+Achievements
+
+YOUR LIBRARY
+
+Uploaded materials
+
+Settings
+
+SUGGESTED DASHBOARD LAYOUT
+
+# **Good morning!**
+
+Let's make progress today.
+
+**7 days**
+
+Current streak
+
+**68%**
+
+Average mastery
+
+**Continue learning**
+
+Electrical Engineering
+
+In progress
+
+Next: Kirchhoff's Laws · 8 minutes
+
+**Today's learning plan**
+
+Review 12 flashcards
+
+Ready
+
+Complete one lesson
+
+15 min
+
+Practice weak topics
+
+10 min
+
+Conceptual interface mock-up. Not an existing implementation.
+
+### **Navigation specifications**
+
+| Navigation item    | Main purpose                          |
+| ------------------ | ------------------------------------- |
+| Dashboard          | Overview and recommended activities   |
+| My Courses         | All generated and saved courses       |
+| Study Planner      | Daily and examination schedules       |
+| Flashcards         | Revision and spaced repetition        |
+| Practice           | Quizzes, tests and adaptive exercises |
+| AI Tutor           | Contextual learning assistance        |
+| My Progress        | Mastery and learning analytics        |
+| Achievements       | XP, streaks and milestones            |
+| Uploaded Materials | Source documents and media            |
+| Settings           | Profile, preferences and subscription |
+
+**Important:** The dashboard should emphasise what the student should do next, not display every available feature simultaneously.
+
+# **6. Detailed functional requirements**
+
+## **Module A — Authentication and onboarding**
+
+P0 · Essential
+
+### **A1. Account creation**
+
+Users should be able to:
+
+- Register with email and password.
+- Sign in with Google.
+- Reset forgotten passwords.
+- Verify email addresses.
+- Sign out.
+- Manage account details.
+
+### **A2. Onboarding**
+
+The onboarding experience should collect enough information to personalise the product without overwhelming the user.
+
+Recommended sequence:
+
+**Screen 1: Welcome**
+
+Explain the platform in one sentence.
+
+**Screen 2: Learning purpose**
+
+Ask what the user wants to achieve:
+
+- Improve school performance.
+- Prepare for examinations.
+- Understand university courses.
+- Learn a new skill.
+- Study independently.
+
+**Screen 3: Education level**
+
+- Secondary school.
+- Undergraduate.
+- Postgraduate.
+- Independent learner.
+
+**Screen 4: Subjects**
+
+Allow users to select multiple subjects.
+
+**Screen 5: Learning preferences**
+
+- Short lessons.
+- Detailed explanations.
+- More practice questions.
+- Visual explanations.
+- A balanced approach.
+
+These are preferences, not rigid learning-style classifications. The application should still expose students to different effective learning activities.
+
+**Screen 6: Dashboard**
+
+The student enters the application.
+
+Onboarding must be skippable where information is optional.
+
+### **A3. User profile**
+
+Store:
+
+- Display name.
+- Email.
+- Education level.
+- Selected subjects.
+- Learning preferences.
+- Time zone.
+- Notification preferences.
+- Subscription status.
+
+Do not require unnecessary personal information.
+
+## **Module B — Universal learning material ingestion**
+
+P0 · Essential
+
+This module takes inspiration from Studley.
+
+It should be one of the strongest parts of the application.
+
+### **B1. Supported inputs**
+
+**PDF**
+
+Textbooks and notes
+
+**Slides**
+
+PPT and PPTX
+
+**Documents**
+
+DOCX and TXT
+
+**Images**
+
+JPG, PNG and WEBP
+
+**Audio**
+
+Recorded lectures
+
+**Video**
+
+Supported video URLs
+
+**Paste text**
+
+Essential
+
+Additional formats can be introduced as the ingestion pipeline matures.
+
+### **B2. Upload experience**
+
+The upload interface should provide:
+
+- Drag-and-drop upload.
+- File picker.
+- Multiple file uploads.
+- Upload progress.
+- File previews.
+- File removal.
+- Processing status.
+- Error notifications.
+- Retry functionality.
+
+### **B3. Material processing**
+
+After upload, the system should:
+
+1. Identify the file type.
+2. Extract readable text.
+3. Process document structure.
+4. Extract headings and sections.
+5. Extract tables.
+6. Identify mathematical expressions.
+7. Extract or interpret diagrams where supported.
+8. Extract video transcripts.
+9. Transcribe audio where supported.
+10. Preserve source references.
+
+### **B4. Source organisation**
+
+Students should be able to create folders such as:
+
+- Mathematics.
+- Physics.
+- Chemistry.
+- Computer Engineering.
+- Semester 1.
+- Examination Preparation.
+
+Each uploaded document should be associated with one or more courses.
+
+### **B5. Multi-document courses**
+
+This is important.
+
+A student should be able to upload:
+
+- Lecture 1 PDF.
+- Lecture 2 PDF.
+- Lecture 3 slides.
+- A textbook chapter.
+
+The system should combine these materials into a single coherent course.
+
+It should identify duplicated concepts and conflicting explanations rather than blindly repeating them.
+
+### **Acceptance criteria**
+
+- Users can upload supported files.
+- Files persist after leaving the browser.
+- Failed uploads can be retried.
+- Processing status is visible.
+- Extracted content can be inspected.
+- Every generated learning resource can reference its source.
+- The system does not claim a file was fully processed when extraction failed.
+
+## **Module C — AI curriculum generator**
+
+P0 · Core differentiator
+
+This is where the Sizzle and Morso philosophies meet.
+
+### **C1. Course creation**
+
+Students can create a course in two ways:
+
+**Method 1: From material**
+
+Upload notes, PDFs, slides, recordings or supported video sources.
+
+**Method 2: From a topic**
+
+Enter something like:
+
+> Introduction to semiconductor physics.
+
+The application asks a few follow-up questions:
+
+- What is your current knowledge level?
+- What is your learning objective?
+- How detailed should the course be?
+- Is there an examination date?
+
+### **C2. Curriculum generation**
+
+The AI should produce:
+
+- Course title.
+- Course description.
+- Learning objectives.
+- Modules.
+- Lessons.
+- Topics.
+- Subtopics.
+- Knowledge Components.
+- Prerequisite relationships.
+- Recommended study duration.
+- Assessment points.
+
+### **C3. Curriculum editor**
+
+Students must be able to inspect and modify the generated course before studying.
+
+They should be able to:
+
+- Rename modules.
+- Rename lessons.
+- Reorder topics.
+- Delete irrelevant sections.
+- Add missing topics.
+- Regenerate selected sections.
+- Merge duplicated topics.
+
+This prevents the AI from becoming an inflexible authority over the student's curriculum.
+
+### **C4. Knowledge Component extraction**
+
+Each topic should be broken into individual assessable skills.
+
+Example:
+
+**Course: Calculus I**
+
+**Module 1: Limits**
+
+Learning objective: Understand and calculate limits.
+
+KC 01
+
+**Understand what a limit represents**
+
+KC 02
+
+**Evaluate limits by substitution**
+
+KC 03
+
+**Recognise indeterminate forms**
+
+KC 04
+
+**Apply factorisation to evaluate limits**
+
+KC 05
+
+**Evaluate limits at infinity**
+
+Illustrative knowledge-component breakdown.
+
+Every KC should have:
+
+| Field              | Description                      |
+| ------------------ | -------------------------------- |
+| ID                 | Unique identifier                |
+| Name               | Skill or concept name            |
+| Description        | What the student must understand |
+| Learning objective | Expected outcome                 |
+| Prerequisites      | Skills required beforehand       |
+| Source references  | Original material locations      |
+| Difficulty         | Estimated difficulty             |
+| Mastery status     | Current learner status           |
+| Assessment history | Previous attempts                |
+
+### **C5. Curriculum dependency graph**
+
+The system should store relationships between KCs.
+
+For example:
+
+- KC 4 requires KC 2.
+- KC 2 requires KC 1.
+- KC 5 requires KC 1 and KC 3.
+
+The system should use this information to detect prerequisite gaps.
+
+A student should not be pushed into advanced practice if a necessary foundational concept remains unclear.
+
+### **Acceptance criteria**
+
+- A course can be generated from a topic or uploaded material.
+- Every course has an editable outline.
+- Modules contain ordered lessons.
+- Lessons contain assessable concepts.
+- Prerequisites can be represented.
+- Source references are preserved.
+- Students can add or remove curriculum sections.
+- The system reports insufficient or ambiguous source material.
+
+## **Module D — AI lesson generation**
+
+P0 · Essential
+
+This module takes the best of Morso's short lessons and Sizzle's instructional scaffolding.
+
+### **D1. Lesson structure**
+
+Every lesson should follow a consistent structure.
+
+Example lesson
+
+5–8 minutes
+
+# **Understanding Ohm's Law**
+
+Learn the relationship between voltage, current and resistance.
+
+**1. Learning objective**
+
+Understand how voltage, current and resistance are related.
+
+**2. Introduction**
+
+A simple explanation of the concept and why it matters.
+
+**3. Core explanation**
+
+\\[ V=IR \\]
+
+Where:
+
+- V = Voltage.
+- I = Current.
+- R = Resistance.
+
+**4. Worked example**
+
+A circuit has a resistance of 4 Ω and a current of 2 A.
+
+Calculate the voltage.
+
+\\[ V=IR=2\times4=8V \\]
+
+**5. Visual explanation**
+
+A circuit diagram showing the relationship between the three quantities.
+
+**6. Knowledge check**
+
+If resistance remains constant and current doubles, what happens to voltage?
+
+The student answers before proceeding.
+
+Answer: Voltage doubles.
+
+**7. Summary**
+
+A concise review of the key ideas.
+
+### **D2. Lesson generation rules**
+
+The AI should:
+
+- Use the student's education level.
+- Avoid unexplained technical jargon.
+- Include worked examples where appropriate.
+- Explain formulas and symbols.
+- Use appropriate mathematical notation.
+- Include diagrams when beneficial.
+- Identify common misconceptions.
+- Include at least one retrieval activity.
+- Reference the source material.
+- Avoid unnecessary repetition.
+
+### **D3. Lesson difficulty**
+
+Offer three levels:
+
+| Level        | Behaviour                                                  |
+| ------------ | ---------------------------------------------------------- |
+| Basic        | Simple explanations and foundational examples              |
+| Intermediate | More technical explanations and application                |
+| Advanced     | Deeper analysis, complex examples and challenging problems |
+
+The student's preferred level should not prevent the system from adjusting difficulty when performance indicates a need.
+
+### **D4. Lesson completion**
+
+A lesson should not be marked mastered just because the student opened it.
+
+Track:
+
+- Lesson viewed.
+- Exercises attempted.
+- Correct answers.
+- Explanation submitted.
+- Assessment completed.
+- Review scheduled.
+
+## **Module E — Interactive exercise engine**
+
+P0 · Essential
+
+This should be one of the most carefully designed modules.
+
+The application should support different ways of testing knowledge.
+
+[English Grammar App — IndexOf.AI](https://images.openai.com/static-rsc-4/EYLOi7BgXvCcqxdwLF2yh3W_MKG4Z-IakmhHa0q2XQGwZJD04TxrX0nomiH--iCEvi5JbRVhzOOIK-x8n5a3pnSc4x_4I6RPb2vDpMdIYpeEGR43e2Jdz0-h5q-OZx3LuZqr6wO4X-CAXmIJ65eneyghd69sifqWbQyikHrxp84?purpose=inline)
+
+**1. Multiple choice**
+
+Select the correct answer from several options.
+
+Requirements: plausible distractors, immediate feedback and explanations.
+
+[Fill-in-the-Blanks: Advanced Words Learning - EduModes](https://images.openai.com/static-rsc-4/ekWFhUmLjPsMrxrg32gsa_FC728fXCGXhnHZpdvbeCbXu1b37cyV5__IKXS3Tsmwg2tUU886vCiOzeniURmVY2ml8XrhKx7JDNuO6NNip17WM--g01QfoCP0JBBCHsYNE9TwZyGPAGZmLywd-3XB3Xh8Av_4YU7vZsozgz2rJPQ?purpose=inline)
+
+**2. Fill in the blanks**
+
+Complete missing words, numbers, symbols or formula components.
+
+[Making Studying Fun. I recently used educaplay to create my… | by Steph Reiken | Medium](https://images.openai.com/static-rsc-4/akU7idk2MwWc2Y__Qum13DF47jO9FC1P-RGD3f1vQoEHujrMDMndk0hwktIkL_LAv9nv8HIrhrXLZLMDHakz-V63f7KTZTXBBscmTFZ3IGhVy5nnBC-zGtqBj6eMSY_LwOUio9W55ow4_AamAMAU6QCdvDMnkJ1nyVbqciEfYoQ?purpose=inline)
+
+**3. Matching**
+
+Connect related concepts, definitions, equations and processes.
+
+[Sequence](https://images.openai.com/static-rsc-4/xf9FxOyFB7Xc80xYEDKrUb4pUQemM0Tz4xcKbM5Sj13urrI_ND2AqgsUPHW7vpp64mvIYXqAem9oD-HYbScGN8CiBcqvgmrpXpbg6mNw7LBwGJlBdYJHm0PlgdUHJrkyuiJMLv_3wWZTEPUqvOFHd0W49k9pwaJOC62ZnSIcIYo?purpose=inline)
+
+**4. Ordering**
+
+Put processes, events or mathematical steps into the correct sequence.
+
+[Studley AI Study Tool – Ace Your Exams & Crush Your Homework](https://images.openai.com/static-rsc-4/cSzGFVTRUQDeEs-ASCODzK1Jlpsu66ORRjdSFxqGX01P842mQ4Oxq0_UpSW5qAF5N9Cp90eith27T7DhVl7AKaJ7p4CAOGORxp7q7mP-BPPh6mtrLuMRkHNfVj_8L9CC2sWKRNC4TLxQFfyjGP7gqJFFa3J-MnxZM7EdqCAkyEM?purpose=inline)
+
+**5. Flashcards**
+
+Reveal answers and assess recall.
+
+[Grade with Quick Eval - Brightspace](https://images.openai.com/static-rsc-4/wyM-hg-0140QihqLZPG9vZJCVbWE3IQskIaQoy6x0WqOCrnyRYAD7sVeV3ph9CVYgf9rMSdaruEfyRWEwuh65mJf-OPPg8RGwry02nLagXsx4LF5w8w4mL1Rgf9_OQ7se-YbQnGJyk4Kg7oHMEMlklfBlzVN_UX2rKEVyZee6-g?purpose=inline)
+
+**6. Written answers**
+
+Students explain concepts in their own words.
+
+[17 Examples of Draggable Spotlight Effects in E-Learning #447 | Articulate - Community](https://images.openai.com/static-rsc-4/wj1k6u4bCVzkzl2dPn-ezGVnexU5uzDfA12uVth9zEnHg8ISX7en7e0KSC1wVRR3wCIEXA4Mh_UZ_lwuyV5GcU3YV2JAHk8QcS7tJCxYORxGtGwifEaFAgPIzleRXQPn8IBt96yrKOaExTo4_66PBMtyPi0Nc3911yna9B-E0Es?purpose=inline)
+
+**7. Find the mistake**
+
+Identify an incorrect step in an explanation or calculation.
+
+[Learning Resources, Mathematics, and Science Preparation for](https://images.openai.com/static-rsc-4/GvRo2LHoxTFW0X7feInwGkQYapIo-FSlsrJfJNodCrlx6Z9kBByRgKvxpIQqIOvKd6Im4A7MBUS-bf95xH8ogNoiatJ3kX725zaM5gvsHuMAyzyuKPFQV3H9-zhiMhhILCmZAotzrH9AbmvuL0vCoqCS_yGTda_dgqJkWiVshg8?purpose=inline)
+
+**8. Step-by-step problem solving**
+
+Solve problems through individual steps, with feedback at each stage.
+
+### **E1. Feedback**
+
+Every submitted answer should receive appropriate feedback.
+
+For a correct answer:
+
+- Confirm correctness.
+- Explain why it is correct.
+- Award appropriate XP.
+- Update mastery evidence.
+
+For an incorrect answer:
+
+- Identify the misconception if possible.
+- Explain the correct reasoning.
+- Provide a worked example when necessary.
+- Offer a simpler exercise if the student is struggling.
+- Schedule appropriate future practice.
+
+### **E2. Question editing**
+
+Students should be able to:
+
+- Edit generated flashcards.
+- Delete questions.
+- Report incorrect questions.
+- Regenerate questions.
+- Add their own questions.
+- Save questions to revision collections.
+
+### **E3. Question difficulty**
+
+Each question should have:
+
+- Difficulty.
+- Associated KCs.
+- Question type.
+- Correct answer.
+- Explanation.
+- Source reference.
+- Expected time.
+- Grading criteria where applicable.
+
+### **E4. Question quality assurance**
+
+Do not publish every generated question immediately.
+
+Implement a validation pipeline:
+
+1. Generate candidate question.
+2. Check schema and answer completeness.
+3. Verify its grounding against source material.
+4. Evaluate whether the answer is unambiguous.
+5. Check distractors.
+6. Verify calculations where possible.
+7. Run an independent AI evaluation.
+8. Reject or regenerate questionable items.
+9. Mark uncertain items for manual review.
+
+For mathematical questions, use deterministic computation or symbolic verification where practical rather than trusting a language model to validate its own calculations.
+
+## **Module F — Adaptive learning engine**
+
+P0 · Primary differentiator
+
+This is the feature that should make the platform fundamentally different from ordinary AI study tools.
+
+### **F1. Individual mastery tracking**
+
+Every KC should have a learner-specific mastery estimate.
+
+Suggested statuses:
+
+**Unseen**
+
+Not started
+
+The student has not attempted the concept.
+
+**Learning**
+
+Needs practice
+
+The student has attempted the concept but has not demonstrated consistent understanding.
+
+**Familiar**
+
+Developing
+
+The student demonstrates partial understanding.
+
+**Proficient**
+
+Strong
+
+The student can answer different questions involving the concept correctly.
+
+**Mastered**
+
+Demonstrated
+
+The student demonstrates reliable understanding across multiple attempts and review sessions.
+
+### **F2. Mastery calculation**
+
+Do not use simple completion percentages.
+
+A proposed mastery model should consider:
+
+- Accuracy.
+- Number of attempts.
+- Question difficulty.
+- Time since last successful recall.
+- Performance across different question formats.
+- Repeated misconceptions.
+- Ability to explain the concept.
+- Performance on delayed reviews.
+
+An initial scoring model could be:
+
+\\[ M = 0.35A+0.20C+0.20R+0.15D+0.10E \\]
+
+Where:
+
+- \\(A\\) = Accuracy.
+- \\(C\\) = Consistency.
+- \\(R\\) = Delayed recall.
+- \\(D\\) = Difficulty-adjusted performance.
+- \\(E\\) = Explanation quality.
+
+Each component is normalised between 0 and 100.
+
+These weights are initial product hypotheses, not scientifically validated constants. They should be tested and adjusted against real learning outcomes.
+
+### **F3. Adaptive question selection**
+
+When a student finishes an exercise, the system should determine what to do next.
+
+Example:
+
+A student is studying calculus.
+
+| Knowledge component  | Mastery | Next action         |
+| -------------------- | ------- | ------------------- |
+| Understanding limits | 92%     | Schedule review     |
+| Substitution         | 85%     | Mixed practice      |
+| Indeterminate forms  | 38%     | Teach again         |
+| Factorisation        | 55%     | Targeted exercises  |
+| Limits at infinity   | 15%     | Check prerequisites |
+
+The system should recommend the weakest relevant concept, but it should not endlessly repeat difficult questions.
+
+It should alternate between:
+
+- Remediation.
+- New learning.
+- Mixed practice.
+- Delayed recall.
+- More challenging application.
+
+### **F4. Remedial learning loops**
+
+When a student struggles:
+
+1. Detect repeated incorrect answers.
+2. Identify the likely underlying KC.
+3. Check its prerequisites.
+4. Explain the concept differently.
+5. Present a worked example.
+6. Give a simpler exercise.
+7. Gradually increase difficulty.
+8. Reassess the original problem.
+9. Schedule another review.
+
+The student should feel supported rather than punished.
+
+### **F5. Spaced repetition**
+
+Create a review scheduler.
+
+A possible starting schedule:
+
+| Result                              | Suggested next review |
+| ----------------------------------- | --------------------- |
+| Incorrect                           | Later in the session  |
+| Correct with substantial difficulty | 1 day                 |
+| Correct with moderate confidence    | 3 days                |
+| Correct and confident               | 7 days                |
+| Repeated successful recall          | 14–30 days            |
+
+These are configurable starting intervals, not universal rules. The scheduler should learn from actual recall performance.
+
+### **F6. Feed Composer**
+
+Inspired by Sizzle.
+
+Create a daily feed that automatically selects exercises based on:
+
+- Weak knowledge components.
+- Upcoming examination dates.
+- Overdue reviews.
+- Prerequisite gaps.
+- Previously unseen content.
+- Student study preferences.
+- Available study time.
+
+The system should provide a reason for every recommendation.
+
+For example:
+
+> You're practising Kirchhoff's Voltage Law because your recent answers show difficulty applying voltage relationships in closed circuits.
+
+This makes the adaptive system understandable rather than mysterious.
+
+## **Module G — AI personal tutor**
+
+P0 · Essential, with progressive enhancement
+
+The tutor should be one of the most useful components of the application.
+
+### **G1. Tutor modes**
+
+**Explain mode**
+
+Explain a concept in simple language.
+
+**Deep dive mode**
+
+Provide a more technical explanation.
+
+**Socratic mode**
+
+Ask guiding questions rather than immediately revealing the answer.
+
+**Worked example mode**
+
+Demonstrate a solution step by step.
+
+**Misconception mode**
+
+Help identify why the student misunderstood something.
+
+**Exam preparation mode**
+
+Ask examination-style questions and evaluate answers.
+
+### **G2. Context awareness**
+
+The tutor must know:
+
+- The student's current course.
+- The active module.
+- The current lesson.
+- The relevant KC.
+- Uploaded source documents.
+- Previous relevant tutor conversations.
+- The student's performance history.
+
+### **G3. Tutor interface**
+
+[AI assistant | Prebuilt Applications](https://images.openai.com/static-rsc-4/OttD6FvfmTTwyuwTqCEUgDld9evHmNj_WIU2OzZbkYyJ1x1mBJMgXVvFpoDP7hADoz1weU4FEoyy0l75RUGDOnurzle2nshRuaulzV5lN0zirk__GBvgGnktqu5w-O1MxymaCpRzqlIzWVIJ9G_TMI8mORX5lsAZYzTVq6NaKAg?purpose=inline)
+
+[scale.com](https://scale.com/enterprise/prebuilt-applications/ai-student-assistant?utm_source=chatgpt.com)
+
+The tutor should provide:
+
+- Streaming responses.
+- Mathematical notation.
+- Code formatting.
+- Diagrams where supported.
+- Follow-up suggestions.
+- Source citations.
+- Conversation history.
+- A way to turn an explanation into a practice question.
+
+### **G4. Teaching behaviour**
+
+The tutor should not simply produce long answers.
+
+It should:
+
+- Ask what the student already understands when appropriate.
+- Break difficult explanations into smaller steps.
+- Check understanding.
+- Offer examples.
+- Encourage the student to attempt problems.
+- Correct misconceptions respectfully.
+- Distinguish information found in uploaded material from additional knowledge.
+
+### **G5. Source-grounded answers**
+
+When answering from uploaded material, the tutor should cite:
+
+- Document name.
+- Page number.
+- Section or heading.
+- Relevant passage where available.
+
+If the answer cannot be found in the supplied materials, the tutor should say so and clearly label any additional explanation.
+
+## **Module H — Flashcards and revision centre**
+
+P0 · Essential
+
+The application should automatically generate flashcards from:
+
+- Course notes.
+- Lessons.
+- Individual KCs.
+- Incorrect quiz answers.
+- Student-created questions.
+- Tutor explanations.
+
+### **Flashcard requirements**
+
+Each card should contain:
+
+- Front.
+- Back.
+- Course.
+- Related KC.
+- Source reference.
+- Difficulty.
+- Review history.
+- Next review date.
+
+### **Review interface**
+
+[Cognitive Load Dashboard for Students | Devpost](https://images.openai.com/static-rsc-4/H1cPs_6vMxiAmj56TW_L074SpwfMTbCkISeWVoI-xp8WwtA3avsaJyA1OdDtQHvrWDRgbayJ6AUp5PNnVBYHs98a_HJy8LXNCNl7-ohsWUeKaAiLHydRitII1-GiPJ0Z7sdbsObehulwTmuo3s7HUHUctW3YEWuTkINmaT3odyQ?purpose=inline)
+
+[devpost.com](https://devpost.com/software/cognitive-load-dashboard-for-students?utm_source=chatgpt.com)
+
+The student should:
+
+1. See the question.
+2. Attempt to recall the answer.
+3. Reveal the answer.
+4. Rate their recall.
+5. Continue to the next card.
+
+Suggested response ratings:
+
+- Again.
+- Hard.
+- Good.
+- Easy.
+
+The scheduler should use the student's response and previous review history to calculate the next interval.
+
+### **Additional capabilities**
+
+- Shuffle cards.
+- Filter by subject.
+- Filter by weak concepts.
+- Create custom decks.
+- Study offline where feasible.
+- Generate cards from mistakes.
+- Export study sets.
+
+## **Module I — Examination preparation**
+
+P0 · High-value feature
+
+This is where Studley's exam preparation and Sizzle's adaptive engine should combine.
+
+### **I1. Examination creation**
+
+The student should provide:
+
+- Examination name.
+- Subject.
+- Examination date.
+- Relevant study materials.
+- Available study time.
+- Optional syllabus.
+
+### **I2. Topic prioritisation**
+
+The system should evaluate:
+
+1. Topics explicitly included in the syllabus.
+2. Topics emphasised in supplied lecture materials.
+3. Prerequisite importance.
+4. Student mastery.
+5. Available revision time.
+6. Previous assessment information supplied by the student.
+
+It should not claim to know the actual questions or guarantee examination predictions.
+
+### **I3. Study plan generation**
+
+[Cambridge Assistant | IGCSE, O Level, AS & A Level Past Papers with Solutions](https://images.openai.com/static-rsc-4/NXbu8DXKMnwWEAqB7makTGD3ltklEGqC3ZQp8PExzpmYKrGnprZOBjqE7I5j8iePYfsKkJr5r0HlKdkyb1uNquGd4Z_lIHMZ2Cib8-TWrlTlSTgBVTn_qdQ3Q5LAGZo1GljuVpl59sUSLLlSimc5Rdkb28INz5dKVQqiVJtDGZk?purpose=inline)
+
+[cambridgeassistant.com](https://cambridgeassistant.com/?utm_source=chatgpt.com)
+
+Generate a daily plan containing:
+
+- New lessons.
+- Weak-topic practice.
+- Flashcard reviews.
+- Mixed quizzes.
+- Rest or buffer periods.
+- Mock examinations.
+- Final revision.
+
+The student should be able to:
+
+- Edit the schedule.
+- Reschedule missed sessions.
+- Change daily study availability.
+- Prioritise specific topics.
+- See remaining workload.
+
+### **I4. Mock examination engine**
+
+Support:
+
+- Timed tests.
+- Untimed practice.
+- Multiple-choice questions.
+- Short-answer questions.
+- Longer written answers.
+- Mixed-topic examinations.
+- Difficulty selection.
+
+### **I5. Examination report**
+
+After completion, show:
+
+- Overall score.
+- Performance by topic.
+- Strongest concepts.
+- Weakest concepts.
+- Common mistakes.
+- Time spent.
+- Suggested remediation.
+- Recommended next study session.
+
+The report should distinguish between the student's performance on that particular test and their estimated long-term mastery.
+
+## **Module J — Audio learning and podcasts**
+
+P1 · Post-MVP
+
+Borrow this from Studley.
+
+The application should generate audio learning resources from course materials.
+
+### **Features**
+
+- Text-to-speech lesson narration.
+- Audio summaries.
+- Two-speaker educational discussions.
+- Revision podcasts.
+- Adjustable playback speed.
+- Playback controls.
+- Saved episodes.
+- Background audio where supported.
+
+### **Important requirements**
+
+Audio must not simply read an entire PDF aloud.
+
+The system should convert the material into a structured spoken explanation.
+
+A generated two-host podcast might follow:
+
+1. Host introduces the topic.
+2. Host explains the first concept.
+3. Second host asks clarifying questions.
+4. Hosts discuss examples.
+5. Key points are summarised.
+6. A short knowledge challenge is presented.
+
+Generated audio should be clearly labelled as AI-generated.
+
+## **Module K — Gamification and engagement**
+
+P0 · Basic implementation
+
+Borrow Morso's engagement system, but make it serve learning rather than screen time.
+
+### **K1. XP system**
+
+Award XP for:
+
+- Completing lessons.
+- Answering questions correctly.
+- Completing revision sessions.
+- Demonstrating delayed recall.
+- Mastering KCs.
+- Completing mock examinations.
+
+Incorrect answers should not be punished with XP loss.
+
+### **K2. Streaks**
+
+A streak should be based on meaningful learning activity, not simply opening the application.
+
+Allow reasonable flexibility for missed days.
+
+### **K3. Achievements**
+
+Examples:
+
+| Achievement        | Requirement                       |
+| ------------------ | --------------------------------- |
+| First Steps        | Complete first lesson             |
+| Curious Mind       | Complete five lessons             |
+| Recall Champion    | Complete 100 flashcards           |
+| Consistent Learner | Study on seven different days     |
+| Concept Master     | Master ten KCs                    |
+| Exam Ready         | Complete a mock examination       |
+| Deep Thinker       | Successfully explain ten concepts |
+
+### **K4. Levels**
+
+Introduce progression levels based on accumulated learning achievements.
+
+The level should be motivational rather than presented as a scientifically precise measurement of intelligence.
+
+### **K5. Leaderboards**
+
+Optional, not compulsory.
+
+If implemented:
+
+- Use pseudonyms.
+- Allow users to opt out.
+- Avoid exposing personal study data.
+- Avoid rewarding unhealthy amounts of studying.
+- Prefer weekly learning achievements over total screen time.
+
+## **Module L — Learning analytics and progress dashboard**
+
+P0 · Essential
+
+The student should be able to understand their progress at multiple levels.
+
+### **L1. Dashboard metrics**
+
+- Total courses.
+- Lessons completed.
+- Knowledge Components mastered.
+- Pending reviews.
+- Study sessions.
+- Current streak.
+- Upcoming examinations.
+- Weakest concepts.
+- Overall course progress.
+
+### **L2. Subject performance**
+
+[Turn Exam Stress into Exam Confidence | IGCSE, A-Level & IB Exam Prep - Tutopiya](https://images.openai.com/static-rsc-4/61RyvfxRmxPD2DIp061GUc8JJGoQlWEbuId_GdUs32_oSa8FEoREFTs0eo1smtycJHESO74-79CZu9OWGILNXryHGZLApZeY4WxuVPaAL16ZHcUr4-BSDw3QtlxK83iPws-eXRn8W0BCTJNRJYfMoNpu9D44yrWKFXn8AUwdclg?purpose=inline)
+
+[tutopiya.com](https://www.tutopiya.com/newhomepage/?utm_source=chatgpt.com)
+
+For each subject, show:
+
+- Overall mastery.
+- Module mastery.
+- KC-level performance.
+- Accuracy over time.
+- Retention performance.
+- Study activity.
+
+### **L3. Mastery heatmap**
+
+Create a visual map showing which areas need attention.
+
+For example:
+
+**Physics · Topic mastery**
+
+Motion
+
+92%
+
+Forces
+
+78%
+
+Energy
+
+65%
+
+Electricity
+
+38%
+
+Waves
+
+83%
+
+Illustrative mastery dashboard.
+
+### **L4. Learning insights**
+
+The platform should explain patterns such as:
+
+- You are improving in algebra.
+- You repeatedly struggle with unit conversions.
+- You retain definitions well but need more application practice.
+- You have several overdue reviews.
+- You are progressing faster in topics where foundational concepts are mastered.
+
+Insights must be grounded in recorded performance.
+
+## **Module M — Visual learning and interactive simulations**
+
+P2 · Advanced expansion
+
+Inspired by Studley.
+
+This is a future expansion, but the architecture should accommodate it.
+
+Potential subjects:
+
+| Subject     | Interactive experience         |
+| ----------- | ------------------------------ |
+| Biology     | Cell and organ exploration     |
+| Chemistry   | Molecular structures           |
+| Physics     | Motion and electrical circuits |
+| Astronomy   | Solar system                   |
+| Mathematics | Interactive graphs             |
+| Engineering | Circuit and system diagrams    |
+| Geography   | Interactive maps               |
+
+### **Requirements**
+
+- Interactive models.
+- Zoom and rotate.
+- Labels and annotations.
+- Guided exploration.
+- Embedded knowledge checks.
+- Questions linked to relevant KCs.
+- Ability to save learning observations.
+
+Don't build a massive 3D library before proving that the main learning engine works.
+
+Start with interactive 2D diagrams and selected simulations.
+
+# **7. The most important feature: One connected learning workflow**
+
+The product must not feel like a collection of unrelated AI generators.
+
+The entire application should follow one learning lifecycle.
+
+## **The learning lifecycle**
+
+1. **Import**
+
+   The student uploads notes, documents, lectures or chooses a topic.
+2. **Understand**
+
+   AI extracts the material and identifies important concepts.
+3. **Structure**
+
+   The system creates a curriculum, learning objectives and Knowledge Components.
+4. **Teach**
+
+   The system creates short lessons and worked examples.
+5. **Practise**
+
+   Students answer interactive questions.
+6. **Evaluate**
+
+   The system updates individual mastery estimates.
+7. **Adapt**
+
+   Weak concepts receive additional teaching and practice.
+8. **Reinforce**
+
+   Spaced repetition brings previously learned concepts back.
+9. **Assess**
+
+   The student completes mixed-topic tests and mock examinations.
+10. **Improve**
+
+    The system updates the study plan according to new evidence.
+
+This is the product's central experience.
+
+Every feature should contribute to this lifecycle.
+
+# **8. AI architecture and intelligence requirements**
+
+This section is particularly important because the product will depend heavily on AI.
+
+A weak implementation will simply send a PDF to an LLM and ask it to generate a summary.
+
+That may be enough for a prototype, but it is not sufficient for the application described here.
+
+## **8.1 AI subsystem architecture**
+
+**USER INPUT**
+
+PDF · Images · Text · Audio · Video · Topics
+
+**INGESTION PIPELINE**
+
+OCR · Parsing · Transcription · Chunking
+
+**CURRICULUM INTELLIGENCE**
+
+Concept extraction · Knowledge Components · Dependencies
+
+**Lesson engine**
+
+Teaching content
+
+**Exercise engine**
+
+Assessment content
+
+**Tutor engine**
+
+Contextual assistance
+
+**Exam engine**
+
+Study planning
+
+**QUALITY ASSURANCE**
+
+Grounding · Validation · Independent evaluation
+
+**PERSONALISED LEARNING ENGINE**
+
+Mastery · Scheduling · Adaptive recommendations
+
+## **8.2 Recommended AI agents**
+
+I would separate the responsibilities into logical AI services.
+
+| Agent/service        | Responsibility                            |
+| -------------------- | ----------------------------------------- |
+| Document Analyst     | Extract and understand uploaded materials |
+| Curriculum Architect | Generate modules and learning objectives  |
+| KC Extractor         | Identify atomic concepts and skills       |
+| Lesson Generator     | Create instructional lessons              |
+| Exercise Generator   | Create assessment activities              |
+| Exercise Evaluator   | Validate questions and answers            |
+| Tutor                | Answer contextual learning questions      |
+| Answer Grader        | Evaluate constructed responses            |
+| Study Planner        | Create personalised schedules             |
+| Adaptive Engine      | Select the next learning activity         |
+| Audio Generator      | Produce narrated learning resources       |
+
+These do not need to be eleven independently deployed AI agents. Several can use the same model infrastructure with different prompts, tools and structured outputs.
+
+## **8.3 Structured output requirements**
+
+Every AI generation process should return validated structured data.
+
+For example, a generated question should include:
+
+```
+{
+  "type": "multiple_choice",
+  "knowledge_component_id": "kc_001",
+  "question": "What happens to current when voltage increases while resistance remains constant?",
+  "options": [
+    "It increases",
+    "It decreases",
+    "It remains constant",
+    "It becomes zero"
+  ],
+  "correct_answer": "It increases",
+  "explanation": "Ohm's Law states that I = V/R.",
+  "difficulty": "easy",
+  "source_references": [
+    {
+      "document_id": "doc_001",
+      "page": 12
+    }
+  ]
+}
+```
+
+The backend must validate these outputs against schemas before saving or displaying them.
+
+## **8.4 Retrieval-augmented generation**
+
+The AI tutor and content-generation engines should use RAG.
+
+The process:
+
+1. Extract uploaded material.
+2. Split it into meaningful chunks.
+3. Generate embeddings.
+4. Store embeddings in a vector database.
+5. Retrieve relevant chunks for a query.
+6. Pass relevant material to the AI.
+7. Generate an answer with source references.
+8. Validate that the answer is supported.
+
+This helps the tutor remain grounded in the student's material.
+
+It does not guarantee accuracy, so independent checks remain necessary.
+
+## **8.5 AI cost optimisation**
+
+AI generation can become the largest operating expense.
+
+Implement:
+
+- Cached lesson generations.
+- Reuse of previously validated questions.
+- Smaller models for simple classification.
+- More capable models for complex explanations.
+- Batch processing where appropriate.
+- Token limits.
+- Per-user usage quotas.
+- Upload size limits.
+- Background processing.
+- Cost tracking by feature.
+
+Do not regenerate an entire course when a student requests a change to one lesson.
+
+Only regenerate the affected content and any dependent resources.
+
+# **9. Technical architecture**
+
+The recommended architecture should be modular, affordable to operate and easy to expand.
+
+Given your existing familiarity with React, Vite and Supabase, those technologies are a sensible starting point for the first implementation.&#x20;
+
+**Recommended technology stack**
+
+[File:React-icon.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/tjuq8CSZsQxTIdZtFonmGxDMC9ab1kuxbAMTay7xUOjRnFzy6g3DFGnUmpXhbemPkyGR0_vElHKNIctox1iYcGqay3smAf4wC32agNSKIrsOtt8AiamAsaeUtHPTJ31PQ8fxzKCF2EoPNk1sxzHFAlF7n9f5TlmeZ-h4QMBDzyY?purpose=inline)
+
+**Frontend: React + Vite + TypeScript**
+
+Responsive application interface
+
+[Tailwind CSS Logo PNG Vector (SVG) Free Download](https://images.openai.com/static-rsc-4/hCunqWZtSTQOp6kyRy6etYyXPd4hgXgCzyX8xJ4lU5Afpi5X5R1-IRiOZnp4l7GyJ7cfpvqnsgI1Enss4MD3W12uAfvVfaNzZix938uaP-BA39hy-D_Y-glDNRx_NI09r3_Uhr1FI5ooexE7ImJgRF7zHMNC14HvZapPIE6qTkI?purpose=inline)
+
+**Styling: Tailwind CSS**
+
+Consistent design system
+
+[Vercel: Qué es, cómo funciona y para qué sirve en Vibe Coding](https://images.openai.com/static-rsc-4/aK3jlgb5koW8jvp9csdHApJIyRVc7aIX0rGbUfl1r9wb0KL55TAHB71QfhKpLr9GNeYQdC_B-MBye4IOKTJhH_gCEoYBCeA29ZRUVe_V3yW0wmgIhOtq2Pcjnytlmxl7ngmFU8NKi2N7g4kqGGHoVlZkXMiwo3gqsWgztUr7TYw?purpose=inline)
+
+**Backend: Supabase**
+
+PostgreSQL, Auth, Storage and Row Level Security
+
+[PostgreSQL: Re: GUC flags](https://images.openai.com/static-rsc-4/tYM9k7ZsqTOZnRFn4YRgLAmPkpI9gfBEnrEqdv4H-U9dGKqEu-kXlYUaCIa4i1sBU4XehiMrj-Xg6mb10--iiswKea7Nrlw_0pwZo0fQkGzbuRmqzUHZjFEeST62wR3dXVkgB5WiAL2eMz5eizuwHA-RLh5hIGa0jC-UMulY4VA?purpose=inline)
+
+**Database: PostgreSQL**
+
+Relational learning and performance data
+
+[Chatte mit den besten KI-Modellen der Welt.](https://images.openai.com/static-rsc-4/5WMgkKYZPRc8FKemY4U2q-9SgbBfKC6LnjgRJhp12FkyjqYQq4WTU8kliZxAQUobXMJLDXGnT0xo0D9bj1RUhAZeS-AFAyZmL4-OKw_eCN2bGTcubYYvlMYXbichcH6tDbjOAkp088W09tpvel4Hvv9kgFV3iKobqn5tdJksZZU?purpose=inline)
+
+**AI: Model API abstraction**
+
+Multiple models through a secure server-side layer
+
+[Why Cloudflare’s Outage Should Terrify AI-First Startups | by Abhinav | Medium](https://images.openai.com/static-rsc-4/immaY2F7iGiXlnjl5opEhJn-dJ2vLPiGF__x0JKWnog4FoeS1o83qe18--VLoh0Ey30e7AmHN7px_TTSjjYVw49q-c6lcMvIJK7ie22GKE0E9Ugyd5NJelg84iuJRGOB6Dlehx8XinjoFXh1Pd5owFMUL2It4krbatEcv_jB2kU?purpose=inline)
+
+**Deployment: Vercel**
+
+Frontend hosting and deployment
+
+[AI-Discovered Flaw: Redis Flaw (CVE-2025-62507) Allows Remote Code Execution via Stack Buffer Overflow](https://images.openai.com/static-rsc-4/jZGzIH4cDTK2e5h3py_wMFHGzPdpqGPTYuMrEvEoVTP0-QcsLraGGaJvtQfvqlWPAewZNtyX3OZgBehPy5CzzUp77TbqAGkQOvehQ7pFDc5xI25FWlwLCFTiW5QoTrQ9Mfln7vwiaeBGbtB_N8p8KWAwgvAgenbchlT-FqmREuI?purpose=inline)
+
+**Background jobs: Queue service**
+
+Document processing and long-running generation tasks
+
+[Is pgvector Free? Pricing & Free Tier Explained](https://images.openai.com/static-rsc-4/KTU1tQE-NuLK2YdSAGLavwIOWcoAINwzbW3yWB6GqfREKQQZmFIR74Ogl7OUm__VuFIivOYfScFl8m3lUAWxJXMahFEU5i6Pzt2f_WtvKEq8XtZOxl2bh5XeQ-ZOahv0QbifY7waoZQ2DE4U23hKFi4kMHgYtc0XJWkT7EJdLnY?purpose=inline)
+
+**Vector search: pgvector**
+
+Semantic retrieval of course material
+
+The exact deployment and queue provider should be chosen after estimating processing volume. Supabase Edge Functions are useful for lightweight operations, but large file processing and long-running AI jobs should use a suitable worker service rather than depending on a short-lived request.
+
+### **9.1 Backend architecture**
+
+Use a server-side service layer for:
+
+- AI API requests.
+- File-processing orchestration.
+- Document extraction.
+- Course generation.
+- Question validation.
+- Answer grading.
+- Adaptive scheduling.
+- Billing verification.
+
+Never expose model API keys in frontend code.
+
+### **9.2 Suggested database schema**
+
+The following is a proposed logical schema. It is not production SQL.
+
+| Table                | Important fields                                 |
+| -------------------- | ------------------------------------------------ |
+| profiles             | id, name, education_level, preferences           |
+| subjects             | id, user_id, name                                |
+| courses              | id, user_id, title, description, status          |
+| documents            | id, course_id, file_path, processing_status      |
+| document_chunks      | id, document_id, content, page_number, embedding |
+| modules              | id, course_id, title, position                   |
+| lessons              | id, module_id, title, content, position          |
+| learning_objectives  | id, lesson_id, description                       |
+| knowledge_components | id, course_id, name, description                 |
+| kc_dependencies      | prerequisite_id, dependent_id                    |
+| lesson_kcs           | lesson_id, kc_id                                 |
+| exercises            | id, kc_id, type, question_data                   |
+| exercise_attempts    | id, user_id, exercise_id, answer, result         |
+| mastery_records      | id, user_id, kc_id, mastery_score                |
+| flashcards           | id, user_id, kc_id, front, back                  |
+| flashcard_reviews    | id, user_id, flashcard_id, rating, next_review   |
+| study_plans          | id, user_id, course_id, exam_date                |
+| study_tasks          | id, plan_id, task_type, due_date, status         |
+| tutor_conversations  | id, user_id, course_id                           |
+| tutor_messages       | id, conversation_id, role, content               |
+| achievements         | id, name, criteria                               |
+| user_achievements    | user_id, achievement_id, earned_at               |
+| subscriptions        | id, user_id, plan, status                        |
+
+Additional tables should support generation jobs, AI evaluations, notifications, audit events and usage accounting.
+
+### **9.3 Security requirements**
+
+- Row Level Security on user-owned records.
+- Private document storage.
+- Signed file URLs.
+- Server-side API key management.
+- Rate limiting.
+- Input validation.
+- Secure authentication.
+- Database backups.
+- Deletion and export workflows.
+- Logging without unnecessarily retaining sensitive document contents.
+
+For younger students, implement age-appropriate privacy controls, minimise data collection and assess the applicable child-data and education privacy requirements in the markets where the product operates.
+
+# **10. User experience and visual design requirements**
+
+The application should feel premium, focused and modern.
+
+I would avoid making it look like a traditional school portal.
+
+### **10.1 Design direction**
+
+## **Dark learning**
+
+Focused study workspace
+
+Deep navy · Slate · Indigo
+
+## **Light learning**
+
+Clean and readable workspace
+
+Off-white · White · Indigo · Green
+
+Recommended characteristics:
+
+- Modern typography.
+- Generous spacing.
+- Rounded but restrained cards.
+- Consistent iconography.
+- Smooth, subtle transitions.
+- Clear progress indicators.
+- Strong visual hierarchy.
+- Excellent mathematical notation rendering.
+- Accessible colour contrast.
+- Responsive desktop and mobile layouts.
+
+### **10.2 Responsive behaviour**
+
+Desktop:
+
+- Persistent sidebar.
+- Large central learning area.
+- Optional contextual tutor panel.
+- Wider analytics.
+
+Tablet:
+
+- Collapsible navigation.
+- Adaptive lesson layouts.
+- Side-by-side panels where practical.
+
+Mobile:
+
+- Bottom navigation.
+- Single-column lessons.
+- Touch-friendly exercises.
+- Simplified tutor interface.
+- Preserved progress and synchronisation.
+
+### **10.3 Accessibility**
+
+Support:
+
+- Keyboard navigation.
+- Screen readers.
+- Reduced motion.
+- Adjustable text sizes.
+- High contrast.
+- Clear focus indicators.
+- Text alternatives for important diagrams.
+- Captions and transcripts for audio/video.
+
+# **11. Monetisation and subscription requirements**
+
+I recommend a freemium business model.
+
+The free version must provide a genuinely useful learning experience. It should not be a glorified demo.
+
+The paid version should increase capacity and unlock advanced workflows.
+
+### **Proposed plans**
+
+PLAN 01
+
+# **Free**
+
+# **$0**
+
+**For students exploring the platform**
+
+- Two active courses.
+- Limited monthly AI lesson generation.
+- Basic flashcards.
+- Basic quizzes.
+- Daily practice.
+- Basic mastery dashboard.
+- Limited tutor allowance.
+
+PLAN 02
+
+# **Plus**
+
+# **$4.99/month**
+
+**For regular students**
+
+- More active courses.
+- Larger document allowance.
+- Higher lesson-generation allowance.
+- Full flashcard system.
+- Adaptive learning.
+- Exam preparation.
+- More AI tutor usage.
+- Audio summaries.
+- Advanced analytics.
+
+PLAN 03
+
+# **Pro**
+
+# **$9.99/month**
+
+**For intensive learners**
+
+- Higher AI usage limits.
+- Larger uploads.
+- More audio generation.
+- Advanced mock examinations.
+- Priority processing.
+- Advanced tutor capabilities.
+- Expanded learning analytics.
+
+These are proposed test prices, not competitor prices or a validated pricing strategy.
+
+### **Important regional consideration**
+
+For an international student audience, don't assume everyone can conveniently pay in USD.
+
+Consider:
+
+- Local currency display.
+- Regionally appropriate payment methods.
+- Transparent billing.
+- Monthly and annual options.
+- Clear usage allowances.
+- No surprise renewals.
+
+For Nigeria, investigate suitable payment providers and local payment acceptance before choosing the billing architecture.
+
+### **Monetisation rules**
+
+Do not charge separately for every basic study activity.
+
+Students should not have to pay extra every time they want to:
+
+- Review a flashcard.
+- See an explanation.
+- Revisit an old lesson.
+- Check their mastery.
+
+Charge for resource-intensive features and expanded capacity, not for the basic ability to learn.
+
+# **12. Product scope and development priorities**
+
+The biggest danger in building this application is attempting to implement all three competitors simultaneously.
+
+That would create a very large, expensive and difficult-to-debug first release.
+
+I recommend three development stages.
+
+## **Phase 1 — MVP**
+
+Launch requirement
+
+The MVP should deliver one complete learning journey.
+
+| Feature                           | Priority |
+| --------------------------------- | -------- |
+| Authentication                    | P0       |
+| User onboarding                   | P0       |
+| Dashboard                         | P0       |
+| PDF and text upload               | P0       |
+| Document extraction               | P0       |
+| Topic-based course generation     | P0       |
+| Curriculum editor                 | P0       |
+| Knowledge Component extraction    | P0       |
+| Short AI lessons                  | P0       |
+| Multiple-choice exercises         | P0       |
+| Fill-in-the-blank exercises       | P0       |
+| Flashcards                        | P0       |
+| Basic AI tutor                    | P0       |
+| Answer feedback                   | P0       |
+| Basic mastery tracking            | P0       |
+| Adaptive question recommendations | P0       |
+| Study history                     | P0       |
+| Mobile-responsive interface       | P0       |
+
+**MVP objective:** A student can upload material, receive a structured course, study it, practise, receive feedback and see their weaknesses.
+
+That is the minimum product worth launching.
+
+## **Phase 2 — Full study platform**
+
+Post-MVP
+
+| Feature                         | Priority |
+| ------------------------------- | -------- |
+| Audio and video ingestion       | P1       |
+| YouTube lecture processing      | P1       |
+| Written-answer grading          | P1       |
+| Matching and ordering exercises | P1       |
+| Exam preparation planner        | P1       |
+| Mock examination engine         | P1       |
+| Spaced repetition scheduler     | P1       |
+| XP and streaks                  | P1       |
+| Achievements                    | P1       |
+| Advanced mastery dashboard      | P1       |
+| Podcast generation              | P1       |
+| More sophisticated RAG tutor    | P1       |
+| Cross-device session recovery   | P1       |
+
+## **Phase 3 — Advanced learning environment**
+
+Expansion
+
+| Feature                     | Priority |
+| --------------------------- | -------- |
+| Interactive 3D simulations  | P2       |
+| Voice-based tutor           | P2       |
+| Interactive diagrams        | P2       |
+| Study groups                | P2       |
+| Collaborative courses       | P2       |
+| Teacher dashboards          | P2       |
+| Shared study sets           | P2       |
+| Advanced learning analytics | P2       |
+| Institution accounts        | P2       |
+| Additional languages        | P2       |
+
+### **Features I would deliberately postpone**
+
+- Social media feeds.
+- Public chatrooms.
+- Complicated multiplayer learning games.
+- A massive 3D simulation library.
+- AI avatars.
+- Elaborate leaderboards.
+- Too many customisation options.
+
+These can consume considerable development time without proving that the core product works.
+
+# **13. Detailed user journeys**
+
+These are the most important workflows the development team should implement and test.
+
+## **Journey 1: A student creates their first course**
+
+1. Student registers and completes onboarding.
+2. Clicks **Create a course**.
+3. Chooses Upload Material or Enter a Topic.
+4. Uploads a PDF containing lecture notes.
+5. System extracts and processes the material.
+6. AI identifies modules, lessons and Knowledge Components.
+7. Student reviews and edits the curriculum.
+8. Student clicks **Start learning**.
+9. First lesson opens with an explanation and worked example.
+10. Student completes an interactive knowledge check.
+11. Mastery information is updated.
+12. Next recommended learning activity appears.
+
+**Success condition:** The student can go from an uploaded document to their first meaningful learning activity without manually creating study resources.
+
+## **Journey 2: A student struggles with a concept**
+
+1. Student answers several questions incorrectly.
+2. Adaptive engine detects a recurring weakness.
+3. System identifies the relevant KC.
+4. Checks prerequisite knowledge.
+5. Recommends a remedial lesson.
+6. AI tutor explains the concept differently.
+7. Student attempts a simpler question.
+8. Difficulty gradually increases.
+9. System reassesses the original skill.
+10. Next review is scheduled.
+
+**Success condition:** The application doesn't just tell students that they're wrong. It helps them understand and overcome the underlying difficulty.
+
+## **Journey 3: A student prepares for an examination**
+
+1. Student creates an examination plan.
+2. Enters the subject and examination date.
+3. Selects relevant study materials.
+4. System evaluates curriculum coverage and current mastery.
+5. AI generates a daily revision schedule.
+6. Student completes lessons and practice sessions.
+7. System schedules weak-topic revision.
+8. Student completes a timed mock examination.
+9. Performance report identifies weaknesses.
+10. Remaining study time is adjusted.
+
+**Success condition:** Students can understand their preparation level and receive a practical plan for improving it.
+
+# **14. Non-functional requirements**
+
+These requirements are just as important as the visible features.
+
+| Area              | Requirement                                                       |
+| ----------------- | ----------------------------------------------------------------- |
+| Performance       | Common dashboard interactions should feel immediate               |
+| Course generation | Provide a clear progress state; target a fast first usable result |
+| Reliability       | Generation failures must not destroy saved work                   |
+| Scalability       | Support increasing concurrent users and processing jobs           |
+| Security          | Protect private documents and user records                        |
+| Availability      | Target 99.5% monthly availability initially                       |
+| Responsive design | Support desktop, tablet and mobile                                |
+| Accessibility     | Follow WCAG 2.2 AA as the target                                  |
+| Synchronisation   | Persist progress across devices                                   |
+| Observability     | Log generation failures, latency and costs                        |
+| Data integrity    | Preserve attempts and learning history                            |
+| Export            | Allow users to export their learning materials                    |
+| Privacy           | Support account and data deletion                                 |
+
+### **Performance targets**
+
+Proposed engineering targets:
+
+- Dashboard initial usable render: under 3 seconds on a reasonable connection.
+- Common interactions: under 300 milliseconds where practical.
+- Background processing: visible progress and recoverable job states.
+- Course generation: target an initial usable course within 30–60 seconds for ordinary supported inputs, subject to document size and model availability.
+- No lost exercise attempts after a successful submission.
+- Tutor responses should stream where supported.
+
+These are targets to measure, not guaranteed results.
+
+# **15. Quality assurance and educational integrity**
+
+I would make educational accuracy a first-class product requirement.
+
+This is where the application can borrow Sizzle's most valuable engineering decision.
+
+### **15.1 Generation validation**
+
+Every generated lesson and exercise should pass appropriate checks.
+
+**Content validation**
+
+- Does the content answer the intended learning objective?
+- Is it consistent with the source material?
+- Are important facts supported?
+- Are mathematical calculations correct?
+- Is the language appropriate for the learner?
+
+**Question validation**
+
+- Is there one defensible correct answer?
+- Are distractors plausible?
+- Does the question actually test its assigned KC?
+- Is the explanation correct?
+- Is the difficulty appropriate?
+
+**Source validation**
+
+- Does the source reference exist?
+- Is the cited page correct?
+- Does the source support the statement?
+- Are conflicts between documents identified?
+
+### **15.2 Human feedback**
+
+Include a feedback mechanism:
+
+- Report incorrect explanation.
+- Report incorrect question.
+- Report broken diagram.
+- Suggest a correction.
+- Request alternative explanation.
+
+Reported content should be flagged for review and, where appropriate, removed from active practice until validated.
+
+### **15.3 AI uncertainty**
+
+The application should distinguish between:
+
+- Verified against the supplied source.
+- Supported by an external reference.
+- AI-generated explanation without source verification.
+- Uncertain or conflicting information.
+
+Never invent source citations.
+
+### **15.4 Academic integrity**
+
+The tutor should prioritise teaching and explanation rather than facilitating dishonest submission of assessed work.
+
+It should support practice, feedback and learning without claiming that generated answers are guaranteed to be accepted by a teacher or examination board.
+
+# **16. Product analytics and success metrics**
+
+The application should measure whether students are learning, not just whether they are using it.
+
+### **North Star Metric**
+
+**Weekly Active Mastered Knowledge Components (WAMKC)**
+
+The number of distinct Knowledge Components per active learner that meet the product's defined mastery criteria during a rolling weekly period.
+
+This is more meaningful than counting uploads, generated flashcards or minutes spent.
+
+### **Supporting metrics**
+
+| Metric                  | What it measures                                        |
+| ----------------------- | ------------------------------------------------------- |
+| Activation rate         | Users who complete their first meaningful study session |
+| Course creation rate    | Users who create a course                               |
+| Lesson completion rate  | Students completing generated lessons                   |
+| Exercise accuracy       | Performance across questions                            |
+| KC mastery rate         | Concepts reaching mastery                               |
+| Delayed recall rate     | Concepts successfully recalled later                    |
+| Weekly retention        | Students returning to learn                             |
+| Exam plan completion    | Students following revision schedules                   |
+| Tutor resolution rate   | Tutor conversations leading to successful understanding |
+| Generation failure rate | AI pipeline reliability                                 |
+| Content rejection rate  | Quality-control effectiveness                           |
+| Cost per mastered KC    | AI and infrastructure cost efficiency                   |
+
+### **Initial targets to validate**
+
+These are proposed hypotheses for an early product, not industry benchmarks.
+
+## **Early product targets**
+
+First meaningful study session
+
+**70%**
+
+First course creation
+
+**60%**
+
+Weekly learner retention
+
+**30%**
+
+Successful content generation
+
+**95%**
+
+Exercise quality approval
+
+**90%**
+
+Illustrative targets for initial product validation. Measure against clearly defined event denominators.
+
+I would also run controlled learning-outcome evaluations.
+
+For example, compare:
+
+- Students who only read generated lessons.
+- Students who read lessons and complete active recall.
+- Students who receive adaptive, spaced practice.
+
+Measure performance on delayed assessments rather than relying solely on immediate quiz scores.
+
+# **17. Risks and mitigation**
+
+| Risk                        | Severity | Mitigation                                    |
+| --------------------------- | -------- | --------------------------------------------- |
+| AI hallucinations           | Critical | Source grounding and independent evaluation   |
+| Poor question quality       | High     | Multi-stage validation                        |
+| Expensive generation        | High     | Caching, model routing and quotas             |
+| Complex document extraction | High     | Robust parsers and extraction previews        |
+| Incorrect mastery scores    | High     | Calibrate against delayed assessments         |
+| Too many features           | High     | Strict phased development                     |
+| Student disengagement       | High     | Short sessions and meaningful recommendations |
+| Poor mobile experience      | Medium   | Mobile-first testing                          |
+| Data exposure               | Critical | RLS, secure storage and access controls       |
+| Unreliable exam predictions | High     | Transparent evidence-based prioritisation     |
+
+### **Three particularly important risks**
+
+**1. Mistaking AI-generated content for verified educational content**
+
+This can damage the product's credibility very quickly.
+
+A beautiful interface cannot compensate for incorrect explanations.
+
+**2. Building too many features before the learning engine works**
+
+The application should be able to deliver one excellent course-generation and adaptive-learning experience before adding podcasts, simulations and social features.
+
+**3. Gamifying the wrong behaviour**
+
+Do not reward students simply for spending more time on the application.
+
+Reward meaningful progress, recall and understanding.
+
+# **18. Recommended development roadmap**
+
+I would approach development through eight milestones.
+
+1. **Milestone 1 — Foundation**
+
+   First priority
+
+   Authentication, database, dashboard, navigation, profile and design system.
+2. **Milestone 2 — Document intelligence**
+
+   File uploads, parsing, OCR, text extraction, source references and processing jobs.
+3. **Milestone 3 — Curriculum intelligence**
+
+   Topic generation, document analysis, curriculum structure, Knowledge Components and dependency relationships.
+4. **Milestone 4 — Learning experience**
+
+   Lesson generation, mathematical rendering, interactive questions, explanations and flashcards.
+5. **Milestone 5 — Adaptive engine**
+
+   Attempts, mastery tracking, prerequisite detection, recommendations and spaced repetition.
+6. **Milestone 6 — Personal tutor**
+
+   RAG, contextual conversations, source citations, answer grading and remedial teaching.
+7. **Milestone 7 — Examination preparation**
+
+   Study plans, mock tests, analytics and performance reports.
+8. **Milestone 8 — Launch readiness**
+
+   Billing, security review, performance testing, accessibility, monitoring and user testing.
+
+### **Suggested development order**
+
+Build the platform vertically rather than completing every backend module before starting the interface.
+
+For example, Milestone 4 should produce a complete working journey: upload → generate course → open lesson → answer question → save result.
+
+That makes it easier to discover problems early.
+
+# **19. Final product differentiation**
+
+Here is what I believe should ultimately distinguish this application from its three competitors.
+
+| Competitor advantage            | Our implementation                      |
+| ------------------------------- | --------------------------------------- |
+| Sizzle's KC decomposition       | Full knowledge graph                    |
+| Sizzle's adaptive Feed Composer | Personalised learning recommendations   |
+| Sizzle's AI quality evaluation  | Independent content validation          |
+| Studley's universal ingestion   | Multi-format learning library           |
+| Studley's study formats         | Unified resource generation             |
+| Studley's contextual tutor      | Tutor with course and mastery awareness |
+| Studley's exam preparation      | Adaptive examination planner            |
+| Morso's bite-sized lessons      | Short, structured lessons               |
+| Morso's habit system            | Learning-based XP and streaks           |
+| Morso's Intellect Score         | Explainable learning analytics          |
+
+## **The five features I would make exceptional**
+
+Rather than competing with Studley on the number of features, make these five experiences outstanding:
+
+[University AI Dashboard by Tobias Schmidt on Dribbble](https://images.openai.com/static-rsc-4/SaxHeYCrjZqn0T3C98PbD2PkrQwJZTVyj7lJ9g5ldMa00OrW6lXfFxlkLreqYkCy2oXRq1DJMMlh_GgODCF2s_-SZhtm7H7q9irnlgEsw6O0vGRu1uzXUa9dozKHnatWEIJkgFEbuwtUbgU7McTA93nkBuEFrKdgZiTWmZaf034?purpose=inline)
+
+**1. The Course Builder**
+
+Upload anything and receive an intelligent, editable curriculum with lessons, concepts and dependencies.
+
+[Learn Your Way: Reimagining textbooks with generative AI](https://images.openai.com/static-rsc-4/MyiFrdG-bUwzu-nZcbEJvZbjqMoBTL-Nj77UhvFbNEhR_PWaCTy82MJf_z8IKsGk7Uem7zjDyFZVc9c-teaMmSSAt0aj_iagBrrTBRdz8z3Qc-UHfSi_X28LWbPV2dCL-2ohzksswRMHzb2BB1tZWZ0XX0PvZPf_Q97wboQ7hc4?purpose=inline)
+
+**2. The Learning Experience**
+
+Beautiful, understandable, short lessons with examples, diagrams and interactive activities.
+
+[Artificial Intelligence's Profound Influence on Higher Educa](https://images.openai.com/static-rsc-4/M7LQLv-eJ4st_RnZ0jCFubFD6AvAsh1RZoAvcpyQjYWCLcEzsCnXc01Wo6v6xqqiMlBnufWae7NuFrqA0cu5uT1_Pfnumddwt5kUfWQ6_AHxdiCqH7ZPgry-bSHeq4WkcAXdu7KtuxYcQT6GY9Due9pDayGSKz4W_74oaCv62Fo?purpose=inline)
+
+**3. The Intelligence Engine**
+
+Identify what students understand, what they struggle with and exactly what they should practise next.
+
+[AI-powered tutor Khanmigo by Khan Academy: Your 24/7 homework helper](https://images.openai.com/static-rsc-4/_ImR_DMRDevViiTkm6P2IXaiX4bU7BSw3I0dbItnuemyG8KKWuMHNpq59y83nJIoa-sKiMjSgJIYS5KrWvk6WMJF1de0zSOh57tegMGC-uG5C_GloAxxQvuttKbZ-y2aImEclTE1LnenBKqg41-V08TgGjt2xrEEMAz1KPJ9i7w?purpose=inline)
+
+**4. The Personal Tutor**
+
+A tutor that understands the student's actual course, source materials, mistakes and progress.
+
+[Examination Management System | RexoCampus](https://images.openai.com/static-rsc-4/FJ0AUAHaIAgaYlvqA0cVuWvZLbDcRZ1ho0Hw7BdtvEGGLET-4eQo7Kwt6g1t7mX2Y3LyDt9d_ZYeKvg0d2H71aIAmn6Tdqap8EzTGCbJFKd-JHwkFEnx2EbEUR8ImXkMsMGK9nUP8284pMHbPLcxvCfNYRSmvdvwt5Na-MIO50g?purpose=inline)
+
+**5. The Exam Preparation System**
+
+Turn examination dates and course materials into an achievable daily learning plan, supported by mock examinations.
+
+# **20. Final product recommendation**
+
+My strongest recommendation is to position this product as an **AI learning operating system**, not simply an AI study assistant.
+
+The distinction is significant.
+
+A study assistant helps students when they ask questions.
+
+An AI learning operating system manages the entire learning process:
+
+- It knows what the student is learning.
+- It understands the course structure.
+- It identifies the skills required.
+- It knows which concepts have been practised.
+- It estimates what the student understands.
+- It identifies weaknesses.
+- It decides what to teach next.
+- It schedules future revisions.
+- It measures whether learning has actually happened.
+
+That is a much stronger product proposition.
+
+# **The product in one sentence**
+
+An intelligent platform that transforms any learning material into a personalised curriculum, teaches it through interactive lessons, continuously adapts to the student's understanding, and prepares them to demonstrate what they have learned.
+
+**The strategic formula**
+
+**Sizzle**
+
+Intelligence
+
+**Studley**
+
+Capability
+
+**Morso**
+
+Engagement
+
+# **One unified learning platform**
+
+Understand · Learn · Practise · Master
+
+# **21. What I would build first**
+
+If I were responsible for turning this PRD into a real application, I would prioritise the following first release:
+
+1. A premium, responsive dashboard.
+2. Account creation and onboarding.
+3. PDF, image and text uploads.
+4. An AI document-processing pipeline.
+5. Automatic curriculum generation.
+6. Knowledge Component extraction.
+7. An editable course outline.
+8. Interactive lessons.
+9. Multiple-choice, fill-in-the-blank and written exercises.
+10. Flashcards.
+11. Contextual AI tutor.
+12. Individual KC mastery tracking.
+13. Basic adaptive learning recommendations.
+14. A personal study planner.
+
+Everything else can follow.
+
+**The single most important technical decision:** Build the Knowledge Component and mastery system as the foundation of the entire platform. Lessons, flashcards, quizzes, tutor conversations and examination plans should all connect to it.
+
+That is how you avoid ending up with five different AI tools that happen to share the same login.
+
+## **22. Research references and source material**
+
+These are the primary sources I would retain alongside the PRD for future product and engineering decisions.
+
+**Sizzle**
+
+- [Sizzle official website and shutdown announcement](https://web.szl.ai/?utm_source=chatgpt.com)
+- [From Sizzle AI to Campus — product architecture and learning philosophy](https://forever21.campus.edu/blog/ai-at-campus/from-sizzle-ai-to-campus?utm_source=chatgpt.com)
+- [Sizzle Help Centre](https://web.szl.ai/help?utm_source=chatgpt.com)
+- [TechCrunch — Sizzle's original product direction](https://techcrunch.com/2023/09/20/former-meta-ai-vp-debuts-sizzle-an-ai-powered-learning-app-and-chatbot/?utm_source=chatgpt.com)
+
+**Studley**
+
+- [Official product website](https://www.studley.ai/?utm_source=chatgpt.com)
+- [Official pricing and plan comparison](https://www.studley.ai/pricing?utm_source=chatgpt.com)
+- [Google Play product listing](https://play.google.com/store/apps/details?id=ai.studley.app\&utm_source=chatgpt.com)
+- [Nigerian App Store listing](https://apps.apple.com/ng/app/studley-ai-study-tutor/id6744783834?utm_source=chatgpt.com)
+
+**Morso**
+
+- [Official product website](https://www.morso.app/?utm_source=chatgpt.com)
+- [AI study app and product philosophy](https://www.morso.app/ai-study-app?utm_source=chatgpt.com)
+- [Company and product overview](https://www.morso.app/about?utm_source=chatgpt.com)
+- [Official pricing](https://www.morso.app/pricing?utm_source=chatgpt.com)
+
+**Learning science**
+
+- [Roediger & Karpicke (2006) — Test-Enhanced Learning](https://doi.org/10.1111/j.1467-9280.2006.01693.x?utm_source=chatgpt.com)
+- [Koedinger, Corbett & Perfetti (2012) — Knowledge-Learning-Instruction Framework](https://doi.org/10.1111/j.1551-6709.2012.01245.x?utm_source=chatgpt.com)
+
+**My concluding advice:** Don't start by building the entire feature list. Start by making one student experience genuinely excellent: upload a difficult lecture, receive a well-structured course, understand the material through a good lesson, answer meaningful questions, discover a weakness and receive a useful explanation. If that experience works reliably, you have the foundation for a very compelling product.

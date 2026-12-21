@@ -1,0 +1,298 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Learner profile, onboarding preferences, theme setting, and XP/streak state.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "email": { "type": "string", "maxLength": 200 },
+        "educationLevel": { "type": "string", "enum": ["secondary", "undergraduate", "postgraduate", "independent"] },
+        "learningGoal": { "type": "string", "maxLength": 200 },
+        "subjects": { "type": "array", "description": "Up to 15 selected subjects" },
+        "learningPreference": { "type": "string", "enum": ["short_lessons", "detailed", "practice_heavy", "visual", "balanced"] },
+        "themePreference": { "type": "string", "enum": ["light", "dark"] },
+        "onboardingCompleted": { "type": "boolean" },
+        "seededSample": { "type": "boolean" },
+        "xp": { "type": "number" },
+        "level": { "type": "number" },
+        "streakDays": { "type": "number" },
+        "lastStudyDate": { "type": "string", "maxLength": 32 },
+        "dailyGoalMinutes": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "educationLevel", "learningPreference", "themePreference", "onboardingCompleted", "seededSample", "xp", "level", "streakDays", "dailyGoalMinutes", "createdAt", "updatedAt"]
+    },
+    "StudyMaterial": {
+      "title": "StudyMaterial",
+      "description": "Uploaded source material metadata organized by folder.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "folder": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "fileType": { "type": "string", "enum": ["pdf", "image", "docx", "pptx", "txt", "pasted"] },
+        "status": { "type": "string", "enum": ["processing", "ready", "error"] },
+        "errorMessage": { "type": "string", "maxLength": 500 },
+        "summary": { "type": "string", "maxLength": 2000 },
+        "chunkCount": { "type": "number" },
+        "courseIds": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "folder", "fileType", "status", "summary", "chunkCount", "courseIds", "createdAt", "updatedAt"]
+    },
+    "MaterialChunk": {
+      "title": "MaterialChunk",
+      "description": "Extracted text chunk with source page or section citation.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "materialId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "index": { "type": "number" },
+        "heading": { "type": "string", "maxLength": 200 },
+        "pageOrSection": { "type": "string", "maxLength": 80 },
+        "content": { "type": "string", "minLength": 1, "maxLength": 8000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "materialId", "index", "heading", "pageOrSection", "content", "createdAt"]
+    },
+    "Course": {
+      "title": "Course",
+      "description": "Structured course outline with modules and ordered lessons.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "description": { "type": "string", "maxLength": 1500 },
+        "subject": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "difficulty": { "type": "string", "enum": ["basic", "intermediate", "advanced"] },
+        "sourceType": { "type": "string", "enum": ["material", "topic", "sample"] },
+        "materialIds": { "type": "array" },
+        "examDate": { "type": "string", "maxLength": 32 },
+        "modules": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "description", "subject", "difficulty", "sourceType", "materialIds", "modules", "createdAt", "updatedAt"]
+    },
+    "KnowledgeComponent": {
+      "title": "KnowledgeComponent",
+      "description": "Atomic assessable skill with prerequisites and multi-dimensional mastery tracking.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "code": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "description": { "type": "string", "maxLength": 1000 },
+        "learningObjective": { "type": "string", "maxLength": 500 },
+        "prerequisiteKcIds": { "type": "array" },
+        "sourceRefs": { "type": "array" },
+        "difficulty": { "type": "string", "enum": ["basic", "intermediate", "advanced"] },
+        "masteryScore": { "type": "number" },
+        "masteryStatus": { "type": "string", "enum": ["unseen", "learning", "familiar", "proficient", "mastered"] },
+        "accuracy": { "type": "number" },
+        "consistency": { "type": "number" },
+        "delayedRecall": { "type": "number" },
+        "difficultyScore": { "type": "number" },
+        "explanationScore": { "type": "number" },
+        "attemptsCount": { "type": "number" },
+        "lastPracticedAt": { "type": "string", "maxLength": 40 },
+        "nextReviewAt": { "type": "string", "maxLength": 40 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "courseId", "code", "name", "description", "learningObjective", "prerequisiteKcIds", "sourceRefs", "difficulty", "masteryScore", "masteryStatus", "accuracy", "consistency", "delayedRecall", "difficultyScore", "explanationScore", "attemptsCount", "updatedAt"]
+    },
+    "LessonContent": {
+      "title": "LessonContent",
+      "description": "Structured 5-8 minute interactive lesson with worked example, diagram, and retrieval check.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "moduleId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "difficulty": { "type": "string", "enum": ["basic", "intermediate", "advanced"] },
+        "estimatedMinutes": { "type": "number" },
+        "learningObjective": { "type": "string", "maxLength": 500 },
+        "introduction": { "type": "string", "maxLength": 4000 },
+        "coreExplanation": { "type": "string", "maxLength": 12000 },
+        "workedExample": { "type": "string", "maxLength": 6000 },
+        "visualAid": { "type": "object" },
+        "misconceptions": { "type": "array" },
+        "knowledgeCheck": { "type": "object" },
+        "summary": { "type": "string", "maxLength": 3000 },
+        "kcIds": { "type": "array" },
+        "sourceRefs": { "type": "array" },
+        "completed": { "type": "boolean" },
+        "checkPassed": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "courseId", "moduleId", "title", "difficulty", "estimatedMinutes", "learningObjective", "introduction", "coreExplanation", "workedExample", "misconceptions", "knowledgeCheck", "summary", "kcIds", "sourceRefs", "completed", "checkPassed", "updatedAt"]
+    },
+    "Exercise": {
+      "title": "Exercise",
+      "description": "Quality-verified interactive exercise across 6 formats linked to a KC.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "kcId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "type": { "type": "string", "enum": ["multiple_choice", "fill_blank", "matching", "ordering", "find_mistake", "explain_it"] },
+        "difficulty": { "type": "string", "enum": ["basic", "intermediate", "advanced"] },
+        "prompt": { "type": "string", "minLength": 1, "maxLength": 3000 },
+        "data": { "type": "object" },
+        "explanation": { "type": "string", "maxLength": 3000 },
+        "sourceRefs": { "type": "array" },
+        "qaVerified": { "type": "boolean" },
+        "qaNotes": { "type": "string", "maxLength": 500 },
+        "reported": { "type": "boolean" },
+        "savedToRevision": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "courseId", "kcId", "type", "difficulty", "prompt", "data", "explanation", "sourceRefs", "qaVerified", "reported", "savedToRevision", "createdAt"]
+    },
+    "Flashcard": {
+      "title": "Flashcard",
+      "description": "Spaced-repetition flashcard linked to a Knowledge Component.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "kcId": { "type": "string", "maxLength": 128 },
+        "deckName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "front": { "type": "string", "minLength": 1, "maxLength": 1500 },
+        "back": { "type": "string", "minLength": 1, "maxLength": 3000 },
+        "sourceRef": { "type": "string", "maxLength": 200 },
+        "difficulty": { "type": "string", "enum": ["basic", "intermediate", "advanced"] },
+        "easeFactor": { "type": "number" },
+        "intervalDays": { "type": "number" },
+        "repetitions": { "type": "number" },
+        "nextReviewAt": { "type": "string", "maxLength": 40 },
+        "lastRating": { "type": "string", "maxLength": 20 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "courseId", "kcId", "deckName", "front", "back", "difficulty", "easeFactor", "intervalDays", "repetitions", "nextReviewAt", "createdAt", "updatedAt"]
+    },
+    "PracticeAttempt": {
+      "title": "PracticeAttempt",
+      "description": "Immutable record of an exercise attempt for mastery and analytics.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "kcId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "exerciseId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "exerciseType": { "type": "string", "maxLength": 40 },
+        "isCorrect": { "type": "boolean" },
+        "score": { "type": "number" },
+        "xpAwarded": { "type": "number" },
+        "feedback": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "courseId", "kcId", "exerciseId", "exerciseType", "isCorrect", "score", "xpAwarded", "feedback", "createdAt"]
+    },
+    "ExamPlan": {
+      "title": "ExamPlan",
+      "description": "Exam preparation plan with daily schedule, priorities, and mock exam reports.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "courseId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subject": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "examDate": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "dailyMinutes": { "type": "number" },
+        "syllabusNotes": { "type": "string", "maxLength": 3000 },
+        "topicPriorities": { "type": "array" },
+        "tasks": { "type": "array" },
+        "mockReports": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "courseId", "subject", "examDate", "dailyMinutes", "syllabusNotes", "topicPriorities", "tasks", "mockReports", "updatedAt"]
+    },
+    "TutorThread": {
+      "title": "TutorThread",
+      "description": "Contextual AI tutor conversation history tied to course, lesson, and KC.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "courseId": { "type": "string", "maxLength": 128 },
+        "lessonId": { "type": "string", "maxLength": 128 },
+        "kcId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "mode": { "type": "string", "enum": ["explain", "deep_dive", "socratic", "worked_example", "misconception", "exam_prep"] },
+        "messages": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "courseId", "lessonId", "kcId", "title", "mode", "messages", "updatedAt"]
+    },
+    "AchievementRecord": {
+      "title": "AchievementRecord",
+      "description": "Unlocked learner achievement milestone.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "key": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 300 },
+        "earnedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "key", "title", "description", "earnedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Learner profile and progression state owned by userId."
+    },
+    "/users/{userId}/materials/{materialId}": {
+      "schema": { "$ref": "#/entities/StudyMaterial" },
+      "description": "Uploaded study material documents."
+    },
+    "/users/{userId}/materials/{materialId}/chunks/{chunkId}": {
+      "schema": { "$ref": "#/entities/MaterialChunk" },
+      "description": "Extracted text chunks for source-grounded retrieval."
+    },
+    "/users/{userId}/courses/{courseId}": {
+      "schema": { "$ref": "#/entities/Course" },
+      "description": "Generated and editable study courses."
+    },
+    "/users/{userId}/courses/{courseId}/kcs/{kcId}": {
+      "schema": { "$ref": "#/entities/KnowledgeComponent" },
+      "description": "Atomic Knowledge Components and mastery tracking per course."
+    },
+    "/users/{userId}/courses/{courseId}/lessons/{lessonId}": {
+      "schema": { "$ref": "#/entities/LessonContent" },
+      "description": "Generated structured lessons per course."
+    },
+    "/users/{userId}/exercises/{exerciseId}": {
+      "schema": { "$ref": "#/entities/Exercise" },
+      "description": "Quality-checked multi-format exercises owned by the learner."
+    },
+    "/users/{userId}/flashcards/{cardId}": {
+      "schema": { "$ref": "#/entities/Flashcard" },
+      "description": "Spaced-repetition flashcards."
+    },
+    "/users/{userId}/attempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/PracticeAttempt" },
+      "description": "Immutable practice attempt logs."
+    },
+    "/users/{userId}/examPlans/{planId}": {
+      "schema": { "$ref": "#/entities/ExamPlan" },
+      "description": "Exam preparation plans and mock exam reports."
+    },
+    "/users/{userId}/tutorThreads/{threadId}": {
+      "schema": { "$ref": "#/entities/TutorThread" },
+      "description": "Contextual AI tutor conversation threads."
+    },
+    "/users/{userId}/achievements/{achievementId}": {
+      "schema": { "$ref": "#/entities/AchievementRecord" },
+      "description": "Earned achievement milestones."
+    }
+  }
+}

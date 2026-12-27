@@ -24,10 +24,10 @@ export const AchievementsView: React.FC<AchievementsViewProps> = ({
   return (
     <div className="space-y-6">
       <div>
-        <p className="text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+        <p className="text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
           Little wins
         </p>
-        <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#1F2421] dark:text-[#F8F5EE]">
+        <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#2B2733] dark:text-[#F8F5EE]">
           Achievements
         </h1>
         <p className="mt-1 text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -39,14 +39,14 @@ export const AchievementsView: React.FC<AchievementsViewProps> = ({
         <div className="rounded-3xl border border-[#B8D7CC] bg-[#DDF0E9] p-6 dark:border-[#2C5A4C] dark:bg-[#1E342E]">
           <div className="flex items-center justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#195847] dark:text-[#6AD4B2]">
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#1F6B56] dark:text-[#6AD4B2]">
                 Learning level
               </p>
-              <h2 className="mt-1 font-display text-4xl font-medium tabular-nums text-[#1F2421] dark:text-[#F8F5EE]">
+              <h2 className="mt-1 font-display text-4xl font-medium tabular-nums text-[#2B2733] dark:text-[#F8F5EE]">
                 Level {profile.level}
               </h2>
             </div>
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-[#257A64] shadow-xs dark:bg-[#272531] dark:text-[#6AD4B2]">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-[#2F8F74] shadow-xs dark:bg-[#272531] dark:text-[#6AD4B2]">
               <Trophy className="h-6 w-6" />
             </div>
           </div>
@@ -57,7 +57,7 @@ export const AchievementsView: React.FC<AchievementsViewProps> = ({
             </div>
             <div className="h-2.5 w-full overflow-hidden rounded-full bg-white/75 dark:bg-[#1C1B23]/50">
               <div
-                className="h-full rounded-full bg-[#257A64] transition-all dark:bg-[#6AD4B2]"
+                className="h-full rounded-full bg-[#2F8F74] transition-all dark:bg-[#6AD4B2]"
                 style={{ width: `${levelProgressPct}%` }}
               />
             </div>
@@ -70,7 +70,7 @@ export const AchievementsView: React.FC<AchievementsViewProps> = ({
               <p className="text-xs font-semibold uppercase tracking-wider text-[#A65F20] dark:text-[#EBB275]">
                 Study rhythm
               </p>
-              <h2 className="mt-1 font-display text-4xl font-medium tabular-nums text-[#1F2421] dark:text-[#F8F5EE]">
+              <h2 className="mt-1 font-display text-4xl font-medium tabular-nums text-[#2B2733] dark:text-[#F8F5EE]">
                 {profile.streakDays} {profile.streakDays === 1 ? 'day' : 'days'}
               </h2>
             </div>
@@ -86,8 +86,8 @@ export const AchievementsView: React.FC<AchievementsViewProps> = ({
 
       <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
         <div className="flex items-center justify-between">
-          <h3 className="flex items-center gap-2 font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
-            <Award className="h-5 w-5 text-[#257A64] dark:text-[#6AD4B2]" />
+          <h3 className="flex items-center gap-2 font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
+            <Award className="h-5 w-5 text-[#2F8F74] dark:text-[#6AD4B2]" />
             <span>Milestones</span>
           </h3>
           <span className="font-mono text-xs font-semibold tabular-nums text-[#6B716E] dark:text-[#9A96A8]">
@@ -108,11 +108,11 @@ export const AchievementsView: React.FC<AchievementsViewProps> = ({
                 }`}
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="font-display text-base font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                  <span className="font-display text-base font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                     {ach.title}
                   </span>
                   {unlocked ? (
-                    <CheckCircle2 className="h-4.5 w-4.5 shrink-0 text-[#257A64] dark:text-[#6AD4B2]" />
+                    <CheckCircle2 className="h-4.5 w-4.5 shrink-0 text-[#2F8F74] dark:text-[#6AD4B2]" />
                   ) : (
                     <Lock className="h-4 w-4 shrink-0 text-[#8E938F]" />
                   )}

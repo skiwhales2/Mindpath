@@ -142,9 +142,9 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
   const sliderPct = Math.round(((dailyGoalMinutes - 10) / (60 - 10)) * 100);
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-[#FAF8F4] text-[#1F2421] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
+    <div className="fixed inset-0 z-50 flex flex-col bg-[#FBF6EE] text-[#2B2733] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
       {/* Top Bar matching Desktop___First-time_setup */}
-      <header className="shrink-0 border-b border-[#EAE5DA] bg-[#FAF8F4] px-5 py-4 sm:px-8 dark:border-[#2F2D3C] dark:bg-[#1C1B23]">
+      <header className="shrink-0 border-b border-[#EAE5DA] bg-[#FBF6EE] px-5 py-4 sm:px-8 dark:border-[#2F2D3C] dark:bg-[#1C1B23]">
         <div className="mx-auto flex max-w-[1140px] items-center justify-between gap-4">
           <MindPathLogo size="md" />
 
@@ -161,9 +161,9 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                     aria-label={`Go to step ${idx + 1}`}
                     className={`flex h-7 w-7 items-center justify-center rounded-full font-mono text-[11px] font-bold transition-colors ${
                       done
-                        ? 'bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#132620]'
+                        ? 'bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#132620]'
                         : current
-                          ? 'border-2 border-[#257A64] bg-white text-[#257A64] dark:border-[#6AD4B2] dark:bg-[#272531] dark:text-[#6AD4B2]'
+                          ? 'border-2 border-[#2F8F74] bg-white text-[#2F8F74] dark:border-[#6AD4B2] dark:bg-[#272531] dark:text-[#6AD4B2]'
                           : 'bg-[#ECE7DC] text-[#858D86] dark:bg-[#302D3C] dark:text-[#8E8AA0]'
                     }`}
                   >
@@ -173,7 +173,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                     <span
                       className={`h-[2px] w-7 border-t-2 border-dotted ${
                         idx < step
-                          ? 'border-[#257A64] dark:border-[#6AD4B2]'
+                          ? 'border-[#2F8F74] dark:border-[#6AD4B2]'
                           : 'border-[#D8D1C4] dark:border-[#3D3A4D]'
                       }`}
                     />
@@ -187,7 +187,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
             type="button"
             disabled={saving}
             onClick={() => void onSkip()}
-            className="text-[13px] font-medium text-[#5F6761] hover:text-[#1F2421] dark:text-[#B6B2C3] dark:hover:text-[#F4F1EB]"
+            className="text-[13px] font-medium text-[#5F6761] hover:text-[#2B2733] dark:text-[#B6B2C3] dark:hover:text-[#F4F1EB]"
           >
             Skip for now
           </button>
@@ -212,20 +212,20 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
               ].map((row) => (
                 <div key={row.label} className="flex items-center justify-between gap-4 py-3 text-[13px]">
                   <div className="flex min-w-0 items-center gap-3">
-                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#DDF0E9] text-[#257A64] dark:bg-[#1F3A33] dark:text-[#6AD4B2]">
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1F3A33] dark:text-[#6AD4B2]">
                       <Check className="h-3 w-3" />
                     </span>
                     <span className="w-28 shrink-0 font-medium text-[#7C827D] dark:text-[#9F9BB0]">
                       {row.label}
                     </span>
-                    <span className="truncate font-semibold text-[#1F2421] dark:text-[#F4F1EB]">
+                    <span className="truncate font-semibold text-[#2B2733] dark:text-[#F4F1EB]">
                       {row.value}
                     </span>
                   </div>
                   <button
                     type="button"
                     onClick={() => setStep(row.editStep)}
-                    className="shrink-0 text-[12.5px] font-semibold text-[#257A64] hover:underline dark:text-[#6AD4B2]"
+                    className="shrink-0 text-[12.5px] font-semibold text-[#2F8F74] hover:underline dark:text-[#6AD4B2]"
                   >
                     Edit
                   </button>
@@ -257,14 +257,14 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                           onClick={() => setEducationLevel(opt.id)}
                           className={`rounded-2xl border p-4 text-left transition-all ${
                             active
-                              ? 'border-[#257A64] bg-[#EDF7F3] shadow-[0_2px_0_#B7DBCC] dark:border-[#6AD4B2] dark:bg-[#1E352F]'
+                              ? 'border-[#2F8F74] bg-[#EDF7F3] shadow-[0_2px_0_#B7DBCC] dark:border-[#6AD4B2] dark:bg-[#1E352F]'
                               : 'border-[#EAE5DA] bg-white hover:bg-[#FAF7F2] dark:border-[#363344] dark:bg-[#302D3C]'
                           }`}
                         >
                           <div className="flex items-center justify-between">
                             <span className="text-[15px] font-bold">{opt.label}</span>
                             {active && (
-                              <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#132620]">
+                              <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#132620]">
                                 <Check className="h-3 w-3" />
                               </span>
                             )}
@@ -295,7 +295,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                           onClick={() => setLearningGoal(g)}
                           className={`flex items-center justify-between gap-2 rounded-2xl border px-4 py-3 text-left text-[13.5px] font-semibold transition-all ${
                             active
-                              ? 'border-[#257A64] bg-[#EDF7F3] text-[#195847] dark:border-[#6AD4B2] dark:bg-[#1E352F] dark:text-[#7CE0BF]'
+                              ? 'border-[#2F8F74] bg-[#EDF7F3] text-[#1F6B56] dark:border-[#6AD4B2] dark:bg-[#1E352F] dark:text-[#7CE0BF]'
                               : 'border-[#EAE5DA] bg-white text-[#474E49] dark:border-[#363344] dark:bg-[#302D3C] dark:text-[#D5D1C8]'
                           }`}
                         >
@@ -319,7 +319,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                           onClick={() => toggleSubject(subj)}
                           className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-[12.5px] font-semibold transition-all ${
                             active
-                              ? 'border-[#257A64] bg-[#DDF0E9] text-[#195847] dark:border-[#6AD4B2] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
+                              ? 'border-[#2F8F74] bg-[#DDF0E9] text-[#1F6B56] dark:border-[#6AD4B2] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
                               : 'border-[#E2DBD0] bg-white text-[#4F5650] hover:bg-[#F4F0E8] dark:border-[#363344] dark:bg-[#302D3C] dark:text-[#C8C4D4]'
                           }`}
                         >
@@ -356,19 +356,19 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                           onClick={() => setLearningPreference(opt.id)}
                           className={`relative flex flex-col items-start rounded-2xl border p-3.5 text-left transition-all ${
                             active
-                              ? 'border-2 border-[#257A64] bg-[#EAF6F1] shadow-[0_2px_0_#B7DBCC] dark:border-[#6AD4B2] dark:bg-[#1E3630]'
+                              ? 'border-2 border-[#2F8F74] bg-[#EAF6F1] shadow-[0_2px_0_#B7DBCC] dark:border-[#6AD4B2] dark:bg-[#1E3630]'
                               : 'border-[#EAE5DA] bg-white hover:bg-[#FAF7F2] dark:border-[#363344] dark:bg-[#302D3C]'
                           }`}
                         >
                           {active && (
-                            <span className="absolute right-2.5 top-2.5 flex h-5 w-5 items-center justify-center rounded-full bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#132620]">
+                            <span className="absolute right-2.5 top-2.5 flex h-5 w-5 items-center justify-center rounded-full bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#132620]">
                               <Check className="h-3 w-3" />
                             </span>
                           )}
                           <span
                             className={`flex h-9 w-9 items-center justify-center rounded-xl ${
                               active
-                                ? 'bg-white text-[#257A64] dark:bg-[#27463E] dark:text-[#6AD4B2]'
+                                ? 'bg-white text-[#2F8F74] dark:bg-[#27463E] dark:text-[#6AD4B2]'
                                 : 'bg-[#F2EEE5] text-[#5F6761] dark:bg-[#262432] dark:text-[#B6B2C3]'
                             }`}
                           >
@@ -405,7 +405,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                         value={dailyGoalMinutes}
                         onChange={(e) => setDailyGoalMinutes(Number(e.target.value))}
                         style={{
-                          background: `linear-gradient(to right, ${chosenTheme === 'dark' ? '#6AD4B2' : '#257A64'} ${sliderPct}%, ${chosenTheme === 'dark' ? '#363344' : '#EAE5DA'} ${sliderPct}%)`,
+                          background: `linear-gradient(to right, ${chosenTheme === 'dark' ? '#6AD4B2' : '#2F8F74'} ${sliderPct}%, ${chosenTheme === 'dark' ? '#363344' : '#EAE5DA'} ${sliderPct}%)`,
                         }}
                         className="mindpath-slider mt-3 w-full"
                       />
@@ -417,7 +417,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                             onClick={() => setDailyGoalMinutes(m)}
                             className={`rounded-full px-3.5 py-1.5 text-[12px] font-semibold transition-all ${
                               dailyGoalMinutes === m
-                                ? 'bg-[#257A64] text-white shadow-[0_2px_0_#195847] dark:bg-[#6AD4B2] dark:text-[#132620]'
+                                ? 'bg-[#2F8F74] text-white shadow-[0_2px_0_#1F6B56] dark:bg-[#6AD4B2] dark:text-[#132620]'
                                 : 'border border-[#EAE5DA] bg-white text-[#5F6761] hover:bg-[#F2EEE5] dark:border-[#363344] dark:bg-[#302D3C] dark:text-[#C8C4D4]'
                             }`}
                           >
@@ -440,7 +440,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                           onClick={() => handleThemePick('light')}
                           className={`flex items-center justify-center gap-2 rounded-xl py-2.5 text-[13px] font-semibold transition-all ${
                             chosenTheme === 'light'
-                              ? 'bg-white text-[#1F2421] shadow-sm dark:bg-[#323041] dark:text-[#F4F1EB]'
+                              ? 'bg-white text-[#2B2733] shadow-sm dark:bg-[#323041] dark:text-[#F4F1EB]'
                               : 'text-[#6B716C] dark:text-[#9F9BB0]'
                           }`}
                         >
@@ -452,7 +452,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                           onClick={() => handleThemePick('dark')}
                           className={`flex items-center justify-center gap-2 rounded-xl py-2.5 text-[13px] font-semibold transition-all ${
                             chosenTheme === 'dark'
-                              ? 'bg-white text-[#1F2421] shadow-sm dark:bg-[#323041] dark:text-[#F4F1EB]'
+                              ? 'bg-white text-[#2B2733] shadow-sm dark:bg-[#323041] dark:text-[#F4F1EB]'
                               : 'text-[#6B716C] dark:text-[#9F9BB0]'
                           }`}
                         >
@@ -485,7 +485,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                       { label: 'Style', value: STYLE_OPTIONS.find((s) => s.id === learningPreference)?.title || 'Balanced' },
                       { label: 'Theme', value: chosenTheme === 'dark' ? 'Evening' : 'Daytime' },
                     ].map((stat) => (
-                      <div key={stat.label} className="rounded-2xl border border-[#EAE5DA] bg-[#FAF8F4] p-4 dark:border-[#363344] dark:bg-[#1F1E28]">
+                      <div key={stat.label} className="rounded-2xl border border-[#EAE5DA] bg-[#FBF6EE] p-4 dark:border-[#363344] dark:bg-[#1F1E28]">
                         <div className="font-mono text-[10.5px] font-semibold uppercase tracking-wide text-[#858D86]">
                           {stat.label}
                         </div>
@@ -514,7 +514,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
                 ))}
               </div>
               <div className="p-6">
-                <span className="pill-meta bg-[#DDF0E9] text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
+                <span className="pill-meta bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
                   <Check className="h-3 w-3" />
                   <span>Ready for you</span>
                 </span>
@@ -564,7 +564,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
       </div>
 
       {/* Pinned Bottom Action Bar */}
-      <footer className="shrink-0 border-t border-[#EAE5DA] bg-[#FAF8F4] px-5 py-4 sm:px-8 dark:border-[#2F2D3C] dark:bg-[#1C1B23]">
+      <footer className="shrink-0 border-t border-[#EAE5DA] bg-[#FBF6EE] px-5 py-4 sm:px-8 dark:border-[#2F2D3C] dark:bg-[#1C1B23]">
         <div className="mx-auto flex max-w-[1140px] items-center justify-between gap-4">
           <button
             type="button"

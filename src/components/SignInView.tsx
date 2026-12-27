@@ -66,13 +66,13 @@ export const SignInView: React.FC<SignInViewProps> = ({
 
   if (showHelp) {
     return (
-      <div className="min-h-screen bg-[#FAF8F4] px-4 py-6 text-[#1F2421] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
+      <div className="min-h-screen bg-[#FBF6EE] px-4 py-6 text-[#2B2733] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
         <header className="mx-auto flex max-w-5xl items-center justify-between gap-4">
           <MindPathLogo size="md" />
           <button
             type="button"
             onClick={() => setShowHelp(false)}
-            className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-sm font-medium text-[#5F6761] hover:bg-[#EFEAE0] hover:text-[#1F2421] dark:text-[#B6B2C3] dark:hover:bg-[#2C2A39] dark:hover:text-[#F4F1EB]"
+            className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-sm font-medium text-[#5F6761] hover:bg-[#EFEAE0] hover:text-[#2B2733] dark:text-[#B6B2C3] dark:hover:bg-[#2C2A39] dark:hover:text-[#F4F1EB]"
           >
             <ArrowLeft className="h-4 w-4" />
             <span>Back to welcome</span>
@@ -100,15 +100,15 @@ export const SignInView: React.FC<SignInViewProps> = ({
 
           <div className="mt-6 space-y-3.5">
             {/* Step 1: Easiest alternate domain */}
-            <div className="rounded-2xl border-2 border-[#257A64] bg-[#F5FBF8] p-4 dark:border-[#6AD4B2] dark:bg-[#192D28]">
+            <div className="rounded-2xl border-2 border-[#2F8F74] bg-[#F5FBF8] p-4 dark:border-[#6AD4B2] dark:bg-[#192D28]">
               <div className="flex items-start gap-3">
-                <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#DDF0E9] text-[#257A64] dark:bg-[#23433A] dark:text-[#6AD4B2]">
+                <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#23433A] dark:text-[#6AD4B2]">
                   <ChevronRight className="h-4 w-4" />
                 </span>
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="text-[14px] font-semibold">1. Open sign-in via alternate domain</span>
-                    <span className="pill-meta bg-[#DDF0E9] text-[#195847] dark:bg-[#23433A] dark:text-[#7CE0BF]">
+                    <span className="pill-meta bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#23433A] dark:text-[#7CE0BF]">
                       Easiest
                     </span>
                   </div>
@@ -172,9 +172,9 @@ export const SignInView: React.FC<SignInViewProps> = ({
           </div>
 
           <div className="mt-6 flex items-start gap-2.5 rounded-2xl border border-[#C7E5DA] bg-[#E3F1EC] px-4 py-3 text-xs dark:border-[#254A3E] dark:bg-[#192D28]">
-            <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#257A64] dark:text-[#6AD4B2]" />
+            <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#2F8F74] dark:text-[#6AD4B2]" />
             <div>
-              <div className="font-semibold text-[#195847] dark:text-[#7CE0BF]">Nothing is lost</div>
+              <div className="font-semibold text-[#1F6B56] dark:text-[#7CE0BF]">Nothing is lost</div>
               <p className="text-[#4B6B60] dark:text-[#A6CFC0]">
                 Your courses, notes, and streak are safe. You’ll pick up exactly where you left off.
               </p>
@@ -189,18 +189,18 @@ export const SignInView: React.FC<SignInViewProps> = ({
   }
 
   return (
-    <div className="min-h-screen bg-[#FAF8F4] text-[#1F2421] transition-colors dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
+    <div className="min-h-screen bg-[#FBF6EE] text-[#2B2733] transition-colors dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
       <header className="mx-auto flex max-w-[1140px] items-center justify-between gap-6 px-5 py-5 sm:px-8">
         <MindPathLogo size="md" />
         <div className="flex items-center gap-6">
           <nav className="hidden items-center gap-6 text-[13.5px] font-medium text-[#5F6761] md:flex dark:text-[#B6B2C3]">
-            <a href="#what-you-get" className="hover:text-[#1F2421] dark:hover:text-[#F4F1EB]">
+            <a href="#what-you-get" className="hover:text-[#2B2733] dark:hover:text-[#F4F1EB]">
               How it works
             </a>
             <button
               type="button"
               onClick={() => setShowHelp(true)}
-              className="hover:text-[#1F2421] dark:hover:text-[#F4F1EB]"
+              className="hover:text-[#2B2733] dark:hover:text-[#F4F1EB]"
             >
               Sign-in help
             </button>
@@ -223,16 +223,16 @@ export const SignInView: React.FC<SignInViewProps> = ({
             <span className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-[#4F5650] shadow-xs dark:bg-[#272531] dark:text-[#D5D1C8]">
               <FileText className="h-5 w-5" />
             </span>
-            <span className="h-[2px] w-4 border-t-2 border-dotted border-[#257A64]/45 dark:border-[#6AD4B2]/45" />
-            <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#257A64] text-white shadow-sm dark:bg-[#6AD4B2] dark:text-[#132620]">
+            <span className="h-[2px] w-4 border-t-2 border-dotted border-[#2F8F74]/45 dark:border-[#6AD4B2]/45" />
+            <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#2F8F74] text-white shadow-sm dark:bg-[#6AD4B2] dark:text-[#132620]">
               <BookOpen className="h-5 w-5" />
             </span>
-            <span className="h-[2px] w-4 border-t-2 border-dotted border-[#257A64]/45 dark:border-[#6AD4B2]/45" />
+            <span className="h-[2px] w-4 border-t-2 border-dotted border-[#2F8F74]/45 dark:border-[#6AD4B2]/45" />
             <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#4E7EE6] text-white shadow-sm">
               <Target className="h-5 w-5" />
             </span>
-            <span className="h-[2px] w-4 border-t-2 border-dotted border-[#257A64]/45 dark:border-[#6AD4B2]/45" />
-            <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#F2C94C] text-[#1F2421] shadow-sm">
+            <span className="h-[2px] w-4 border-t-2 border-dotted border-[#2F8F74]/45 dark:border-[#6AD4B2]/45" />
+            <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#F2C94C] text-[#2B2733] shadow-sm">
               <Award className="h-5 w-5" />
             </span>
           </div>
@@ -241,12 +241,12 @@ export const SignInView: React.FC<SignInViewProps> = ({
         <div className="grid items-center gap-12 lg:grid-cols-12">
           {/* Left Copy Column */}
           <div className="lg:col-span-6">
-            <span className="pill-meta bg-[#DDF0E9] px-3 py-1 text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
+            <span className="pill-meta bg-[#DDF0E9] px-3 py-1 text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
               <Sparkles className="h-3 w-3" />
               <span>Your notes, made learnable</span>
             </span>
 
-            <h1 className="mt-5 font-display text-[38px] font-semibold leading-[1.06] tracking-tight text-[#1F2421] sm:text-[52px] dark:text-[#F4F1EB]">
+            <h1 className="mt-5 font-display text-[38px] font-semibold leading-[1.06] tracking-tight text-[#2B2733] sm:text-[52px] dark:text-[#F4F1EB]">
               Study what you already have — one calm step at a time.
             </h1>
 
@@ -265,7 +265,7 @@ export const SignInView: React.FC<SignInViewProps> = ({
                 const Icon = b.icon;
                 return (
                   <li key={b.text} className="flex items-center gap-3 text-[14.5px] font-medium text-[#2E3531] dark:text-[#EAE6DD]">
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#EAE5DA] bg-white text-[#257A64] dark:border-[#363344] dark:bg-[#272531] dark:text-[#6AD4B2]">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#EAE5DA] bg-white text-[#2F8F74] dark:border-[#363344] dark:bg-[#272531] dark:text-[#6AD4B2]">
                       <Icon className="h-4 w-4" />
                     </span>
                     <span>{b.text}</span>
@@ -313,7 +313,7 @@ export const SignInView: React.FC<SignInViewProps> = ({
                 <button
                   type="button"
                   onClick={() => setShowHelp(true)}
-                  className="font-semibold text-[#257A64] underline underline-offset-2 hover:text-[#195847] dark:text-[#6AD4B2]"
+                  className="font-semibold text-[#2F8F74] underline underline-offset-2 hover:text-[#1F6B56] dark:text-[#6AD4B2]"
                 >
                   Get sign-in help
                 </button>
@@ -329,14 +329,14 @@ export const SignInView: React.FC<SignInViewProps> = ({
           {/* Right Floating Preview Lesson Card matching Desktop___Welcome___sign_in */}
           <div className="relative hidden lg:col-span-6 lg:block">
             {/* Floating +10 XP badge top-left */}
-            <div className="absolute -top-3.5 left-4 z-10 inline-flex items-center gap-1 rounded-full border border-[#EAE5DA] bg-white px-3 py-1 font-mono text-[11px] font-bold text-[#195847] shadow-md dark:border-[#363344] dark:bg-[#272531] dark:text-[#6AD4B2]">
-              <Sparkles className="h-3 w-3 text-[#257A64] dark:text-[#6AD4B2]" />
+            <div className="absolute -top-3.5 left-4 z-10 inline-flex items-center gap-1 rounded-full border border-[#EAE5DA] bg-white px-3 py-1 font-mono text-[11px] font-bold text-[#1F6B56] shadow-md dark:border-[#363344] dark:bg-[#272531] dark:text-[#6AD4B2]">
+              <Sparkles className="h-3 w-3 text-[#2F8F74] dark:text-[#6AD4B2]" />
               <span>+10 XP</span>
             </div>
 
             <div className="card-figma relative p-7">
               <div className="flex items-center justify-between gap-3">
-                <span className="pill-meta bg-[#DDF0E9] text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
+                <span className="pill-meta bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
                   Control Systems I · Lesson 3
                 </span>
                 <span className="pill-meta bg-[#F2EEE5] text-[#5F6761] dark:bg-[#302D3C] dark:text-[#B6B2C3]">
@@ -344,7 +344,7 @@ export const SignInView: React.FC<SignInViewProps> = ({
                 </span>
               </div>
 
-              <h2 className="mt-4 font-display text-[24px] font-semibold leading-snug text-[#1F2421] dark:text-[#F4F1EB]">
+              <h2 className="mt-4 font-display text-[24px] font-semibold leading-snug text-[#2B2733] dark:text-[#F4F1EB]">
                 Why the Laplace transform makes life easier
               </h2>
               <p className="mt-2 text-[14px] leading-relaxed text-[#5F6761] dark:text-[#B6B2C3]">
@@ -353,7 +353,7 @@ export const SignInView: React.FC<SignInViewProps> = ({
               </p>
 
               <div className="mt-4 rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-5 text-center dark:border-[#363344] dark:bg-[#1F1E28]">
-                <MathText text={'$$\\mathcal{L}\\{e^{-at}\\} = \\frac{1}{s + a}$$'} />
+                <MathText className="[&_span]:!border-0 [&_.katex-display]:!p-0 [&>*>span.block]:!m-0 [&_span.rounded-2xl]:!bg-transparent [&_span.rounded-2xl]:!p-0" text={'$$\\mathcal{L}\\{e^{-at}\\} = \\frac{1}{s + a}$$'} />
               </div>
 
               <div className="mt-4 flex items-center gap-2.5 rounded-2xl bg-[#FDEBD5] px-4 py-3 text-[13px] font-medium text-[#6B4218] dark:bg-[#35281E] dark:text-[#F6D6B3]">
@@ -363,7 +363,7 @@ export const SignInView: React.FC<SignInViewProps> = ({
 
               <div className="mt-5 flex items-center gap-3">
                 <div className="h-2 flex-1 overflow-hidden rounded-full bg-[#EFEAE0] dark:bg-[#363344]">
-                  <div className="h-full w-[60%] rounded-full bg-[#257A64] dark:bg-[#6AD4B2]" />
+                  <div className="h-full w-[60%] rounded-full bg-[#2F8F74] dark:bg-[#6AD4B2]" />
                 </div>
                 <span className="font-mono text-[11px] font-semibold text-[#7C827D] dark:text-[#9F9BB0]">
                   3 of 5 bites
@@ -397,7 +397,7 @@ export const SignInView: React.FC<SignInViewProps> = ({
             {[
               {
                 icon: BookOpen,
-                tone: 'bg-[#DDF0E9] text-[#257A64] dark:bg-[#1F3A33] dark:text-[#6AD4B2]',
+                tone: 'bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1F3A33] dark:text-[#6AD4B2]',
                 title: 'Bite-sized lessons',
                 body: 'Long chapters become 5-minute reads with clear examples and real equations.',
               },
@@ -426,7 +426,7 @@ export const SignInView: React.FC<SignInViewProps> = ({
                   <span className={`inline-flex h-10 w-10 items-center justify-center rounded-xl ${item.tone}`}>
                     <Icon className="h-[18px] w-[18px]" />
                   </span>
-                  <h3 className="mt-4 text-[15px] font-bold text-[#1F2421] dark:text-[#F4F1EB]">
+                  <h3 className="mt-4 text-[15px] font-bold text-[#2B2733] dark:text-[#F4F1EB]">
                     {item.title}
                   </h3>
                   <p className="mt-1.5 text-[13px] leading-relaxed text-[#5F6761] dark:text-[#B6B2C3]">
@@ -447,7 +447,7 @@ export const SignInView: React.FC<SignInViewProps> = ({
           <button
             type="button"
             onClick={() => setShowHelp(true)}
-            className="hover:text-[#1F2421] dark:hover:text-[#F4F1EB]"
+            className="hover:text-[#2B2733] dark:hover:text-[#F4F1EB]"
           >
             Help
           </button>

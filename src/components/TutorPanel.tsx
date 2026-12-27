@@ -473,7 +473,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
             }}
             className={`w-full rounded-xl px-3 py-2 text-left transition-colors ${
               t.id === activeThreadId
-                ? 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                ? 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                 : 'text-[#4F5A56] hover:bg-[#F3EFE6] dark:text-[#C4C0CE] dark:hover:bg-[#2C2A38]'
             }`}
           >
@@ -501,7 +501,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
       {!isDrawer && (
         <aside className="flex flex-col card-figma p-4 lg:col-span-4 xl:col-span-3 dark:border-[#363344] dark:bg-[#272531]">
           <div className="flex items-center justify-between border-b border-[#EFECE5] pb-3 dark:border-[#363344]">
-            <h3 className="font-display text-lg font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+            <h3 className="font-display text-lg font-medium text-[#2B2733] dark:text-[#F8F5EE]">
               Chats
             </h3>
             <button
@@ -521,7 +521,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
               value={threadSearch}
               onChange={(e) => setThreadSearch(e.target.value)}
               placeholder="Search chats..."
-              className="w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] py-2 pl-8 pr-3 text-xs text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] py-2 pl-8 pr-3 text-xs text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             />
           </div>
 
@@ -559,11 +559,11 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
         <div className="border-b border-[#EFECE5] p-4 sm:px-5 dark:border-[#363344]">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#DDF0E9] text-[#257A64] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+              <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
                 <MessageSquare className="h-4 w-4" />
               </div>
               <div>
-                <h2 className="font-display text-base font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                <h2 className="font-display text-base font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                   Your study tutor
                 </h2>
                 <p className="text-[11px] text-[#6B716E] dark:text-[#9A96A8]">
@@ -578,9 +578,9 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                   type="button"
                   onClick={startNewThread}
                   title="Start a new chat for this course"
-                  className="inline-flex items-center gap-1 rounded-xl border border-[#EAE5DA] bg-white px-2.5 py-1.5 text-xs font-semibold text-[#1F2421] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE] dark:hover:bg-[#323040]"
+                  className="inline-flex items-center gap-1 rounded-xl border border-[#EAE5DA] bg-white px-2.5 py-1.5 text-xs font-semibold text-[#2B2733] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE] dark:hover:bg-[#323040]"
                 >
-                  <Plus className="h-3.5 w-3.5 text-[#257A64] dark:text-[#6AD4B2]" />
+                  <Plus className="h-3.5 w-3.5 text-[#2F8F74] dark:text-[#6AD4B2]" />
                   <span className="hidden sm:inline">New</span>
                 </button>
               )}
@@ -589,7 +589,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                   type="button"
                   disabled={convertingExercise}
                   onClick={() => void handleTurnIntoPractice()}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-[#B8D7CC] bg-[#DDF0E9] px-3 py-1.5 text-xs font-semibold text-[#195847] hover:bg-[#D4E7DF] disabled:opacity-60 dark:border-[#2C5A4C] dark:bg-[#1E342E] dark:text-[#6AD4B2]"
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-[#B8D7CC] bg-[#DDF0E9] px-3 py-1.5 text-xs font-semibold text-[#1F6B56] hover:bg-[#D4E7DF] disabled:opacity-60 dark:border-[#2C5A4C] dark:bg-[#1E342E] dark:text-[#6AD4B2]"
                 >
                   {convertingExercise ? (
                     <Loader2 className="h-3.5 w-3.5 animate-spin" />
@@ -620,7 +620,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                 setLessonId('');
                 setKcId('');
               }}
-              className="max-w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-xs text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="max-w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-xs text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             >
               {courses.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -637,7 +637,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                   const matched = allCourseOutlines.find((l) => l.id === nextLessonId);
                   if (matched?.kcIds?.[0]) setKcId(matched.kcIds[0]);
                 }}
-                className="max-w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-xs text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                className="max-w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-xs text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
               >
                 <option value="">
                   All lessons ({Object.keys(courseLessonsMap).length} ready)
@@ -653,7 +653,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
               <select
                 value={activeKc?.id || ''}
                 onChange={(e) => setKcId(e.target.value)}
-                className="max-w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-xs text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                className="max-w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-xs text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
               >
                 {courseKcs.map((k) => (
                   <option key={k.id} value={k.id}>
@@ -674,7 +674,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                 onClick={() => setMode(m.id)}
                 className={`rounded-full px-3 py-1 text-xs font-medium transition-colors ${
                   mode === m.id
-                    ? 'bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]'
+                    ? 'bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]'
                     : 'bg-[#F3EFE6] text-[#4F5A56] hover:bg-[#EAE5DA] dark:bg-[#2C2A38] dark:text-[#C4C0CE]'
                 }`}
               >
@@ -691,7 +691,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
               <div className="rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] p-4 text-xs leading-relaxed text-[#4F5A56] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#C4C0CE]">
                 {activeCourse ? (
                   <>
-                    Starting fresh for <strong className="font-semibold text-[#1F2421] dark:text-[#F8F5EE]">{activeCourse.title}</strong>. Ask anything about your lessons, formulas, or exam prep — I’ll cite your notes whenever I find a match.
+                    Starting fresh for <strong className="font-semibold text-[#2B2733] dark:text-[#F8F5EE]">{activeCourse.title}</strong>. Ask anything about your lessons, formulas, or exam prep — I’ll cite your notes whenever I find a match.
                   </>
                 ) : (
                   'Ask anything about your lessons, formulas, or exam prep. I’ll cite your notes whenever I find a match — and gently flag anything outside them.'
@@ -703,7 +703,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                     key={qp}
                     type="button"
                     onClick={() => void sendMessage(qp)}
-                    className="rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] p-3.5 text-left text-xs leading-relaxed text-[#1F2421] transition-colors hover:border-[#257A64] hover:bg-[#DDF0E9]/50 dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#EAE6DD] dark:hover:border-[#6AD4B2]"
+                    className="rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] p-3.5 text-left text-xs leading-relaxed text-[#2B2733] transition-colors hover:border-[#2F8F74] hover:bg-[#DDF0E9]/50 dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#EAE6DD] dark:hover:border-[#6AD4B2]"
                   >
                     {qp}
                   </button>
@@ -726,8 +726,8 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                     <div
                       className={`max-w-[88%] space-y-2 rounded-2xl px-4 py-3 text-sm ${
                         msg.role === 'user'
-                          ? 'bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]'
-                          : 'border border-[#EAE5DA] bg-[#FCFBF8] text-[#1F2421] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#EAE6DD]'
+                          ? 'bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]'
+                          : 'border border-[#EAE5DA] bg-[#FCFBF8] text-[#2B2733] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#EAE6DD]'
                       }`}
                     >
                       {isOutsideNotes && (
@@ -745,7 +745,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                           <button
                             type="button"
                             onClick={() => void sendMessage('Can you go a little deeper on that?')}
-                            className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1 text-[11px] font-medium text-[#4F5A56] shadow-xs hover:text-[#1F2421] dark:bg-[#272531] dark:text-[#C4C0CE]"
+                            className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1 text-[11px] font-medium text-[#4F5A56] shadow-xs hover:text-[#2B2733] dark:bg-[#272531] dark:text-[#C4C0CE]"
                           >
                             Go deeper
                           </button>
@@ -754,7 +754,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                               type="button"
                               disabled={convertingExercise}
                               onClick={() => void handleTurnIntoPractice()}
-                              className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1 text-[11px] font-medium text-[#195847] shadow-xs hover:bg-[#DDF0E9] dark:bg-[#272531] dark:text-[#6AD4B2]"
+                              className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1 text-[11px] font-medium text-[#1F6B56] shadow-xs hover:bg-[#DDF0E9] dark:bg-[#272531] dark:text-[#6AD4B2]"
                             >
                               <Sparkles className="h-3 w-3" />
                               Turn this into practice questions
@@ -781,7 +781,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
         {/* Active lesson source chip */}
         {activeLessonOutline && (
           <div className="mx-4 mb-2 flex items-center gap-1.5 text-[11px] text-[#6B716E] dark:text-[#9A96A8]">
-            <FileText className="h-3.5 w-3.5 text-[#257A64] dark:text-[#6AD4B2]" />
+            <FileText className="h-3.5 w-3.5 text-[#2F8F74] dark:text-[#6AD4B2]" />
             <span className="truncate">Grounded in: {activeLessonOutline.title}</span>
           </div>
         )}
@@ -811,7 +811,7 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
           className="border-t border-[#EFECE5] p-4 dark:border-[#363344]"
         >
           {isPrefilledDraft && draft.trim() && (
-            <div className="mb-2 flex items-center justify-between gap-2 rounded-xl border border-[#B8D7CC] bg-[#DDF0E9]/70 px-3 py-1.5 text-[11px] font-medium text-[#195847] dark:border-[#2C5A4C] dark:bg-[#1E342E]/80 dark:text-[#6AD4B2]">
+            <div className="mb-2 flex items-center justify-between gap-2 rounded-xl border border-[#B8D7CC] bg-[#DDF0E9]/70 px-3 py-1.5 text-[11px] font-medium text-[#1F6B56] dark:border-[#2C5A4C] dark:bg-[#1E342E]/80 dark:text-[#6AD4B2]">
               <span>Ready to review — edit anything before sending</span>
               <button
                 type="button"
@@ -847,13 +847,13 @@ export const TutorPanel: React.FC<TutorPanelProps> = ({
                   : 'Create a course first to chat with your tutor'
               }
               disabled={!activeCourse || sending}
-              className="max-h-[220px] min-h-[56px] flex-1 resize-none overflow-y-auto rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-2.5 text-sm leading-relaxed text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="max-h-[220px] min-h-[56px] flex-1 resize-none overflow-y-auto rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-2.5 text-sm leading-relaxed text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             />
             <button
               type="submit"
               disabled={!activeCourse || sending || !draft.trim()}
               aria-label="Send message"
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#257A64] text-white hover:bg-[#195847] disabled:opacity-40 dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#2F8F74] text-white hover:bg-[#1F6B56] disabled:opacity-40 dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
             >
               {sending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
             </button>

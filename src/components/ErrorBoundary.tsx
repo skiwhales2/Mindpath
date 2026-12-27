@@ -38,7 +38,7 @@ export class ErrorBoundary extends React.Component<
       }
 
       return (
-        <div className="flex min-h-screen items-center justify-center bg-[#FAF8F4] p-6 text-[#1F2421] dark:bg-[#1C1B23] dark:text-[#F8F5EE]">
+        <div className="flex min-h-screen items-center justify-center bg-[#FBF6EE] p-6 text-[#2B2733] dark:bg-[#1C1B23] dark:text-[#F8F5EE]">
           <div className="w-full max-w-lg card-figma p-8 shadow-xs dark:border-[#363344] dark:bg-[#272531]">
             <h1 className="font-display text-2xl font-medium">
               Something interrupted your study session
@@ -49,7 +49,7 @@ export class ErrorBoundary extends React.Component<
             <button
               type="button"
               onClick={() => window.location.reload()}
-              className="mt-6 rounded-xl bg-[#257A64] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+              className="mt-6 rounded-xl bg-[#2F8F74] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
             >
               Reload workspace
             </button>

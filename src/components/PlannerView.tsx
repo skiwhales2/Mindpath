@@ -485,10 +485,10 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
       <div className="space-y-6">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+            <p className="text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
               Diagnostic report · {latestReportMeta.courseTitle}
             </p>
-            <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#1F2421] sm:text-4xl dark:text-[#F8F5EE]">
+            <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#2B2733] sm:text-4xl dark:text-[#F8F5EE]">
               Nice work, {firstName} — {latestReport.correctCount} of {latestReport.totalQuestions}{' '}
               correct
             </h1>
@@ -502,7 +502,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               setLatestReport(null);
               setLatestReportMeta(null);
             }}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-[#EAE5DA] bg-white px-4 py-2 text-xs font-medium text-[#1F2421] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-[#EAE5DA] bg-white px-4 py-2 text-xs font-medium text-[#2B2733] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             <span>Back to exam plan</span>
@@ -513,11 +513,11 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
         {onStartPractice && (
           <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#B8D7CC] bg-[#DDF0E9] p-5 dark:border-[#2C5A4C] dark:bg-[#1E342E]">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#257A64] shadow-xs dark:bg-[#272531] dark:text-[#6AD4B2]">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#2F8F74] shadow-xs dark:bg-[#272531] dark:text-[#6AD4B2]">
                 <Sparkles className="h-5 w-5" />
               </div>
               <div>
-                <p className="text-sm font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                <p className="text-sm font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                   Ready for the next step?
                 </p>
                 <p className="text-xs text-[#4F5A56] dark:text-[#C4C0CE]">
@@ -532,7 +532,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               onClick={() =>
                 onStartPractice(latestReportMeta.courseId, weakTopics[0]?.kcId)
               }
-              className="inline-flex items-center gap-2 rounded-xl bg-[#257A64] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#2F8F74] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
             >
               <Sparkles className="h-4 w-4" />
               <span>Turn weak areas into practice</span>
@@ -562,11 +562,11 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   strokeLinecap="round"
                   strokeDasharray={circumference}
                   strokeDashoffset={dashOffset}
-                  className="stroke-[#257A64] transition-all duration-700 dark:stroke-[#6AD4B2]"
+                  className="stroke-[#2F8F74] transition-all duration-700 dark:stroke-[#6AD4B2]"
                 />
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
-                <span className="font-display text-3xl font-medium tabular-nums text-[#1F2421] dark:text-[#F8F5EE]">
+                <span className="font-display text-3xl font-medium tabular-nums text-[#2B2733] dark:text-[#F8F5EE]">
                   {latestReport.scorePercent}%
                 </span>
                 <span className="text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -576,7 +576,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
             </div>
 
             {delta !== null && (
-              <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-[#DDF0E9] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+              <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-[#DDF0E9] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
                 <TrendingUp className="h-3 w-3" />
                 {delta >= 0 ? `+${delta}%` : `${delta}%`} since last mock
               </span>
@@ -584,19 +584,19 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
 
             <div className="mt-5 grid w-full grid-cols-3 gap-2 border-t border-[#EFECE5] pt-4 text-xs dark:border-[#363344]">
               <div>
-                <div className="font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                <div className="font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                   {minutesSpent} min
                 </div>
                 <div className="text-[11px] text-[#6B716E] dark:text-[#9A96A8]">spent</div>
               </div>
               <div>
-                <div className="font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                <div className="font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                   {latestReportMeta.flaggedCount}
                 </div>
                 <div className="text-[11px] text-[#6B716E] dark:text-[#9A96A8]">flagged</div>
               </div>
               <div>
-                <div className="font-semibold capitalize text-[#1F2421] dark:text-[#F8F5EE]">
+                <div className="font-semibold capitalize text-[#2B2733] dark:text-[#F8F5EE]">
                   {latestReportMeta.difficulty}
                 </div>
                 <div className="text-[11px] text-[#6B716E] dark:text-[#9A96A8]">level</div>
@@ -607,7 +607,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
           <div className="card-figma p-6 lg:col-span-8 dark:border-[#363344] dark:bg-[#272531]">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                   Compared with your mastery
                 </h2>
                 <p className="text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -620,7 +620,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   Before
                 </span>
                 <span className="inline-flex items-center gap-1">
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#257A64] dark:bg-[#6AD4B2]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#2F8F74] dark:bg-[#6AD4B2]" />
                   Today
                 </span>
               </div>
@@ -629,7 +629,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
             <div className="mt-5 space-y-4">
               {latestReportMeta.topicStats.map((t) => (
                 <div key={t.kcId} className="grid items-center gap-3 sm:grid-cols-12">
-                  <div className="truncate text-xs font-medium text-[#1F2421] sm:col-span-4 dark:text-[#EAE6DD]">
+                  <div className="truncate text-xs font-medium text-[#2B2733] sm:col-span-4 dark:text-[#EAE6DD]">
                     {t.name}
                   </div>
                   <div className="space-y-1 sm:col-span-6">
@@ -641,7 +641,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                     </div>
                     <div className="h-2 w-full overflow-hidden rounded-full bg-[#F3EFE6] dark:bg-[#2C2A38]">
                       <div
-                        className="h-full rounded-full bg-[#257A64] dark:bg-[#6AD4B2]"
+                        className="h-full rounded-full bg-[#2F8F74] dark:bg-[#6AD4B2]"
                         style={{ width: `${Math.max(4, t.pct)}%` }}
                       />
                     </div>
@@ -658,10 +658,10 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
         {/* Going well vs Revisit next */}
         <div className="grid gap-5 md:grid-cols-2">
           <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
-            <p className="text-[11px] font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+            <p className="text-[11px] font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
               What’s going well
             </p>
-            <h3 className="mt-1 font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+            <h3 className="mt-1 font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
               You’re really getting these
             </h3>
             <div className="mt-4 space-y-2.5">
@@ -675,9 +675,9 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                     key={t.kcId}
                     className="flex items-center gap-3 rounded-2xl bg-[#FCFBF8] p-3.5 dark:bg-[#1E1D25]"
                   >
-                    <CheckCircle2 className="h-5 w-5 shrink-0 text-[#257A64] dark:text-[#6AD4B2]" />
+                    <CheckCircle2 className="h-5 w-5 shrink-0 text-[#2F8F74] dark:text-[#6AD4B2]" />
                     <div>
-                      <p className="text-sm font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                      <p className="text-sm font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                         {t.name}
                       </p>
                       <p className="text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -694,7 +694,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[#A65F20] dark:text-[#EBB275]">
               Revisit next
             </p>
-            <h3 className="mt-1 font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+            <h3 className="mt-1 font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
               Areas worth another look
             </h3>
             <div className="mt-4 space-y-2.5">
@@ -709,7 +709,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                     className="rounded-2xl border border-[#F1D5B2] bg-[#FDEBD5]/70 p-4 dark:border-[#5D4331] dark:bg-[#2F241E]"
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-sm font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                      <span className="text-sm font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                         {t.name}
                       </span>
                       <span className="rounded-md bg-white/80 px-2 py-0.5 text-[10px] font-bold uppercase text-[#A65F20] dark:bg-[#1C1B23]/40 dark:text-[#EBB275]">
@@ -729,7 +729,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
         {/* Time Spent Per Topic Bar Chart */}
         <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
           <div className="flex items-center justify-between">
-            <h3 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+            <h3 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
               Time spent per topic
             </h3>
             <span className="font-mono text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -781,7 +781,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
         : 0;
 
     return (
-      <div className="fixed inset-0 z-40 overflow-y-auto bg-[#FAF8F4] text-[#1F2421] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
+      <div className="fixed inset-0 z-40 overflow-y-auto bg-[#FBF6EE] text-[#2B2733] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
         <div className="mx-auto max-w-[1100px] space-y-6 px-4 py-5 sm:px-8 sm:py-7">
         {/* Top Mock Header matching Desktop___Mock_exam */}
         <div className="flex flex-wrap items-center justify-between gap-4">
@@ -794,14 +794,14 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               Exit
             </button>
             <div className="min-w-0 flex-1">
-              <p className="truncate text-[13px] font-semibold text-[#1F2421] dark:text-[#F4F1EB]">
+              <p className="truncate text-[13px] font-semibold text-[#2B2733] dark:text-[#F4F1EB]">
                 {mockSession.timed ? 'Timed mock exam' : 'Untimed diagnostic'} · Question{' '}
                 {mockSession.currentQIdx + 1} of {mockSession.questions.length}
               </p>
               <div className="mt-1.5 flex items-center gap-3">
                 <div className="h-1.5 w-full max-w-[340px] overflow-hidden rounded-full bg-[#E8E2D5] dark:bg-[#323041]">
                   <div
-                    className="h-full rounded-full bg-[#257A64] transition-all dark:bg-[#6AD4B2]"
+                    className="h-full rounded-full bg-[#2F8F74] transition-all dark:bg-[#6AD4B2]"
                     style={{ width: `${Math.max(4, mockProgressPct)}%` }}
                   />
                 </div>
@@ -849,13 +849,13 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                     onClick={() => setMockSession({ ...mockSession, currentQIdx: idx })}
                     className={`relative flex h-10 items-center justify-center rounded-xl border font-mono text-xs font-semibold transition-all ${
                       active
-                        ? 'border-[#257A64] ring-2 ring-[#257A64]/25 dark:border-[#6AD4B2]'
+                        ? 'border-[#2F8F74] ring-2 ring-[#2F8F74]/25 dark:border-[#6AD4B2]'
                         : 'border-transparent'
                     } ${
                       flagged
                         ? 'bg-[#FDEBD5] text-[#A65F20] dark:bg-[#36281F] dark:text-[#EBB275]'
                         : answered
-                          ? 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                          ? 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                           : 'bg-[#F3EFE6] text-[#6B716E] dark:bg-[#2C2A38] dark:text-[#9A96A8]'
                     }`}
                   >
@@ -888,7 +888,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
-                  <span className="rounded-md bg-[#DDF0E9] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+                  <span className="rounded-md bg-[#DDF0E9] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
                     Question {mockSession.currentQIdx + 1} of {mockSession.questions.length}
                   </span>
                   <span className="rounded-md bg-[#F3EFE6] px-2.5 py-1 text-[11px] font-medium text-[#4F5A56] dark:bg-[#2C2A38] dark:text-[#C4C0CE]">
@@ -924,7 +924,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               <div className="mt-5">
                 <MathText
                   text={activeQ.prompt}
-                  className="font-display text-xl font-medium leading-snug text-[#1F2421] dark:text-[#F8F5EE]"
+                  className="font-display text-xl font-medium leading-snug text-[#2B2733] dark:text-[#F8F5EE]"
                 />
               </div>
 
@@ -945,14 +945,14 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         }
                         className={`flex w-full items-center gap-3 rounded-2xl border px-4 py-3 text-left text-sm transition-colors ${
                           chosen
-                            ? 'border-[#257A64] bg-[#DDF0E9] dark:border-[#6AD4B2] dark:bg-[#1E342E]'
-                            : 'border-[#EAE5DA] bg-[#FCFBF8] hover:border-[#257A64]/60 dark:border-[#363344] dark:bg-[#1E1D25]'
+                            ? 'border-[#2F8F74] bg-[#DDF0E9] dark:border-[#6AD4B2] dark:bg-[#1E342E]'
+                            : 'border-[#EAE5DA] bg-[#FCFBF8] hover:border-[#2F8F74]/60 dark:border-[#363344] dark:bg-[#1E1D25]'
                         }`}
                       >
                         <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-[#F3EFE6] font-mono text-xs font-semibold text-[#4F5A56] dark:bg-[#2C2A38] dark:text-[#C4C0CE]">
                           {String.fromCharCode(65 + idx)}
                         </span>
-                        <span className="flex-1 text-[#1F2421] dark:text-[#EAE6DD]">
+                        <span className="flex-1 text-[#2B2733] dark:text-[#EAE6DD]">
                           <MathText text={opt} inline />
                         </span>
                       </button>
@@ -973,7 +973,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                     )
                   }
                   placeholder="Enter exact answer..."
-                  className="mt-6 w-full rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-3 font-mono text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                  className="mt-6 w-full rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-3 font-mono text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
                 />
               )}
 
@@ -989,7 +989,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                     )
                   }
                   placeholder="Write your clear explanation..."
-                  className="mt-6 w-full rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-3 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                  className="mt-6 w-full rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-3 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
                 />
               )}
             </div>
@@ -1047,10 +1047,10 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
             Exam prep
           </p>
-          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#1F2421] dark:text-[#F8F5EE]">
+          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#2B2733] dark:text-[#F8F5EE]">
             Exam planner
           </h1>
           <p className="mt-1 text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -1062,7 +1062,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
           <button
             type="button"
             onClick={() => setShowCreateForm((s) => !s)}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#257A64] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#2F8F74] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
           >
             <Plus className="h-4 w-4" />
             <span>{showCreateForm ? 'Close form' : 'New exam plan'}</span>
@@ -1076,7 +1076,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
           onSubmit={(e) => void handleCreatePlan(e)}
           className="space-y-5 card-figma p-6 shadow-xs dark:border-[#363344] dark:bg-[#272531]"
         >
-          <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+          <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
             Build your study countdown
           </h2>
           {planError && (
@@ -1095,7 +1095,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="e.g., Control Systems Midterm"
-                className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
               />
             </div>
             <div>
@@ -1105,7 +1105,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               <select
                 value={courseId}
                 onChange={(e) => setCourseId(e.target.value)}
-                className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
               >
                 {courses.map((c) => (
                   <option key={c.id} value={c.id}>
@@ -1123,7 +1123,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 required
                 value={examDate}
                 onChange={(e) => setExamDate(e.target.value)}
-                className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
               />
             </div>
           </div>
@@ -1140,7 +1140,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   onClick={() => setDailyMinutes(min)}
                   className={`rounded-xl border px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                     dailyMinutes === min
-                      ? 'border-[#257A64] bg-[#DDF0E9] text-[#195847] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                      ? 'border-[#2F8F74] bg-[#DDF0E9] text-[#1F6B56] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                       : 'border-[#EAE5DA] bg-[#FCFBF8] text-[#4F5A56] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#C4C0CE]'
                   }`}
                 >
@@ -1153,7 +1153,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 max={240}
                 value={dailyMinutes}
                 onChange={(e) => setDailyMinutes(Number(e.target.value) || 30)}
-                className="w-20 rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-center font-mono text-xs font-semibold text-[#1F2421] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                className="w-20 rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-center font-mono text-xs font-semibold text-[#2B2733] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
               />
             </div>
           </div>
@@ -1167,7 +1167,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               value={syllabusNotes}
               onChange={(e) => setSyllabusNotes(e.target.value)}
               placeholder="Any specific chapters or past-paper emphasis..."
-              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             />
           </div>
 
@@ -1175,7 +1175,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
             <button
               type="submit"
               disabled={creatingPlan}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#257A64] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#195847] disabled:opacity-60 dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#2F8F74] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1F6B56] disabled:opacity-60 dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
             >
               {creatingPlan && <Loader2 className="h-4 w-4 animate-spin" />}
               <span>{creatingPlan ? 'Building schedule...' : 'Create exam plan'}</span>
@@ -1196,7 +1196,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                   onClick={() => setSelectedPlanId(p.id)}
                   className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors ${
                     p.id === selectedPlan.id
-                      ? 'border-[#257A64] bg-[#DDF0E9] text-[#195847] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                      ? 'border-[#2F8F74] bg-[#DDF0E9] text-[#1F6B56] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                       : 'border-[#EAE5DA] bg-white text-[#4F5A56] dark:border-[#363344] dark:bg-[#272531] dark:text-[#C4C0CE]'
                   }`}
                 >
@@ -1213,7 +1213,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 <CalendarDays className="h-3.5 w-3.5" />
                 {daysLeft === 0 ? 'Exam day!' : `Exam in ${daysLeft} days`}
               </span>
-              <h2 className="mt-2 font-display text-2xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+              <h2 className="mt-2 font-display text-2xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                 {selectedPlan.title}
               </h2>
               <p className="mt-1 text-xs text-[#7D4616] dark:text-[#E2C8AE]">
@@ -1266,7 +1266,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                           ? 'border-[#B8D7CC] bg-[#DDF0E9]/50 dark:border-[#2C5A4C] dark:bg-[#1E342E]/50'
                           : isToday
                             ? 'border-[#E09145] bg-[#FDEBD5]/60 dark:border-[#E09145] dark:bg-[#2F241E]'
-                            : 'border-[#EAE5DA] bg-[#FCFBF8] hover:border-[#257A64]/50 dark:border-[#363344] dark:bg-[#1E1D25]'
+                            : 'border-[#EAE5DA] bg-[#FCFBF8] hover:border-[#2F8F74]/50 dark:border-[#363344] dark:bg-[#1E1D25]'
                       }`}
                     >
                       <div className="flex items-start justify-between gap-2">
@@ -1280,7 +1280,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                           {isToday ? 'Today' : task.date}
                         </span>
                         {task.completed ? (
-                          <CheckSquare className="h-4 w-4 shrink-0 text-[#257A64] dark:text-[#6AD4B2]" />
+                          <CheckSquare className="h-4 w-4 shrink-0 text-[#2F8F74] dark:text-[#6AD4B2]" />
                         ) : (
                           <Square className="h-4 w-4 shrink-0 text-[#B7B1A3] dark:text-[#666277]" />
                         )}
@@ -1289,7 +1289,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         className={`mt-2.5 text-sm font-medium ${
                           task.completed
                             ? 'line-through text-[#6B716E] dark:text-[#868295]'
-                            : 'text-[#1F2421] dark:text-[#F8F5EE]'
+                            : 'text-[#2B2733] dark:text-[#F8F5EE]'
                         }`}
                       >
                         {task.title}
@@ -1308,7 +1308,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
           {/* Where to focus first + Mock History */}
           <div className="grid gap-5 lg:grid-cols-12">
             <div className="card-figma p-6 lg:col-span-7 dark:border-[#363344] dark:bg-[#272531]">
-              <h3 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+              <h3 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                 Where to focus first
               </h3>
               <p className="mt-1 text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -1321,7 +1321,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                     className="rounded-2xl border border-[#EFECE5] bg-[#FCFBF8] p-4 dark:border-[#363344] dark:bg-[#1E1D25]"
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-sm font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                      <span className="text-sm font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                         {tp.topicName}
                       </span>
                       <span
@@ -1330,7 +1330,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                             ? 'bg-[#FDEEE9] text-[#A44432] dark:bg-[#3A2322] dark:text-[#F4ACA0]'
                             : tp.priorityLevel === 'medium'
                               ? 'bg-[#FDEBD5] text-[#9A581B] dark:bg-[#36281F] dark:text-[#F0BD89]'
-                              : 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                              : 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                         }`}
                       >
                         {tp.priorityLevel} · {tp.targetMinutes}m
@@ -1345,8 +1345,8 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
             </div>
 
             <div className="card-figma p-6 lg:col-span-5 dark:border-[#363344] dark:bg-[#272531]">
-              <h3 className="flex items-center gap-2 font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
-                <FileCheck2 className="h-5 w-5 text-[#257A64] dark:text-[#6AD4B2]" />
+              <h3 className="flex items-center gap-2 font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
+                <FileCheck2 className="h-5 w-5 text-[#2F8F74] dark:text-[#6AD4B2]" />
                 <span>Past mocks</span>
               </h3>
               {selectedPlan.mockReports.length === 0 ? (
@@ -1361,7 +1361,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       className="rounded-2xl border border-[#EFECE5] bg-[#FCFBF8] p-4 dark:border-[#363344] dark:bg-[#1E1D25]"
                     >
                       <div className="flex items-center justify-between">
-                        <span className="font-display text-lg font-medium text-[#257A64] dark:text-[#6AD4B2]">
+                        <span className="font-display text-lg font-medium text-[#2F8F74] dark:text-[#6AD4B2]">
                           {rep.scorePercent}%
                         </span>
                         <span className="font-mono text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -1395,7 +1395,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 <p className="text-[11px] font-semibold uppercase tracking-widest text-[#A65F20] dark:text-[#EBB275]">
                   {mockConfigModal.plan.title}
                 </p>
-                <h3 className="mt-1 font-display text-2xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                <h3 className="mt-1 font-display text-2xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                   Customize mock exam
                 </h3>
               </div>
@@ -1425,7 +1425,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                 onClick={() => setMockConfigModal({ ...mockConfigModal, timed: false })}
                 className={`rounded-2xl border py-2.5 text-xs font-semibold transition-colors ${
                   !mockConfigModal.timed
-                    ? 'border-[#257A64] bg-[#DDF0E9] text-[#195847] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                    ? 'border-[#2F8F74] bg-[#DDF0E9] text-[#1F6B56] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                     : 'border-[#EAE5DA] text-[#6B716E] dark:border-[#363344] dark:text-[#9A96A8]'
                 }`}
               >
@@ -1447,7 +1447,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         questionCount: Math.max(3, mockConfigModal.questionCount - 1),
                       })
                     }
-                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EAE5DA] bg-white text-[#1F2421] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
+                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EAE5DA] bg-white text-[#2B2733] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
                   >
                     <Minus className="h-3.5 w-3.5" />
                   </button>
@@ -1460,7 +1460,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                       const next = Math.min(15, Math.max(3, Math.round(Number(e.target.value) || 6)));
                       setMockConfigModal({ ...mockConfigModal, questionCount: next });
                     }}
-                    className="w-12 rounded-lg border border-[#EAE5DA] bg-white py-1 text-center font-mono text-sm font-semibold text-[#1F2421] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
+                    className="w-12 rounded-lg border border-[#EAE5DA] bg-white py-1 text-center font-mono text-sm font-semibold text-[#2B2733] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
                   />
                   <button
                     type="button"
@@ -1470,7 +1470,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                         questionCount: Math.min(15, mockConfigModal.questionCount + 1),
                       })
                     }
-                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EAE5DA] bg-white text-[#1F2421] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
+                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EAE5DA] bg-white text-[#2B2733] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
                   >
                     <Plus className="h-3.5 w-3.5" />
                   </button>
@@ -1539,7 +1539,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
                     onClick={() => setMockConfigModal({ ...mockConfigModal, difficulty: lvl.id })}
                     className={`rounded-xl border py-2 text-xs font-semibold ${
                       mockConfigModal.difficulty === lvl.id
-                        ? 'border-[#257A64] bg-[#DDF0E9] text-[#195847] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                        ? 'border-[#2F8F74] bg-[#DDF0E9] text-[#1F6B56] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                         : 'border-[#EAE5DA] text-[#6B716E] dark:border-[#363344] dark:text-[#9A96A8]'
                     }`}
                   >
@@ -1559,7 +1559,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({
               </button>
               <button
                 type="submit"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#257A64] px-5 py-2 text-xs font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#2F8F74] px-5 py-2 text-xs font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
               >
                 <Check className="h-3.5 w-3.5" />
                 <span>Start mock exam</span>

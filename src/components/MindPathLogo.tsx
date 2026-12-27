@@ -24,7 +24,7 @@ export const MindPathLogo: React.FC<MindPathLogoProps> = ({
   return (
     <span className={`inline-flex items-center gap-2.5 select-none ${className}`}>
       <span
-        className={`flex shrink-0 items-center justify-center bg-[#257A64] text-white shadow-xs dark:bg-[#5CC9A7] dark:text-[#17161C] ${boxClass}`}
+        className={`flex shrink-0 items-center justify-center bg-[#2F8F74] text-white shadow-xs dark:bg-[#5CC9A7] dark:text-[#17161C] ${boxClass}`}
         aria-hidden="true"
       >
         <svg viewBox="0 0 24 24" fill="none" className={iconClass}>
@@ -41,7 +41,7 @@ export const MindPathLogo: React.FC<MindPathLogoProps> = ({
       </span>
       {showWordmark && (
         <span
-          className={`font-display font-semibold tracking-tight text-[#1F2421] whitespace-nowrap dark:text-[#F4F1EB] ${textClass}`}
+          className={`font-display font-semibold tracking-tight text-[#2B2733] whitespace-nowrap dark:text-[#F4F1EB] ${textClass}`}
         >
           MindPath
         </span>

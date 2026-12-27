@@ -448,7 +448,7 @@ export default function App() {
   if (!authReady) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#F8F6F1] dark:bg-[#17161C]">
-        <Loader2 className="h-6 w-6 animate-spin text-[#257A64] dark:text-[#5CC9A7]" />
+        <Loader2 className="h-6 w-6 animate-spin text-[#2F8F74] dark:text-[#5CC9A7]" />
       </div>
     );
   }
@@ -478,14 +478,14 @@ export default function App() {
             <button
               type="button"
               onClick={() => void hydrateUserWorkspace(firebaseUser)}
-              className="mt-4 rounded-xl bg-[#257A64] px-5 py-2 text-xs font-semibold text-white dark:bg-[#5CC9A7] dark:text-[#17161C]"
+              className="mt-4 rounded-xl bg-[#2F8F74] px-5 py-2 text-xs font-semibold text-white dark:bg-[#5CC9A7] dark:text-[#17161C]"
             >
               Retry connection
             </button>
           </div>
         ) : (
           <>
-            <Loader2 className="h-7 w-7 animate-spin text-[#257A64] dark:text-[#5CC9A7]" />
+            <Loader2 className="h-7 w-7 animate-spin text-[#2F8F74] dark:text-[#5CC9A7]" />
             <p className="text-sm text-[#6B716E] dark:text-[#A9A5B5]">
               Opening your study space...
             </p>

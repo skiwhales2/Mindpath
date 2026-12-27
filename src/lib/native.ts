@@ -28,7 +28,7 @@ export async function syncNativeStatusBar(theme: ThemeMode): Promise<void> {
       style: theme === 'dark' ? Style.Dark : Style.Light,
     });
     await StatusBar.setBackgroundColor({
-      color: theme === 'dark' ? '#1C1B23' : '#FAF8F4',
+      color: theme === 'dark' ? '#1C1B23' : '#FBF6EE',
     });
   } catch {
     // Safe no-op on platforms that restrict status bar color overrides

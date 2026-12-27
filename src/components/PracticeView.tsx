@@ -86,7 +86,7 @@ const TYPE_META: Record<ExerciseType, { label: string; desc: string }> = {
 };
 
 const PAIR_BADGE_COLORS = [
-  'bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]',
+  'bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]',
   'bg-[#4E7EE6] text-white',
   'bg-[#E09145] text-white',
   'bg-[#7C6BD6] text-white',
@@ -520,7 +520,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   if (courses.length === 0) {
     return (
       <div className="rounded-3xl border border-dashed border-[#D9D3C7] bg-white p-12 text-center dark:border-[#363344] dark:bg-[#272531]">
-        <h3 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+        <h3 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
           Create a course first
         </h3>
         <p className="mt-1.5 text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -542,10 +542,10 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
       {/* Header */}
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
             Active recall
           </p>
-          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#1F2421] dark:text-[#F8F5EE]">
+          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#2B2733] dark:text-[#F8F5EE]">
             Practice
           </h1>
           <p className="mt-1 text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -557,7 +557,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           type="button"
           disabled={generating || courseKcs.length === 0}
           onClick={() => openCustomizeDialog()}
-          className="inline-flex items-center gap-2 rounded-xl bg-[#257A64] px-5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-[#195847] disabled:opacity-60 dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+          className="inline-flex items-center gap-2 rounded-xl bg-[#2F8F74] px-5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-[#1F6B56] disabled:opacity-60 dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
         >
           {generating ? (
             <Loader2 className="h-4 w-4 animate-spin" />
@@ -572,10 +572,10 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
       {activeRec && (
         <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#B8D7CC] bg-[#DDF0E9]/70 p-5 dark:border-[#2C5A4C] dark:bg-[#1E342E]">
           <div className="max-w-2xl">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-[#195847] dark:text-[#6AD4B2]">
+            <p className="text-[11px] font-semibold uppercase tracking-wider text-[#1F6B56] dark:text-[#6AD4B2]">
               Suggested next
             </p>
-            <h2 className="mt-0.5 font-display text-lg font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+            <h2 className="mt-0.5 font-display text-lg font-medium text-[#2B2733] dark:text-[#F8F5EE]">
               {activeRec.actionLabel}
             </h2>
             <p className="mt-1 text-xs leading-relaxed text-[#4F5A56] dark:text-[#C4C0CE]">
@@ -589,7 +589,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               setSelectedKcId(activeRec.kcId);
               setCurrentIndex(0);
             }}
-            className="rounded-xl bg-white px-4 py-2 text-xs font-semibold text-[#195847] shadow-xs hover:bg-[#FAF8F4] dark:bg-[#272531] dark:text-[#6AD4B2]"
+            className="rounded-xl bg-white px-4 py-2 text-xs font-semibold text-[#1F6B56] shadow-xs hover:bg-[#FBF6EE] dark:bg-[#272531] dark:text-[#6AD4B2]"
           >
             Focus this concept
           </button>
@@ -606,7 +606,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               setSelectedKcId('all');
               setCurrentIndex(0);
             }}
-            className="rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-xs font-medium text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+            className="rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-xs font-medium text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
           >
             {courses.map((c) => (
               <option key={c.id} value={c.id}>
@@ -621,7 +621,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               setSelectedKcId(e.target.value);
               setCurrentIndex(0);
             }}
-            className="rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-xs font-medium text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+            className="rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-xs font-medium text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
           >
             <option value="all">All concepts ({courseKcs.length})</option>
             {courseKcs.map((k) => (
@@ -641,7 +641,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             }}
             className={`rounded-lg px-3 py-1.5 text-xs font-medium ${
               filterMode === 'all'
-                ? 'bg-white text-[#1F2421] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
+                ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
                 : 'text-[#6B716E] dark:text-[#9A96A8]'
             }`}
           >
@@ -655,7 +655,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             }}
             className={`rounded-lg px-3 py-1.5 text-xs font-medium ${
               filterMode === 'saved'
-                ? 'bg-white text-[#1F2421] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
+                ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
                 : 'text-[#6B716E] dark:text-[#9A96A8]'
             }`}
           >
@@ -738,7 +738,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
       {/* Active Exercise Surface */}
       {!currentExercise ? (
         <div className="rounded-3xl border border-dashed border-[#D9D3C7] bg-white p-12 text-center dark:border-[#363344] dark:bg-[#272531]">
-          <h3 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+          <h3 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
             {courseKcs.length === 0
               ? 'This course has no concepts yet'
               : 'Ready for a fresh set?'}
@@ -765,7 +765,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           {/* Progress header */}
           <div className="flex items-center justify-between gap-3 px-1">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-md bg-[#DDF0E9] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+              <span className="rounded-md bg-[#DDF0E9] px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
                 {TYPE_META[currentExercise.type].label}
               </span>
               <span className="rounded-md bg-[#F3EFE6] px-2.5 py-1 text-[11px] font-medium capitalize text-[#4F5A56] dark:bg-[#2C2A38] dark:text-[#C4C0CE]">
@@ -799,7 +799,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                 className="rounded-lg p-1.5 text-[#6B716E] hover:bg-[#EFECE5] dark:text-[#9A96A8] dark:hover:bg-[#2C2A38]"
               >
                 {currentExercise.savedToRevision ? (
-                  <BookmarkCheck className="h-4 w-4 text-[#257A64] dark:text-[#6AD4B2]" />
+                  <BookmarkCheck className="h-4 w-4 text-[#2F8F74] dark:text-[#6AD4B2]" />
                 ) : (
                   <Bookmark className="h-4 w-4" />
                 )}
@@ -839,7 +839,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           <div className="card-figma p-6 shadow-xs sm:p-8 dark:border-[#363344] dark:bg-[#272531]">
             <MathText
               text={currentExercise.prompt}
-              className="font-display text-xl font-medium leading-snug text-[#1F2421] sm:text-2xl dark:text-[#F8F5EE]"
+              className="font-display text-xl font-medium leading-snug text-[#2B2733] sm:text-2xl dark:text-[#F8F5EE]"
             />
 
             {/* 1. Multiple Choice (Lettered A / B / C / D) */}
@@ -850,15 +850,15 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   const chosen = mcChoice === opt;
                   const isAnswer = opt === currentExercise.data.correctAnswer;
                   let style =
-                    'border-[#EAE5DA] bg-[#FCFBF8] hover:border-[#257A64] dark:border-[#363344] dark:bg-[#1E1D25] dark:hover:border-[#6AD4B2]';
+                    'border-[#EAE5DA] bg-[#FCFBF8] hover:border-[#2F8F74] dark:border-[#363344] dark:bg-[#1E1D25] dark:hover:border-[#6AD4B2]';
                   let badgeStyle =
                     'bg-[#F3EFE6] text-[#4F5A56] dark:bg-[#2C2A38] dark:text-[#C4C0CE]';
                   if (feedback) {
                     if (isAnswer) {
                       style =
-                        'border-[#257A64] bg-[#DDF0E9] dark:border-[#6AD4B2] dark:bg-[#1E342E]';
+                        'border-[#2F8F74] bg-[#DDF0E9] dark:border-[#6AD4B2] dark:bg-[#1E342E]';
                       badgeStyle =
-                        'bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]';
+                        'bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]';
                     } else if (chosen) {
                       style =
                         'border-[#E09145] bg-[#FDEBD5] dark:border-[#E09145] dark:bg-[#36281F]';
@@ -866,9 +866,9 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     }
                   } else if (chosen) {
                     style =
-                      'border-[#257A64] bg-[#DDF0E9]/70 dark:border-[#6AD4B2] dark:bg-[#1E342E]';
+                      'border-[#2F8F74] bg-[#DDF0E9]/70 dark:border-[#6AD4B2] dark:bg-[#1E342E]';
                     badgeStyle =
-                      'bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]';
+                      'bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]';
                   }
                   return (
                     <button
@@ -883,7 +883,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       >
                         {letter}
                       </span>
-                      <span className="flex-1 text-[#1F2421] dark:text-[#EAE6DD]">
+                      <span className="flex-1 text-[#2B2733] dark:text-[#EAE6DD]">
                         <MathText text={opt} inline />
                       </span>
                     </button>
@@ -901,7 +901,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   value={blankInput}
                   onChange={(e) => setBlankInput(e.target.value)}
                   placeholder="Type your answer..."
-                  className="w-full rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-3.5 font-mono text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                  className="w-full rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-3.5 font-mono text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
                 />
               </div>
             )}
@@ -936,13 +936,13 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                           }}
                           className={`flex w-full items-center justify-between gap-2 rounded-2xl border p-3.5 text-left text-sm transition-all ${
                             isSelected
-                              ? 'border-[#257A64] bg-[#DDF0E9] ring-2 ring-[#257A64]/20 dark:border-[#6AD4B2] dark:bg-[#1E342E]'
+                              ? 'border-[#2F8F74] bg-[#DDF0E9] ring-2 ring-[#2F8F74]/20 dark:border-[#6AD4B2] dark:bg-[#1E342E]'
                               : pairedRight
                                 ? 'border-[#D9D3C7] bg-[#FCFBF8] dark:border-[#3A384A] dark:bg-[#1E1D25]'
-                                : 'border-[#EAE5DA] bg-white hover:border-[#257A64]/60 dark:border-[#363344] dark:bg-[#272531]'
+                                : 'border-[#EAE5DA] bg-white hover:border-[#2F8F74]/60 dark:border-[#363344] dark:bg-[#272531]'
                           }`}
                         >
-                          <span className="text-[#1F2421] dark:text-[#EAE6DD]">
+                          <span className="text-[#2B2733] dark:text-[#EAE6DD]">
                             <MathText text={pair.left} inline />
                           </span>
                           {pairedRight ? (
@@ -1002,11 +1002,11 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                             isMatched
                               ? 'border-[#D9D3C7] bg-[#FCFBF8] dark:border-[#3A384A] dark:bg-[#1E1D25]'
                               : activeMatchLeft
-                                ? 'border-[#257A64]/60 border-dashed bg-white hover:bg-[#DDF0E9]/50 dark:border-[#6AD4B2]/60 dark:bg-[#272531]'
+                                ? 'border-[#2F8F74]/60 border-dashed bg-white hover:bg-[#DDF0E9]/50 dark:border-[#6AD4B2]/60 dark:bg-[#272531]'
                                 : 'border-[#EAE5DA] bg-white dark:border-[#363344] dark:bg-[#272531]'
                           }`}
                         >
-                          <span className="text-[#1F2421] dark:text-[#EAE6DD]">
+                          <span className="text-[#2B2733] dark:text-[#EAE6DD]">
                             <MathText text={rightVal} inline />
                           </span>
                           {isMatched && (
@@ -1034,10 +1034,10 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   >
                     <div className="flex min-w-0 flex-1 items-center gap-3">
                       <GripVertical className="h-4 w-4 shrink-0 text-[#B7B1A3] dark:text-[#666277]" />
-                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-[#DDF0E9] font-mono text-xs font-semibold text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-[#DDF0E9] font-mono text-xs font-semibold text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
                         {idx + 1}
                       </span>
-                      <span className="text-[#1F2421] dark:text-[#EAE6DD]">
+                      <span className="text-[#2B2733] dark:text-[#EAE6DD]">
                         <MathText text={step} inline />
                       </span>
                     </div>
@@ -1084,11 +1084,11 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   const selected = mistakeLineIdx === idx;
                   const isTrueMistake = idx === currentExercise.data.mistakeIndex;
                   let style =
-                    'border-[#EAE5DA] bg-[#FCFBF8] hover:border-[#257A64] dark:border-[#363344] dark:bg-[#1E1D25]';
+                    'border-[#EAE5DA] bg-[#FCFBF8] hover:border-[#2F8F74] dark:border-[#363344] dark:bg-[#1E1D25]';
                   if (feedback) {
                     if (isTrueMistake) {
                       style =
-                        'border-[#257A64] bg-[#DDF0E9] dark:border-[#6AD4B2] dark:bg-[#1E342E]';
+                        'border-[#2F8F74] bg-[#DDF0E9] dark:border-[#6AD4B2] dark:bg-[#1E342E]';
                     } else if (selected) {
                       style =
                         'border-[#C4533E] bg-[#FDEEE9] dark:border-[#C4533E] dark:bg-[#3A2322]';
@@ -1108,11 +1108,11 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#F3EFE6] font-mono text-xs font-semibold text-[#4F5A56] dark:bg-[#2C2A38] dark:text-[#C4C0CE]">
                         {idx + 1}
                       </span>
-                      <span className="flex-1 text-[#1F2421] dark:text-[#EAE6DD]">
+                      <span className="flex-1 text-[#2B2733] dark:text-[#EAE6DD]">
                         <MathText text={line} inline />
                       </span>
                       {feedback && isTrueMistake && (
-                        <span className="shrink-0 rounded-md bg-[#257A64] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]">
+                        <span className="shrink-0 rounded-md bg-[#2F8F74] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white dark:bg-[#6AD4B2] dark:text-[#1C1B23]">
                           The slip
                         </span>
                       )}
@@ -1136,7 +1136,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   value={explainInput}
                   onChange={(e) => setExplainInput(e.target.value)}
                   placeholder="Write your explanation in plain words — like explaining it to a friend..."
-                  className="w-full rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-3.5 text-sm leading-relaxed text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                  className="w-full rounded-2xl border border-[#EAE5DA] bg-[#FCFBF8] px-4 py-3.5 text-sm leading-relaxed text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
                 />
                 <p className="text-xs text-[#6B716E] dark:text-[#9A96A8]">
                   Checked for the key ideas, not exact wording.
@@ -1156,7 +1156,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2 font-semibold">
                     {feedback.isCorrect ? (
-                      <CheckCircle2 className="h-5 w-5 text-[#257A64] dark:text-[#6AD4B2]" />
+                      <CheckCircle2 className="h-5 w-5 text-[#2F8F74] dark:text-[#6AD4B2]" />
                     ) : (
                       <XCircle className="h-5 w-5 text-[#E09145]" />
                     )}
@@ -1206,7 +1206,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                               className={`shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase ${
                                 missing
                                   ? 'bg-[#FDEBD5] text-[#9A581B] dark:bg-[#36281F] dark:text-[#F0BD89]'
-                                  : 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                                  : 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                               }`}
                             >
                               {missing ? 'Partly' : 'Met'}
@@ -1229,9 +1229,9 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     type="button"
                     disabled={savedFlashcardIds.has(currentExercise.id)}
                     onClick={() => void handleSaveAsFlashcard(currentExercise)}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-1.5 text-xs font-semibold text-[#1F2421] shadow-xs hover:bg-[#FAF8F4] disabled:opacity-60 dark:bg-[#272531] dark:text-[#F8F5EE]"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-1.5 text-xs font-semibold text-[#2B2733] shadow-xs hover:bg-[#FBF6EE] disabled:opacity-60 dark:bg-[#272531] dark:text-[#F8F5EE]"
                   >
-                    <Layers className="h-3.5 w-3.5 text-[#257A64] dark:text-[#6AD4B2]" />
+                    <Layers className="h-3.5 w-3.5 text-[#2F8F74] dark:text-[#6AD4B2]" />
                     <span>
                       {savedFlashcardIds.has(currentExercise.id)
                         ? 'Saved to flashcards'
@@ -1261,9 +1261,9 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                           draftNonce: Date.now(),
                         })
                       }
-                      className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-1.5 text-xs font-semibold text-[#1F2421] shadow-xs hover:bg-[#FAF8F4] dark:bg-[#272531] dark:text-[#F8F5EE]"
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-white px-3 py-1.5 text-xs font-semibold text-[#2B2733] shadow-xs hover:bg-[#FBF6EE] dark:bg-[#272531] dark:text-[#F8F5EE]"
                     >
-                      <MessageSquare className="h-3.5 w-3.5 text-[#257A64] dark:text-[#6AD4B2]" />
+                      <MessageSquare className="h-3.5 w-3.5 text-[#2F8F74] dark:text-[#6AD4B2]" />
                       <span>Ask tutor</span>
                     </button>
                   )}
@@ -1276,7 +1276,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               <button
                 type="button"
                 onClick={() => setCurrentIndex((i) => (i + 1) % filteredExercises.length)}
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#6B716E] hover:text-[#1F2421] dark:text-[#9A96A8] dark:hover:text-[#F8F5EE]"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#6B716E] hover:text-[#2B2733] dark:text-[#9A96A8] dark:hover:text-[#F8F5EE]"
               >
                 <RotateCcw className="h-3.5 w-3.5" />
                 <span>Skip for now</span>
@@ -1324,10 +1324,10 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           >
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-[11px] font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+                <p className="text-[11px] font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
                   {activeCourse.title}
                 </p>
-                <h3 className="mt-1 font-display text-2xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                <h3 className="mt-1 font-display text-2xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                   Customize practice
                 </h3>
               </div>
@@ -1356,8 +1356,8 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       onClick={() => setCustomKcId(k.id)}
                       className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
                         selected
-                          ? 'border-[#257A64] bg-[#DDF0E9] text-[#195847] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
-                          : 'border-[#EAE5DA] bg-[#FCFBF8] text-[#4F5A56] hover:border-[#257A64]/50 dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#C4C0CE]'
+                          ? 'border-[#2F8F74] bg-[#DDF0E9] text-[#1F6B56] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                          : 'border-[#EAE5DA] bg-[#FCFBF8] text-[#4F5A56] hover:border-[#2F8F74]/50 dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#C4C0CE]'
                       }`}
                     >
                       {k.name}
@@ -1380,7 +1380,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   <button
                     type="button"
                     onClick={() => setCustomCount((c) => Math.max(2, c - 1))}
-                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EAE5DA] bg-white text-[#1F2421] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
+                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EAE5DA] bg-white text-[#2B2733] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
                     aria-label="Decrease question count"
                   >
                     <Minus className="h-3.5 w-3.5" />
@@ -1397,12 +1397,12 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                         setCustomCount(Math.min(12, Math.max(2, Math.round(val))));
                       }
                     }}
-                    className="w-12 rounded-lg border border-[#EAE5DA] bg-white py-1 text-center font-mono text-sm font-semibold tabular-nums text-[#1F2421] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
+                    className="w-12 rounded-lg border border-[#EAE5DA] bg-white py-1 text-center font-mono text-sm font-semibold tabular-nums text-[#2B2733] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
                   />
                   <button
                     type="button"
                     onClick={() => setCustomCount((c) => Math.min(12, c + 1))}
-                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EAE5DA] bg-white text-[#1F2421] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
+                    className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EAE5DA] bg-white text-[#2B2733] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
                     aria-label="Increase question count"
                   >
                     <Plus className="h-3.5 w-3.5" />
@@ -1446,7 +1446,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       onClick={() => setCustomDifficulty(lvl.id)}
                       className={`rounded-2xl border p-3 text-left transition-colors ${
                         selected
-                          ? 'border-[#257A64] bg-[#DDF0E9] text-[#195847] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                          ? 'border-[#2F8F74] bg-[#DDF0E9] text-[#1F6B56] dark:border-[#6AD4B2] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                           : 'border-[#EAE5DA] bg-[#FCFBF8] text-[#4F5A56] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#C4C0CE]'
                       }`}
                     >
@@ -1478,7 +1478,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       }`}
                     >
                       <div className="min-w-0">
-                        <div className="truncate text-xs font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                        <div className="truncate text-xs font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                           {TYPE_META[type].label}
                         </div>
                         <div className="truncate text-[10px] text-[#6B716E] dark:text-[#9A96A8]">
@@ -1487,7 +1487,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       </div>
                       <span
                         className={`flex h-5 w-9 shrink-0 items-center rounded-full p-0.5 transition-colors ${
-                          enabled ? 'bg-[#257A64] dark:bg-[#6AD4B2]' : 'bg-[#D9D3C7] dark:bg-[#3A384A]'
+                          enabled ? 'bg-[#2F8F74] dark:bg-[#6AD4B2]' : 'bg-[#D9D3C7] dark:bg-[#3A384A]'
                         }`}
                       >
                         <span
@@ -1516,7 +1516,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                 </button>
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#257A64] px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#2F8F74] px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
                 >
                   <Sparkles className="h-3.5 w-3.5" />
                   <span>Start {customCount} questions</span>

@@ -56,11 +56,11 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
     <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="flex items-start gap-3">
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[#DDF0E9] text-[#257A64] dark:bg-[#1F3A33] dark:text-[#6AD4B2]">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1F3A33] dark:text-[#6AD4B2]">
             <Smartphone className="h-5 w-5" />
           </span>
           <div>
-            <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+            <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
               MindPath app & offline study
             </h2>
             <p className="mt-0.5 max-w-md text-xs leading-relaxed text-[#6B716E] dark:text-[#9A96A8]">
@@ -71,7 +71,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
         </div>
 
         {isInstalled ? (
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#DDF0E9] px-3 py-1.5 text-xs font-semibold text-[#195847] dark:bg-[#1F3A33] dark:text-[#6AD4B2]">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#DDF0E9] px-3 py-1.5 text-xs font-semibold text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#6AD4B2]">
             <CheckCircle2 className="h-3.5 w-3.5" />
             <span>Installed as app</span>
           </span>
@@ -90,7 +90,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
             onClick={() => setShowGuide(true)}
             className="btn-white px-4 py-2 text-xs"
           >
-            <Download className="h-4 w-4 text-[#257A64] dark:text-[#6AD4B2]" />
+            <Download className="h-4 w-4 text-[#2F8F74] dark:text-[#6AD4B2]" />
             <span>{isIOS ? 'How to install on iPhone' : 'How to install on Android'}</span>
           </button>
         )}
@@ -117,7 +117,7 @@ const InstallGuideModal: React.FC<{ isIOS: boolean; onClose: () => void }> = ({
     />
     <div className="relative z-10 w-full max-w-sm card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
       <div className="flex items-start justify-between gap-3">
-        <h3 className="font-display text-lg font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+        <h3 className="font-display text-lg font-medium text-[#2B2733] dark:text-[#F8F5EE]">
           {isIOS ? 'Install on iPhone or iPad' : 'Install on Android'}
         </h3>
         <button
@@ -133,20 +133,20 @@ const InstallGuideModal: React.FC<{ isIOS: boolean; onClose: () => void }> = ({
       {isIOS ? (
         <ol className="mt-4 space-y-2.5 text-sm leading-relaxed text-[#4F5A56] dark:text-[#C4C0CE]">
           <li className="flex items-start gap-2">
-            <span className="font-mono font-semibold text-[#257A64] dark:text-[#6AD4B2]">1.</span>
+            <span className="font-mono font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">1.</span>
             <span>
               Tap the <Share className="inline h-3.5 w-3.5" /> <strong>Share</strong> button in
               Safari.
             </span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="font-mono font-semibold text-[#257A64] dark:text-[#6AD4B2]">2.</span>
+            <span className="font-mono font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">2.</span>
             <span>
               Scroll down and choose <strong>Add to Home Screen</strong>.
             </span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="font-mono font-semibold text-[#257A64] dark:text-[#6AD4B2]">3.</span>
+            <span className="font-mono font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">3.</span>
             <span>
               Tap <strong>Add</strong> to launch MindPath full-screen.
             </span>
@@ -155,17 +155,17 @@ const InstallGuideModal: React.FC<{ isIOS: boolean; onClose: () => void }> = ({
       ) : (
         <ol className="mt-4 space-y-2.5 text-sm leading-relaxed text-[#4F5A56] dark:text-[#C4C0CE]">
           <li className="flex items-start gap-2">
-            <span className="font-mono font-semibold text-[#257A64] dark:text-[#6AD4B2]">1.</span>
+            <span className="font-mono font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">1.</span>
             <span>Open this page in Chrome on your Android phone.</span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="font-mono font-semibold text-[#257A64] dark:text-[#6AD4B2]">2.</span>
+            <span className="font-mono font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">2.</span>
             <span>
               Tap the <strong>⋮ menu</strong> in the top corner.
             </span>
           </li>
           <li className="flex items-start gap-2">
-            <span className="font-mono font-semibold text-[#257A64] dark:text-[#6AD4B2]">3.</span>
+            <span className="font-mono font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">3.</span>
             <span>
               Choose <strong>Install app</strong> or <strong>Add to Home screen</strong>.
             </span>

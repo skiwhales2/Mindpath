@@ -86,7 +86,7 @@ const RATINGS = [
     label: 'I knew it',
     hint: 'Show me this one later',
     classes:
-      'border-[#B8D7CC] bg-[#DDF0E9] text-[#195847] hover:bg-[#D4E7DF] dark:border-[#2C5A4C] dark:bg-[#1E342E] dark:text-[#6CD6B5] dark:hover:bg-[#25423A]',
+      'border-[#B8D7CC] bg-[#DDF0E9] text-[#1F6B56] hover:bg-[#D4E7DF] dark:border-[#2C5A4C] dark:bg-[#1E342E] dark:text-[#6CD6B5] dark:hover:bg-[#25423A]',
   },
 ];
 
@@ -431,7 +431,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
         <div className="flex h-full w-full max-w-lg flex-col border-l border-[#EAE5DA] bg-[#FFFFFF] shadow-2xl dark:border-[#363344] dark:bg-[#1E1D25]">
           <div className="flex items-center justify-between border-b border-[#EFECE5] px-6 py-4 dark:border-[#2C2A38]">
             <div>
-              <h3 className="font-display text-lg font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+              <h3 className="font-display text-lg font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                 {editingCard.id ? 'Edit flashcard' : 'New flashcard'}
               </h3>
               <p className="text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -463,7 +463,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                     required
                     value={editingCard.deckName}
                     onChange={(e) => setEditingCard({ ...editingCard, deckName: e.target.value })}
-                    className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+                    className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
                   />
                 </div>
                 <div>
@@ -478,7 +478,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                         difficulty: e.target.value as DifficultyLevel,
                       })
                     }
-                    className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+                    className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
                   >
                     <option value="basic">Gentle</option>
                     <option value="intermediate">Steady</option>
@@ -506,7 +506,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                           deckName: c?.subject || editingCard.deckName,
                         });
                       }}
-                      className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+                      className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
                     >
                       {courses.map((c) => (
                         <option key={c.id} value={c.id}>
@@ -522,7 +522,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                     <select
                       value={editingCard.kcId}
                       onChange={(e) => setEditingCard({ ...editingCard, kcId: e.target.value })}
-                      className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+                      className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
                     >
                       {editorCourseKcs.length === 0 ? (
                         <option value="general">General concept</option>
@@ -539,7 +539,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               )}
 
               {/* Math Insert Toolbar */}
-              <div className="rounded-xl border border-[#EAE5DA] bg-[#FAF8F4] p-2.5 dark:border-[#363344] dark:bg-[#272531]">
+              <div className="rounded-xl border border-[#EAE5DA] bg-[#FBF6EE] p-2.5 dark:border-[#363344] dark:bg-[#272531]">
                 <div className="mb-1.5 flex items-center justify-between text-[11px] font-medium text-[#6B716E] dark:text-[#9A96A8]">
                   <span>Insert math into {activeField === 'front' ? 'Front' : 'Back'}</span>
                   <span>Auto-renders textbook style</span>
@@ -551,7 +551,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                       type="button"
                       title={item.title}
                       onClick={() => insertMathSnippet(item.snippet)}
-                      className="rounded-lg border border-[#EAE5DA] bg-white px-2.5 py-1 font-mono text-xs font-medium text-[#1F2421] transition-colors hover:border-[#257A64] hover:text-[#257A64] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#EAE6DD] dark:hover:border-[#6AD4B2] dark:hover:text-[#6AD4B2]"
+                      className="rounded-lg border border-[#EAE5DA] bg-white px-2.5 py-1 font-mono text-xs font-medium text-[#2B2733] transition-colors hover:border-[#2F8F74] hover:text-[#2F8F74] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#EAE6DD] dark:hover:border-[#6AD4B2] dark:hover:text-[#6AD4B2]"
                     >
                       {item.label}
                     </button>
@@ -571,7 +571,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                   value={editingCard.front}
                   onChange={(e) => setEditingCard({ ...editingCard, front: e.target.value })}
                   placeholder="e.g. Where must every pole sit for a system to be stable?"
-                  className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2.5 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+                  className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2.5 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
                 />
               </div>
 
@@ -587,7 +587,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                   value={editingCard.back}
                   onChange={(e) => setEditingCard({ ...editingCard, back: e.target.value })}
                   placeholder="e.g. Strictly in the left half-plane: $\operatorname{Re}(p) < 0$."
-                  className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2.5 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+                  className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2.5 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
                 />
               </div>
 
@@ -598,7 +598,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                     Live textbook preview
                   </p>
                   {editingCard.front.trim() && (
-                    <div className="mt-2 font-display text-base font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                    <div className="mt-2 font-display text-base font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                       <MathText text={editingCard.front} inline />
                     </div>
                   )}
@@ -622,7 +622,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               <button
                 type="submit"
                 disabled={savingCard}
-                className="rounded-xl bg-[#257A64] px-5 py-2 text-xs font-semibold text-white hover:bg-[#195847] disabled:opacity-60 dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+                className="rounded-xl bg-[#2F8F74] px-5 py-2 text-xs font-semibold text-white hover:bg-[#1F6B56] disabled:opacity-60 dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
               >
                 {savingCard ? 'Saving...' : 'Save card'}
               </button>
@@ -657,13 +657,13 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           </button>
 
           <div className="card-figma p-8 text-center shadow-xs sm:p-10 dark:border-[#363344] dark:bg-[#272531]">
-            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#DDF0E9] text-[#257A64] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
               <CheckCircle2 className="h-7 w-7" />
             </div>
-            <p className="mt-4 text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+            <p className="mt-4 text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
               {reviewScope.filter === 'due' ? 'All caught up' : 'Session complete'}
             </p>
-            <h2 className="mt-2 font-display text-3xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+            <h2 className="mt-2 font-display text-3xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
               Lovely work today
             </h2>
             <p className="mx-auto mt-2 max-w-md text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -697,7 +697,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                             idx === 1 && day.count > 0
                               ? 'bg-[#E09145]'
                               : day.count > 0
-                                ? 'bg-[#257A64] dark:bg-[#6AD4B2]'
+                                ? 'bg-[#2F8F74] dark:bg-[#6AD4B2]'
                                 : 'bg-[#EAE5DA] dark:bg-[#363344]'
                           }`}
                         />
@@ -715,7 +715,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               <button
                 type="button"
                 onClick={() => startReview(reviewScope.deckName, 'all')}
-                className="rounded-xl border border-[#EAE5DA] bg-white px-5 py-2.5 text-sm font-medium text-[#1F2421] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
+                className="rounded-xl border border-[#EAE5DA] bg-white px-5 py-2.5 text-sm font-medium text-[#2B2733] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#2C2A38] dark:text-[#F8F5EE]"
               >
                 Browse cards anyway
               </button>
@@ -723,7 +723,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 <button
                   type="button"
                   onClick={() => onStartPractice(courses[0].id)}
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#257A64] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#2F8F74] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
                 >
                   <Sparkles className="h-4 w-4" />
                   <span>Try a quick practice</span>
@@ -744,7 +744,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
       : Math.floor(((cardIndex % reviewCards.length) / reviewCards.length) * dotCount);
 
     return (
-      <div className="fixed inset-0 z-40 overflow-y-auto bg-[#FAF8F4] text-[#1F2421] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
+      <div className="fixed inset-0 z-40 overflow-y-auto bg-[#FBF6EE] text-[#2B2733] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
         <div className="mx-auto flex min-h-screen max-w-[920px] flex-col px-4 py-5 sm:px-8 sm:py-7">
           {/* Focused Full-Screen Top Bar */}
           <div className="flex flex-wrap items-center justify-between gap-3">
@@ -764,7 +764,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 </div>
                 <div className="mt-1.5 h-1.5 w-full max-w-[420px] overflow-hidden rounded-full bg-[#E8E2D5] dark:bg-[#323041]">
                   <div
-                    className="h-full rounded-full bg-[#257A64] transition-all dark:bg-[#6AD4B2]"
+                    className="h-full rounded-full bg-[#2F8F74] transition-all dark:bg-[#6AD4B2]"
                     style={{ width: `${Math.max(6, pct)}%` }}
                   />
                 </div>
@@ -772,7 +772,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             </div>
 
             <div className="flex items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#DDF0E9] px-3 py-1.5 font-mono text-[11.5px] font-bold tabular-nums text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#DDF0E9] px-3 py-1.5 font-mono text-[11.5px] font-bold tabular-nums text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
                 <Sparkles className="h-3.5 w-3.5" />
                 {xp.toLocaleString()} XP
               </span>
@@ -787,13 +787,13 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             {/* Topic + Status Badges Row */}
             <div className="flex items-center justify-between gap-2 px-1">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="pill-meta bg-[#DDF0E9] text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
+                <span className="pill-meta bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
                   {kcName}
                 </span>
                 <span
                   className={`pill-meta ${
                     bucket === 'mastered'
-                      ? 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
+                      ? 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
                       : bucket === 'confident'
                         ? 'bg-[#EBF0FD] text-[#355BC0] dark:bg-[#222C42] dark:text-[#86ADF8]'
                         : bucket === 'learning'
@@ -815,7 +815,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                   title="Shuffle deck order"
                   className={`rounded-lg p-1.5 transition-colors ${
                     shuffled
-                      ? 'bg-[#DDF0E9] text-[#257A64] dark:bg-[#1F3A33] dark:text-[#6AD4B2]'
+                      ? 'bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1F3A33] dark:text-[#6AD4B2]'
                       : 'text-[#6B716C] hover:bg-[#EFEAE0] dark:text-[#9F9BB0] dark:hover:bg-[#2C2A39]'
                   }`}
                 >
@@ -857,7 +857,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             {/* Main Combined Question/Answer Flashcard Surface */}
             <div
               onClick={() => setFlipped((f) => !f)}
-              className="card-figma flex min-h-[370px] cursor-pointer flex-col items-center justify-between px-6 py-9 text-center transition-colors hover:border-[#257A64]/45 sm:px-12 sm:py-10 dark:hover:border-[#6AD4B2]/45"
+              className="card-figma flex min-h-[370px] cursor-pointer flex-col items-center justify-between px-6 py-9 text-center transition-colors hover:border-[#2F8F74]/45 sm:px-12 sm:py-10 dark:hover:border-[#6AD4B2]/45"
             >
               <div className="w-full max-w-xl">
                 <span className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#858D86] dark:text-[#9F9BB0]">
@@ -866,14 +866,14 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 <div className="mt-4">
                   <MathText
                     text={currentCard.front}
-                    className="font-display text-[22px] font-semibold leading-snug text-[#1F2421] sm:text-[26px] dark:text-[#F4F1EB]"
+                    className="font-display text-[22px] font-semibold leading-snug text-[#2B2733] sm:text-[26px] dark:text-[#F4F1EB]"
                   />
                 </div>
               </div>
 
               {!flipped ? (
                 <div className="mt-8 w-full max-w-md space-y-5">
-                  <div className="flex flex-col items-center gap-2 rounded-2xl border border-[#EAE5DA] bg-[#FAF8F4] px-5 py-6 text-[13px] text-[#6B716C] dark:border-[#363344] dark:bg-[#2F2D3C] dark:text-[#B6B2C3]">
+                  <div className="flex flex-col items-center gap-2 rounded-2xl border border-[#EAE5DA] bg-[#FBF6EE] px-5 py-6 text-[13px] text-[#6B716C] dark:border-[#363344] dark:bg-[#2F2D3C] dark:text-[#B6B2C3]">
                     <Eye className="h-4 w-4 opacity-70" />
                     <span>Try answering in your head first</span>
                   </div>
@@ -897,13 +897,13 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 </div>
               ) : (
                 <div className="mt-7 w-full max-w-xl border-t border-dashed border-[#D8D1C4] pt-7 dark:border-[#413E52]">
-                  <span className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#257A64] dark:text-[#6AD4B2]">
+                  <span className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#2F8F74] dark:text-[#6AD4B2]">
                     Answer
                   </span>
                   <div className="mt-4">
                     <MathText
                       text={currentCard.back}
-                      className="text-[19px] leading-relaxed text-[#1F2421] sm:text-[22px] dark:text-[#F4F1EB]"
+                      className="text-[19px] leading-relaxed text-[#2B2733] sm:text-[22px] dark:text-[#F4F1EB]"
                     />
                   </div>
                   {currentCard.sourceRef && (
@@ -938,7 +938,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                         idx === activeDot
                           ? 'w-5 bg-[#E5984B]'
                           : idx < activeDot
-                            ? 'w-2 bg-[#257A64] dark:bg-[#6AD4B2]'
+                            ? 'w-2 bg-[#2F8F74] dark:bg-[#6AD4B2]'
                             : 'w-2 bg-[#DDD7CB] dark:bg-[#3D3A4D]'
                       }`}
                     />
@@ -963,7 +963,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             {/* Plain-English Tactile Rating Row (NO confusing raw times!) */}
             {flipped ? (
               <div className="space-y-3 pt-1">
-                <p className="text-center text-[14px] font-bold text-[#1F2421] dark:text-[#F4F1EB]">
+                <p className="text-center text-[14px] font-bold text-[#2B2733] dark:text-[#F4F1EB]">
                   Did you know the answer?
                 </p>
                 <div className="grid grid-cols-2 gap-3">
@@ -983,7 +983,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             ) : (
               <div className="grid grid-cols-3 gap-3 pt-1">
                 <div className="card-figma-sm px-4 py-3.5">
-                  <div className="font-display text-[24px] font-semibold tabular-nums text-[#257A64] dark:text-[#6AD4B2]">
+                  <div className="font-display text-[24px] font-semibold tabular-nums text-[#2F8F74] dark:text-[#6AD4B2]">
                     {sessionReviewed}
                   </div>
                   <div className="text-[12px] text-[#6B716C] dark:text-[#9F9BB0]">reviewed</div>
@@ -1036,13 +1036,13 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             <button
               type="button"
               onClick={() => setMode('hub')}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#EAE5DA] bg-white px-3.5 py-2 text-xs font-medium text-[#1F2421] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-[#EAE5DA] bg-white px-3.5 py-2 text-xs font-medium text-[#2B2733] hover:bg-[#F3EFE6] dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               <span>All decks</span>
             </button>
             <div>
-              <h2 className="font-display text-2xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+              <h2 className="font-display text-2xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                 {reviewScope.deckName || 'All flashcards'}
               </h2>
               <p className="text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -1057,12 +1057,12 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search cards..."
-              className="rounded-xl border border-[#EAE5DA] bg-white px-3.5 py-2 text-xs text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+              className="rounded-xl border border-[#EAE5DA] bg-white px-3.5 py-2 text-xs text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
             />
             <button
               type="button"
               onClick={() => openNewCardEditor(reviewScope.deckName || undefined)}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#257A64] px-4 py-2 text-xs font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#2F8F74] px-4 py-2 text-xs font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
             >
               <Plus className="h-3.5 w-3.5" />
               <span>Add card</span>
@@ -1115,7 +1115,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                       </button>
                     </div>
                   </div>
-                  <div className="mt-3 font-display text-base font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                  <div className="mt-3 font-display text-base font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                     <MathText text={card.front} inline />
                   </div>
                   <div className="mt-2 border-t border-[#EFECE5] pt-2 text-xs text-[#4F5A56] dark:border-[#2C2A38] dark:text-[#C4C0CE]">
@@ -1139,10 +1139,10 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
             Spaced recall
           </p>
-          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#1F2421] dark:text-[#F8F5EE]">
+          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#2B2733] dark:text-[#F8F5EE]">
             Your decks
           </h1>
           <p className="mt-1 text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -1163,7 +1163,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           <button
             type="button"
             onClick={() => openNewCardEditor()}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#257A64] px-4 py-2 text-xs font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#2F8F74] px-4 py-2 text-xs font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
           >
             <Plus className="h-4 w-4" />
             <span>Add card</span>
@@ -1185,12 +1185,12 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               className={`text-xs font-semibold uppercase tracking-wider ${
                 totalDueCount > 0
                   ? 'text-[#A65F20] dark:text-[#EBB275]'
-                  : 'text-[#195847] dark:text-[#6AD4B2]'
+                  : 'text-[#1F6B56] dark:text-[#6AD4B2]'
               }`}
             >
               {totalDueCount > 0 ? 'Ready for review' : 'All caught up'}
             </p>
-            <h2 className="mt-0.5 font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+            <h2 className="mt-0.5 font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
               {totalDueCount > 0
                 ? `${totalDueCount} card${totalDueCount === 1 ? '' : 's'} waiting across ${decks.filter((d) => d.due > 0).length} deck${decks.filter((d) => d.due > 0).length === 1 ? '' : 's'}`
                 : 'No cards due right now — enjoy your break'}
@@ -1203,7 +1203,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             className={`inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold shadow-xs transition-colors ${
               totalDueCount > 0
                 ? 'bg-[#E09145] text-white hover:bg-[#C97C33]'
-                : 'bg-[#257A64] text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]'
+                : 'bg-[#2F8F74] text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]'
             }`}
           >
             <Layers className="h-4 w-4" />
@@ -1215,10 +1215,10 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
       {/* Decks Grid or Empty State */}
       {decks.length === 0 ? (
         <div className="rounded-3xl border border-dashed border-[#D9D3C7] bg-white p-12 text-center dark:border-[#363344] dark:bg-[#272531]">
-          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#DDF0E9] text-[#257A64] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
             <Layers className="h-6 w-6" />
           </div>
-          <h3 className="mt-4 font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+          <h3 className="mt-4 font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
             No flashcards yet
           </h3>
           <p className="mx-auto mt-1.5 max-w-sm text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -1227,7 +1227,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           <button
             type="button"
             onClick={() => openNewCardEditor()}
-            className="mt-5 inline-flex items-center gap-1.5 rounded-xl bg-[#257A64] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+            className="mt-5 inline-flex items-center gap-1.5 rounded-xl bg-[#2F8F74] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
           >
             <Plus className="h-4 w-4" />
             <span>Create your first card</span>
@@ -1241,12 +1241,12 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               return (
                 <div
                   key={deck.name}
-                  className="flex flex-col justify-between rounded-2xl border border-[#EAE5DA] bg-white p-5 transition-colors hover:border-[#257A64]/45 dark:border-[#363344] dark:bg-[#272531] dark:hover:border-[#6AD4B2]/45"
+                  className="flex flex-col justify-between rounded-2xl border border-[#EAE5DA] bg-white p-5 transition-colors hover:border-[#2F8F74]/45 dark:border-[#363344] dark:bg-[#272531] dark:hover:border-[#6AD4B2]/45"
                 >
                   <div>
                     <div className="flex items-start justify-between gap-3">
                       <div>
-                        <h3 className="font-display text-lg font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                        <h3 className="font-display text-lg font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                           {deck.name}
                         </h3>
                         <p className="mt-0.5 text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -1258,7 +1258,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                           {deck.due} due
                         </span>
                       ) : (
-                        <span className="shrink-0 rounded-full bg-[#DDF0E9] px-2.5 py-1 text-[11px] font-semibold text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+                        <span className="shrink-0 rounded-full bg-[#DDF0E9] px-2.5 py-1 text-[11px] font-semibold text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
                           Caught up
                         </span>
                       )}
@@ -1268,7 +1268,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                     <div className="mt-4 flex h-2 w-full overflow-hidden rounded-full bg-[#EFECE5] dark:bg-[#2C2A38]">
                       {deck.counts.mastered > 0 && (
                         <div
-                          className="h-full bg-[#257A64] dark:bg-[#6AD4B2]"
+                          className="h-full bg-[#2F8F74] dark:bg-[#6AD4B2]"
                           style={{ width: `${(deck.counts.mastered / total) * 100}%` }}
                         />
                       )}
@@ -1297,7 +1297,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                     <button
                       type="button"
                       onClick={() => startReview(deck.name, deck.due > 0 ? 'due' : 'all')}
-                      className="flex-1 rounded-xl bg-[#257A64] px-4 py-2 text-xs font-semibold text-white hover:bg-[#195847] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
+                      className="flex-1 rounded-xl bg-[#2F8F74] px-4 py-2 text-xs font-semibold text-white hover:bg-[#1F6B56] dark:bg-[#6AD4B2] dark:text-[#1C1B23]"
                     >
                       {deck.due > 0 ? `Review ${deck.due}` : 'Review deck'}
                     </button>
@@ -1330,7 +1330,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           {/* Color legend */}
           <div className="flex flex-wrap items-center gap-4 px-1 text-[11px] text-[#6B716E] dark:text-[#9A96A8]">
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rounded-full bg-[#257A64] dark:bg-[#6AD4B2]" />
+              <span className="h-2.5 w-2.5 rounded-full bg-[#2F8F74] dark:bg-[#6AD4B2]" />
               Mastered
             </span>
             <span className="inline-flex items-center gap-1.5">

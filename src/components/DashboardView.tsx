@@ -82,13 +82,13 @@ function courseStatusBadge(mastery: number, hasUpcomingExam: boolean): {
   if (hasUpcomingExam) {
     return {
       label: 'EXAM SOON',
-      className: 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]',
+      className: 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]',
     };
   }
   if (mastery >= 80) {
     return {
       label: 'MASTERED',
-      className: 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]',
+      className: 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]',
     };
   }
   if (mastery >= 55) {
@@ -110,14 +110,14 @@ function courseStatusBadge(mastery: number, hasUpcomingExam: boolean): {
 }
 
 const COURSE_TILE_TONES = [
-  'bg-[#DDF0E9] text-[#257A64] dark:bg-[#1F3A33] dark:text-[#7CE0BF]',
+  'bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1F3A33] dark:text-[#7CE0BF]',
   'bg-[#EBF0FD] text-[#4E7EE6] dark:bg-[#222C42] dark:text-[#86ADF8]',
   'bg-[#FDEBD5] text-[#E09145] dark:bg-[#35281E] dark:text-[#F2A65A]',
   'bg-[#F2EFFE] text-[#7C6BD6] dark:bg-[#2E2A44] dark:text-[#B8AEF0]',
 ];
 
 const COURSE_BAR_TONES = [
-  'bg-[#257A64] dark:bg-[#6AD4B2]',
+  'bg-[#2F8F74] dark:bg-[#6AD4B2]',
   'bg-[#5D8CF0] dark:bg-[#86ADF8]',
   'bg-[#E5984B] dark:bg-[#F2A65A]',
   'bg-[#8A7AE0] dark:bg-[#A89CF2]',
@@ -272,7 +272,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         : 'Steady daily pacing',
       minutes: 5,
       onClick: () => onNavigate('planner'),
-      iconTone: 'text-[#257A64]',
+      iconTone: 'text-[#2F8F74]',
       icon: CalendarDays,
     },
   ];
@@ -306,7 +306,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <section className="card-figma p-6 sm:p-8">
           <div className="flex flex-wrap items-start justify-between gap-6">
             <div className="max-w-lg">
-              <span className="pill-meta bg-[#DDF0E9] px-3 py-1 text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
+              <span className="pill-meta bg-[#DDF0E9] px-3 py-1 text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
                 <Sparkles className="h-3 w-3" />
                 <span>Start here</span>
               </span>
@@ -333,7 +333,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     <span
                       className={`flex h-11 w-11 items-center justify-center rounded-full ${
                         step.active
-                          ? 'border-2 border-[#257A64] bg-[#DDF0E9] text-[#257A64] dark:border-[#6AD4B2] dark:bg-[#1F3A33] dark:text-[#6AD4B2]'
+                          ? 'border-2 border-[#2F8F74] bg-[#DDF0E9] text-[#2F8F74] dark:border-[#6AD4B2] dark:bg-[#1F3A33] dark:text-[#6AD4B2]'
                           : 'border border-[#E2DBD0] bg-white text-[#858D86] dark:border-[#363344] dark:bg-[#2C2A39]'
                       }`}
                     >
@@ -350,8 +350,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 
           <div className="mt-7 grid gap-4 md:grid-cols-3">
             {/* Upload Files */}
-            <div className="flex flex-col rounded-[20px] border-2 border-dashed border-[#257A64]/60 bg-[#FAFDFB] p-5 dark:border-[#6AD4B2]/50 dark:bg-[#1C2724]">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#DDF0E9] text-[#257A64] dark:bg-[#1F3A33] dark:text-[#6AD4B2]">
+            <div className="flex flex-col rounded-[20px] border-2 border-dashed border-[#2F8F74]/60 bg-[#FAFDFB] p-5 dark:border-[#6AD4B2]/50 dark:bg-[#1C2724]">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1F3A33] dark:text-[#6AD4B2]">
                 <Upload className="h-5 w-5" />
               </span>
               <h3 className="mt-4 text-[16px] font-bold">Upload files</h3>
@@ -396,7 +396,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <p className="mt-1.5 flex-1 text-[13px] leading-relaxed text-[#5F6761] dark:text-[#B6B2C3]">
                 Just name it — we’ll build a starter course you can add to later.
               </p>
-              <div className="mt-5 flex items-center gap-2 rounded-2xl border border-[#DFD8CB] bg-[#FAF8F4] p-1 pl-3 dark:border-[#434054] dark:bg-[#22212B]">
+              <div className="mt-5 flex items-center gap-2 rounded-2xl border border-[#DFD8CB] bg-[#FBF6EE] p-1 pl-3 dark:border-[#434054] dark:bg-[#22212B]">
                 <input
                   type="text"
                   value={topicDraft}
@@ -428,7 +428,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <Lightbulb className="h-5 w-5" />
               </span>
               <span className="h-4 border-l-2 border-dotted border-[#9B8DE3]/60" />
-              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-[#257A64] shadow-xs dark:bg-[#3B3455] dark:text-[#6AD4B2]">
+              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-[#2F8F74] shadow-xs dark:bg-[#3B3455] dark:text-[#6AD4B2]">
                 <Star className="h-5 w-5" />
               </span>
             </div>
@@ -437,7 +437,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <span className="pill-meta bg-[#F2EFFE] text-[#5B4BB7] dark:bg-[#2E2A44] dark:text-[#B8AEF0]">
                   Sample course
                 </span>
-                <span className="pill-meta bg-[#DDF0E9] text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
+                <span className="pill-meta bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
                   <Check className="h-3 w-3" />
                   <span>Ready to explore</span>
                 </span>
@@ -477,7 +477,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     <span
                       className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${
                         s.done
-                          ? 'bg-[#257A64] text-white dark:bg-[#6AD4B2] dark:text-[#132620]'
+                          ? 'bg-[#2F8F74] text-white dark:bg-[#6AD4B2] dark:text-[#132620]'
                           : 'bg-[#F2EEE5] text-[#858D86] dark:bg-[#302D3C] dark:text-[#9F9BB0]'
                       }`}
                     >
@@ -487,7 +487,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                       {s.label}
                     </span>
                   </span>
-                  <span className="font-mono text-[11px] font-semibold text-[#257A64] dark:text-[#6AD4B2]">
+                  <span className="font-mono text-[11px] font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">
                     {s.xp}
                   </span>
                 </li>
@@ -505,7 +505,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       {/* Greeting Header + Golden Level/XP Pill + Notification Bell */}
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h1 className="font-display text-[30px] font-semibold leading-tight tracking-tight text-[#1F2421] sm:text-[36px] dark:text-[#F4F1EB]">
+          <h1 className="font-display text-[30px] font-semibold leading-tight tracking-tight text-[#2B2733] sm:text-[36px] dark:text-[#F4F1EB]">
             {getGreeting()}, {firstName}. Nice to see you.
           </h1>
           <p className="mt-1 text-[13.5px] text-[#5F6761] dark:text-[#A9A5B8]">
@@ -541,13 +541,13 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <button
                   type="button"
                   onClick={() => setNotifOpen(false)}
-                  className="text-[11px] font-semibold text-[#257A64] dark:text-[#6AD4B2]"
+                  className="text-[11px] font-semibold text-[#2F8F74] dark:text-[#6AD4B2]"
                 >
                   Close
                 </button>
               </div>
               <div className="mt-3 space-y-2 text-[12.5px]">
-                <div className="rounded-xl bg-[#FAF8F4] p-2.5 dark:bg-[#1F1E28]">
+                <div className="rounded-xl bg-[#FBF6EE] p-2.5 dark:bg-[#1F1E28]">
                   {dueFlashcards.length > 0
                     ? `${dueFlashcards.length} flashcards are ready for a quick review.`
                     : 'All flashcards are caught up for today.'}
@@ -568,11 +568,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         {/* Hero YOUR NEXT STEP Card */}
         <section className="flex flex-col rounded-[26px] border border-[#CBE4DA] bg-[#DDF0E9] p-6 sm:p-7 lg:col-span-8 dark:border-[#2C4E44] dark:bg-[#1F3631]">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-[#257A64] dark:text-[#6AD4B2]">
+            <span className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-[#2F8F74] dark:text-[#6AD4B2]">
               {topRec ? 'Your next step' : 'Suggested next step'}
             </span>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="pill-meta bg-white text-[#1F2421] shadow-2xs dark:bg-[#2A3F3A] dark:text-[#E5F2EE]">
+              <span className="pill-meta bg-white text-[#2B2733] shadow-2xs dark:bg-[#2A3F3A] dark:text-[#E5F2EE]">
                 {topRec?.courseTitle || primaryCourse?.title}
               </span>
               <span className="pill-meta bg-white/80 text-[#4F5650] dark:bg-[#2A3F3A] dark:text-[#B9D8CF]">
@@ -585,7 +585,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           {/* 2-col Title + Equation Preview Box matching Figma Home */}
           <div className="mt-4 grid items-center gap-5 sm:grid-cols-12">
             <div className={nextFormula ? 'sm:col-span-7' : 'sm:col-span-12'}>
-              <h2 className="font-display text-[26px] font-semibold leading-[1.15] text-[#1F2421] sm:text-[31px] dark:text-[#F4F1EB]">
+              <h2 className="font-display text-[26px] font-semibold leading-[1.15] text-[#2B2733] sm:text-[31px] dark:text-[#F4F1EB]">
                 {topRec ? `A quick refresher on ${topRec.kcName}` : nextLessonTitle}
               </h2>
               <p className="mt-2.5 text-[14px] leading-relaxed text-[#3F5950] dark:text-[#B8D4CC]">
@@ -606,7 +606,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <div className="mt-5 flex items-start gap-3 rounded-2xl border border-[#CBE4DA]/70 bg-white/95 px-4 py-3.5 dark:border-[#363344] dark:bg-[#272531]">
             <Lightbulb className="mt-0.5 h-4 w-4 shrink-0 text-[#E09145]" />
             <div className="text-[13px] leading-relaxed">
-              <div className="font-bold text-[#1F2421] dark:text-[#F4F1EB]">Why this, now</div>
+              <div className="font-bold text-[#2B2733] dark:text-[#F4F1EB]">Why this, now</div>
               <p className="mt-0.5 text-[#5F6761] dark:text-[#B6B2C3]">
                 {topRec
                   ? topRec.reason
@@ -633,7 +633,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <button
               type="button"
               onClick={() => setDismissedRec((prev) => !prev)}
-              className="text-[13.5px] font-semibold text-[#195847] hover:underline dark:text-[#7CE0BF]"
+              className="text-[13.5px] font-semibold text-[#1F6B56] hover:underline dark:text-[#7CE0BF]"
             >
               {dismissedRec ? 'Show top pick' : 'Maybe later'}
             </button>
@@ -673,14 +673,14 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     <div className="mt-0.5 truncate text-[12px] text-[#7C827D] dark:text-[#9F9BB0]">
                       {formatExamDateShort(upcomingExam.examDate)}
                     </div>
-                    <div className="mt-0.5 text-[12px] font-semibold text-[#257A64] dark:text-[#6AD4B2]">
+                    <div className="mt-0.5 text-[12px] font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">
                       On track — {upcomingExamReadiness}% ready
                     </div>
                   </div>
                 </div>
                 <div className="mt-4 h-2 w-full overflow-hidden rounded-full bg-[#EFEAE0] dark:bg-[#363344]">
                   <div
-                    className="h-full rounded-full bg-[#257A64] transition-all dark:bg-[#6AD4B2]"
+                    className="h-full rounded-full bg-[#2F8F74] transition-all dark:bg-[#6AD4B2]"
                     style={{ width: `${Math.max(6, upcomingExamReadiness)}%` }}
                   />
                 </div>
@@ -733,7 +733,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     <span
                       className={`font-mono text-[10.5px] font-semibold ${
                         isToday
-                          ? 'text-[#1F2421] dark:text-[#F4F1EB]'
+                          ? 'text-[#2B2733] dark:text-[#F4F1EB]'
                           : 'text-[#858D86] dark:text-[#8E8AA0]'
                       }`}
                     >
@@ -756,11 +756,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <p className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-[#858D86] dark:text-[#9F9BB0]">
                 Today
               </p>
-              <h2 className="mt-1 font-body text-[17.5px] font-bold tracking-tight text-[#1F2421] dark:text-[#F4F1EB]">
+              <h2 className="mt-1 font-body text-[17.5px] font-bold tracking-tight text-[#2B2733] dark:text-[#F4F1EB]">
                 About {totalMinutes} minutes in total
               </h2>
             </div>
-            <span className="pill-meta bg-[#DDF0E9] px-2.5 py-1 text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
+            <span className="pill-meta bg-[#DDF0E9] px-2.5 py-1 text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]">
               {doneCount} of {todayItems.length} done
             </span>
           </div>
@@ -785,7 +785,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                       aria-label={`Mark ${item.title} ${checked ? 'incomplete' : 'complete'}`}
                       className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition-colors ${
                         checked
-                          ? 'border-[#257A64] bg-[#257A64] text-white dark:border-[#6AD4B2] dark:bg-[#6AD4B2] dark:text-[#132620]'
+                          ? 'border-[#2F8F74] bg-[#2F8F74] text-white dark:border-[#6AD4B2] dark:bg-[#6AD4B2] dark:text-[#132620]'
                           : 'border-[#CFC8BB] bg-white dark:border-[#4D4960] dark:bg-[#23212D]'
                       }`}
                     >
@@ -795,7 +795,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     <button
                       type="button"
                       onClick={item.onClick}
-                      className={`min-w-0 flex-1 truncate text-left text-[13.5px] font-semibold hover:text-[#257A64] dark:hover:text-[#6AD4B2] ${
+                      className={`min-w-0 flex-1 truncate text-left text-[13.5px] font-semibold hover:text-[#2F8F74] dark:hover:text-[#6AD4B2] ${
                         checked ? 'text-[#6B716C] line-through decoration-[#9BB5AC] dark:text-[#8E9B97]' : ''
                       }`}
                     >
@@ -819,14 +819,14 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <p className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-[#858D86] dark:text-[#9F9BB0]">
                 Active courses
               </p>
-              <h2 className="mt-1 font-body text-[17.5px] font-bold tracking-tight text-[#1F2421] dark:text-[#F4F1EB]">
+              <h2 className="mt-1 font-body text-[17.5px] font-bold tracking-tight text-[#2B2733] dark:text-[#F4F1EB]">
                 Gentle progress, week by week
               </h2>
             </div>
             <button
               type="button"
               onClick={() => onNavigate('courses')}
-              className="text-[13px] font-semibold text-[#257A64] hover:underline dark:text-[#6AD4B2]"
+              className="text-[13px] font-semibold text-[#2F8F74] hover:underline dark:text-[#6AD4B2]"
             >
               See all
             </button>

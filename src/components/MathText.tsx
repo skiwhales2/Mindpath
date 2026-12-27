@@ -493,7 +493,7 @@ const InlineFormattedText: React.FC<{ text: string }> = ({ text }) => {
             {parts.map((part, pIdx) => {
               if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
                 return (
-                  <strong key={pIdx} className="font-semibold text-[#1F2421] dark:text-[#F4F1EB]">
+                  <strong key={pIdx} className="font-semibold text-[#2B2733] dark:text-[#F4F1EB]">
                     {part.slice(2, -2)}
                   </strong>
                 );
@@ -502,7 +502,7 @@ const InlineFormattedText: React.FC<{ text: string }> = ({ text }) => {
                 return (
                   <code
                     key={pIdx}
-                    className="rounded-md bg-[#F1EDE4] px-1.5 py-0.5 font-mono text-[0.875em] text-[#257A64] dark:bg-[#292834] dark:text-[#5CC9A7]"
+                    className="rounded-md bg-[#F1EDE4] px-1.5 py-0.5 font-mono text-[0.875em] text-[#2F8F74] dark:bg-[#292834] dark:text-[#5CC9A7]"
                   >
                     {part.slice(1, -1)}
                   </code>

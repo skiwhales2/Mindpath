@@ -150,10 +150,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   return (
     <div className="mx-auto max-w-2xl space-y-6">
       <div>
-        <p className="text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+        <p className="text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
           Preferences
         </p>
-        <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#1F2421] dark:text-[#F8F5EE]">
+        <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#2B2733] dark:text-[#F8F5EE]">
           Settings
         </h1>
         <p className="mt-1 text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -163,7 +163,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
 
       {/* Daytime / Evening Visual Switcher */}
       <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
-        <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+        <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
           Appearance
         </h2>
         <p className="mt-1 text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -177,19 +177,19 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             }}
             className={`rounded-2xl border p-4 text-left transition-all ${
               theme === 'light'
-                ? 'border-[#257A64] bg-[#FAF8F4] ring-2 ring-[#257A64]/20'
-                : 'border-[#EAE5DA] bg-[#FAF8F4] opacity-80 hover:opacity-100 dark:border-[#363344]'
+                ? 'border-[#2F8F74] bg-[#FBF6EE] ring-2 ring-[#2F8F74]/20'
+                : 'border-[#EAE5DA] bg-[#FBF6EE] opacity-80 hover:opacity-100 dark:border-[#363344]'
             }`}
           >
             <div className="flex items-center justify-between">
               <Sun className="h-4 w-4 text-[#E09145]" />
               {theme === 'light' && (
-                <span className="rounded-full bg-[#257A64] px-2 py-0.5 text-[10px] font-bold uppercase text-white">
+                <span className="rounded-full bg-[#2F8F74] px-2 py-0.5 text-[10px] font-bold uppercase text-white">
                   Active
                 </span>
               )}
             </div>
-            <p className="mt-3 font-display text-base font-medium text-[#1F2421]">Daytime</p>
+            <p className="mt-3 font-display text-base font-medium text-[#2B2733]">Daytime</p>
             <p className="text-[11px] text-[#6B716E]">Warm cream & forest teal</p>
           </button>
 
@@ -227,7 +227,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         className="space-y-5 card-figma p-6 dark:border-[#363344] dark:bg-[#272531]"
       >
         <div>
-          <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+          <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
             Study profile
           </h2>
           <p className="mt-0.5 text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -245,7 +245,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               required
               value={displayName}
               onChange={(e) => setDisplayName(e.target.value)}
-              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             />
           </div>
           <div>
@@ -258,7 +258,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               max={480}
               value={dailyGoalMinutes}
               onChange={(e) => setDailyGoalMinutes(Number(e.target.value) || 20)}
-              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             />
           </div>
         </div>
@@ -271,7 +271,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <select
               value={educationLevel}
               onChange={(e) => setEducationLevel(e.target.value as EducationLevel)}
-              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             >
               <option value="secondary">High School / Secondary</option>
               <option value="undergraduate">University / Undergraduate</option>
@@ -286,7 +286,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <select
               value={learningPreference}
               onChange={(e) => setLearningPreference(e.target.value as LearningPreference)}
-              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             >
               <option value="balanced">Balanced (lessons + practice)</option>
               <option value="short_lessons">Short micro-lessons</option>
@@ -305,13 +305,13 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             type="text"
             value={learningGoal}
             onChange={(e) => setLearningGoal(e.target.value)}
-            className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+            className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
           />
         </div>
 
         <div className="flex items-center justify-between pt-2">
           {savedFlag ? (
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#257A64] dark:text-[#6AD4B2]">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#2F8F74] dark:text-[#6AD4B2]">
               <CheckCircle2 className="h-4 w-4" />
               <span>Saved</span>
             </span>
@@ -332,7 +332,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
       {/* Export Study Archive */}
       <div className="flex flex-wrap items-center justify-between gap-4 card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
         <div>
-          <h3 className="font-display text-lg font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+          <h3 className="font-display text-lg font-medium text-[#2B2733] dark:text-[#F8F5EE]">
             Export study archive
           </h3>
           <p className="mt-0.5 text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -342,7 +342,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
         <button
           type="button"
           onClick={handleExportAllData}
-          className="inline-flex items-center gap-2 rounded-xl border border-[#EAE5DA] px-4 py-2 text-xs font-medium text-[#1F2421] hover:bg-[#F3EFE6] dark:border-[#363344] dark:text-[#F8F5EE] dark:hover:bg-[#2C2A38]"
+          className="inline-flex items-center gap-2 rounded-xl border border-[#EAE5DA] px-4 py-2 text-xs font-medium text-[#2B2733] hover:bg-[#F3EFE6] dark:border-[#363344] dark:text-[#F8F5EE] dark:hover:bg-[#2C2A38]"
         >
           <Download className="h-4 w-4" />
           <span>Export JSON</span>
@@ -412,7 +412,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               </p>
             </div>
 
-            <label className="flex cursor-pointer items-start gap-2.5 text-xs text-[#1F2421] dark:text-[#EAE6DD]">
+            <label className="flex cursor-pointer items-start gap-2.5 text-xs text-[#2B2733] dark:text-[#EAE6DD]">
               <input
                 type="checkbox"
                 checked={confirmAck}
@@ -426,7 +426,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             </label>
 
             <div>
-              <label className="block text-xs font-medium text-[#1F2421] dark:text-[#EAE6DD]">
+              <label className="block text-xs font-medium text-[#2B2733] dark:text-[#EAE6DD]">
                 Type <span className="font-mono font-bold text-[#C4533E] dark:text-[#F4ACA0]">DELETE</span> to confirm
               </label>
               <input
@@ -435,13 +435,13 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 disabled={deleting}
                 onChange={(e) => setConfirmText(e.target.value)}
                 placeholder="DELETE"
-                className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 font-mono text-sm text-[#1F2421] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+                className="mt-1 w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 font-mono text-sm text-[#2B2733] dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
               />
             </div>
 
             {deleteStep && (
               <div className="flex items-center gap-2 text-xs text-[#4F5A56] dark:text-[#C4C0CE]">
-                <Loader2 className="h-3.5 w-3.5 animate-spin text-[#257A64] dark:text-[#6AD4B2]" />
+                <Loader2 className="h-3.5 w-3.5 animate-spin text-[#2F8F74] dark:text-[#6AD4B2]" />
                 <span>{deleteStep}</span>
               </div>
             )}

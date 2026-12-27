@@ -280,10 +280,10 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
             Your library
           </p>
-          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#1F2421] dark:text-[#F8F5EE]">
+          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#2B2733] dark:text-[#F8F5EE]">
             Uploaded materials
           </h1>
           <p className="mt-1 text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -314,7 +314,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
               onClick={() => setInputMode('upload')}
               className={`rounded-lg px-3.5 py-1.5 text-xs font-medium transition-colors ${
                 inputMode === 'upload'
-                  ? 'bg-white text-[#1F2421] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
+                  ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
                   : 'text-[#6B716E] dark:text-[#9A96A8]'
               }`}
             >
@@ -325,7 +325,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
               onClick={() => setInputMode('paste')}
               className={`rounded-lg px-3.5 py-1.5 text-xs font-medium transition-colors ${
                 inputMode === 'paste'
-                  ? 'bg-white text-[#1F2421] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
+                  ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
                   : 'text-[#6B716E] dark:text-[#9A96A8]'
               }`}
             >
@@ -338,7 +338,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
             <select
               value={folder}
               onChange={(e) => setFolder(e.target.value)}
-              className="rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-xs text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3 py-1.5 text-xs text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             >
               {FOLDER_SUGGESTIONS.map((f) => (
                 <option key={f} value={f}>
@@ -357,12 +357,12 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
               void handleFiles(e.dataTransfer.files);
             }}
             onClick={() => fileInputRef.current?.click()}
-            className="mt-4 flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#C9C2B4] bg-[#FCFBF8] px-6 py-8 text-center transition-colors hover:border-[#257A64] hover:bg-[#DDF0E9]/40 dark:border-[#3A384A] dark:bg-[#1E1D25] dark:hover:border-[#6AD4B2]"
+            className="mt-4 flex cursor-pointer flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#C9C2B4] bg-[#FCFBF8] px-6 py-8 text-center transition-colors hover:border-[#2F8F74] hover:bg-[#DDF0E9]/40 dark:border-[#3A384A] dark:bg-[#1E1D25] dark:hover:border-[#6AD4B2]"
           >
-            <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#DDF0E9] text-[#257A64] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+            <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#DDF0E9] text-[#2F8F74] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
               <Upload className="h-5 w-5" />
             </div>
-            <p className="mt-3 text-sm font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+            <p className="mt-3 text-sm font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
               Drop your files here, or browse
             </p>
             <p className="mt-1 text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -388,7 +388,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
               onChange={(e) => setPasteTitle(e.target.value)}
               placeholder="Title (e.g., Week 4 Thermodynamics Lecture)"
               required
-              className="w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             />
             <textarea
               value={pasteText}
@@ -396,7 +396,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
               rows={4}
               required
               placeholder="Paste lecture notes, textbook excerpts, or syllabus outlines..."
-              className="w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2.5 text-sm text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
+              className="w-full rounded-xl border border-[#EAE5DA] bg-[#FCFBF8] px-3.5 py-2.5 text-sm text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#1E1D25] dark:text-[#F8F5EE]"
             />
             <div className="flex justify-end">
               <button
@@ -418,11 +418,11 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
               >
                 <div className="flex items-center gap-2.5">
                   {job.status === 'processing' ? (
-                    <Loader2 className="h-4 w-4 animate-spin text-[#257A64] dark:text-[#6AD4B2]" />
+                    <Loader2 className="h-4 w-4 animate-spin text-[#2F8F74] dark:text-[#6AD4B2]" />
                   ) : (
                     <AlertCircle className="h-4 w-4 text-[#C4533E]" />
                   )}
-                  <span className="font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                  <span className="font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                     {job.title}
                   </span>
                   <span className="text-[#6B716E] dark:text-[#9A96A8]">
@@ -435,7 +435,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
                       <button
                         type="button"
                         onClick={() => void runIngestion(job.tempId, job.retryPayload!, folder)}
-                        className="inline-flex items-center gap-1 rounded-lg border border-[#EAE5DA] bg-white px-2.5 py-1 font-medium text-[#1F2421] dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+                        className="inline-flex items-center gap-1 rounded-lg border border-[#EAE5DA] bg-white px-2.5 py-1 font-medium text-[#2B2733] dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
                       >
                         <RotateCcw className="h-3 w-3" />
                         Retry
@@ -476,7 +476,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
                   onClick={() => setActiveFolderFilter(f)}
                   className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-xs font-medium transition-colors ${
                     activeFolderFilter === f
-                      ? 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                      ? 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                       : 'text-[#4F5A56] hover:bg-[#F3EFE6] dark:text-[#C4C0CE] dark:hover:bg-[#2C2A38]'
                   }`}
                 >
@@ -497,7 +497,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
                 onClick={() => setViewFilter('all')}
                 className={`rounded-lg px-3 py-1 text-xs font-medium ${
                   viewFilter === 'all'
-                    ? 'bg-white text-[#1F2421] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
+                    ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
                     : 'text-[#6B716E] dark:text-[#9A96A8]'
                 }`}
               >
@@ -508,7 +508,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
                 onClick={() => setViewFilter('needs_look')}
                 className={`rounded-lg px-3 py-1 text-xs font-medium ${
                   viewFilter === 'needs_look'
-                    ? 'bg-white text-[#1F2421] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
+                    ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
                     : 'text-[#6B716E] dark:text-[#9A96A8]'
                 }`}
               >
@@ -523,7 +523,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
           {filteredMaterials.length === 0 ? (
             <div className="rounded-3xl border border-dashed border-[#D9D3C7] bg-white p-10 text-center dark:border-[#363344] dark:bg-[#272531]">
               <FileText className="mx-auto h-7 w-7 text-[#8E938F]" />
-              <p className="mt-3 text-sm font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+              <p className="mt-3 text-sm font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                 Nothing here yet
               </p>
               <p className="mt-1 text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -541,8 +541,8 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
                     onClick={() => void handleSelectPreview(mat)}
                     className={`cursor-pointer rounded-2xl border bg-white p-4 transition-all dark:bg-[#272531] ${
                       active
-                        ? 'border-[#257A64] ring-2 ring-[#257A64]/15 dark:border-[#6AD4B2]'
-                        : 'border-[#EAE5DA] hover:border-[#257A64]/40 dark:border-[#363344]'
+                        ? 'border-[#2F8F74] ring-2 ring-[#2F8F74]/15 dark:border-[#6AD4B2]'
+                        : 'border-[#EAE5DA] hover:border-[#2F8F74]/40 dark:border-[#363344]'
                     }`}
                   >
                     <div className="flex items-start justify-between gap-2">
@@ -557,13 +557,13 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
                           aria-label={`Select ${mat.title}`}
                         >
                           {selected ? (
-                            <CheckSquare className="h-4 w-4 text-[#257A64] dark:text-[#6AD4B2]" />
+                            <CheckSquare className="h-4 w-4 text-[#2F8F74] dark:text-[#6AD4B2]" />
                           ) : (
                             <Square className="h-4 w-4 text-[#B7B1A3] dark:text-[#666277]" />
                           )}
                         </button>
                         <div className="min-w-0">
-                          <p className="truncate font-display text-sm font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                          <p className="truncate font-display text-sm font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                             {mat.title}
                           </p>
                           <p className="mt-0.5 text-[11px] text-[#6B716E] dark:text-[#9A96A8]">
@@ -600,10 +600,10 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
           ) : (
             <div className="space-y-4">
               <div>
-                <span className="rounded-md bg-[#DDF0E9] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
+                <span className="rounded-md bg-[#DDF0E9] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]">
                   {previewMaterial.fileType}
                 </span>
-                <h3 className="mt-2 font-display text-lg font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                <h3 className="mt-2 font-display text-lg font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                   {previewMaterial.title}
                 </h3>
                 <p className="mt-1.5 text-xs leading-relaxed text-[#4F5A56] dark:text-[#C4C0CE]">
@@ -640,7 +640,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
                         key={chunk.id}
                         className="rounded-xl border border-[#EFECE5] bg-[#FCFBF8] p-3 text-xs dark:border-[#363344] dark:bg-[#1E1D25]"
                       >
-                        <div className="flex items-center justify-between gap-2 font-semibold text-[#1F2421] dark:text-[#F8F5EE]">
+                        <div className="flex items-center justify-between gap-2 font-semibold text-[#2B2733] dark:text-[#F8F5EE]">
                           <span className="truncate">{chunk.heading}</span>
                           <span className="shrink-0 font-mono text-[10px] text-[#6B716E]">
                             {chunk.pageOrSection}

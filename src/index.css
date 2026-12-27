@@ -4,19 +4,19 @@
 @theme {
   --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-body: "Nunito", system-ui, -apple-system, sans-serif;
+  --font-mono: "Nunito", ui-monospace, SFMono-Regular, monospace;
 
   /* Exact Figma Daytime Tokens */
-  --color-cream: #FAF8F4;
+  --color-cream: #FBF6EE;
   --color-cream-side: #F8F5EE;
   --color-sand: #F2EEE5;
   --color-sand-border: #EAE5DA;
   --color-sand-lip: #DFD8CB;
 
-  --color-teal-brand: #257A64;
-  --color-teal-brand-hover: #1E6854;
-  --color-teal-lip: #195847;
+  --color-teal-brand: #2F8F74;
+  --color-teal-brand-hover: #277A63;
+  --color-teal-lip: #1F6B56;
   --color-teal-soft: #E3F1EC;
   --color-teal-hero: #DDF0E9;
   --color-teal-mint: #6AD4B2;
@@ -35,7 +35,7 @@
   --color-coral-soft: #FDE8E8;
   --color-coral-brand: #B84040;
 
-  --color-ink: #1F2421;
+  --color-ink: #2B2733;
   --color-ink-muted: #5F6761;
   --color-ink-subtle: #858D86;
 
@@ -51,14 +51,14 @@
 @layer base {
   :root {
     --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-    --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
-    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    --font-body: "Nunito", system-ui, -apple-system, sans-serif;
+    --font-mono: "Nunito", ui-monospace, SFMono-Regular, monospace;
   }
 
   html {
     font-family: var(--font-body);
     scroll-behavior: smooth;
-    background-color: #FAF8F4;
+    background-color: #FBF6EE;
   }
 
   html.dark {
@@ -75,8 +75,8 @@
     letter-spacing: -0.01em;
   }
 
-  code, pre, .font-mono {
-    font-family: var(--font-mono);
+  code, pre {
+    font-family: ui-monospace, SFMono-Regular, monospace;
   }
 }
 
@@ -91,7 +91,7 @@
   }
 
   .btn-teal {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-[#257A64] text-white font-semibold border border-[#1E6854] shadow-[0_3px_0_#195847] transition-all hover:bg-[#1E6854] active:translate-y-[2px] active:shadow-[0_1px_0_#195847] disabled:opacity-60 disabled:active:translate-y-0 dark:bg-[#6AD4B2] dark:text-[#132620] dark:border-[#5AC5A3] dark:shadow-[0_3px_0_#43A688] dark:hover:bg-[#5BCAA7] dark:active:shadow-[0_1px_0_#43A688];
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-[#2F8F74] text-white font-semibold border border-[#277A63] shadow-[0_3px_0_#1F6B56] transition-all hover:bg-[#277A63] active:translate-y-[2px] active:shadow-[0_1px_0_#1F6B56] disabled:opacity-60 disabled:active:translate-y-0 dark:bg-[#6AD4B2] dark:text-[#132620] dark:border-[#5AC5A3] dark:shadow-[0_3px_0_#43A688] dark:hover:bg-[#5BCAA7] dark:active:shadow-[0_1px_0_#43A688];
   }
 
   .btn-peach {
@@ -99,11 +99,11 @@
   }
 
   .btn-white {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-white text-[#1F2421] font-semibold border border-[#DFD8CB] shadow-[0_2px_0_#DFD8CB] transition-all hover:bg-[#FAF7F2] active:translate-y-[1px] active:shadow-[0_1px_0_#DFD8CB] disabled:opacity-60 dark:bg-[#302D3C] dark:text-[#F4F1EB] dark:border-[#434054] dark:shadow-[0_2px_0_#191821] dark:hover:bg-[#383546];
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-white text-[#2B2733] font-semibold border border-[#DFD8CB] shadow-[0_2px_0_#DFD8CB] transition-all hover:bg-[#FAF7F2] active:translate-y-[1px] active:shadow-[0_1px_0_#DFD8CB] disabled:opacity-60 dark:bg-[#302D3C] dark:text-[#F4F1EB] dark:border-[#434054] dark:shadow-[0_2px_0_#191821] dark:hover:bg-[#383546];
   }
 
   .btn-mint-soft {
-    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-[#DDF0E9] text-[#195847] font-semibold border border-[#BFE2D4] shadow-[0_2px_0_#B7DBCC] transition-all hover:bg-[#CFE9DF] active:translate-y-[1px] dark:bg-[#1F3A33] dark:text-[#7CE0BF] dark:border-[#2E554B] dark:shadow-[0_2px_0_#152823];
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-[#DDF0E9] text-[#1F6B56] font-semibold border border-[#BFE2D4] shadow-[0_2px_0_#B7DBCC] transition-all hover:bg-[#CFE9DF] active:translate-y-[1px] dark:bg-[#1F3A33] dark:text-[#7CE0BF] dark:border-[#2E554B] dark:shadow-[0_2px_0_#152823];
   }
 
   .pill-meta {
@@ -142,7 +142,7 @@ input[type="range"].mindpath-slider::-webkit-slider-thumb {
   height: 24px;
   border-radius: 9999px;
   background: #FFFFFF;
-  border: 3.5px solid #257A64;
+  border: 3.5px solid #2F8F74;
   box-shadow: 0 2px 5px rgba(31, 36, 33, 0.18);
   cursor: pointer;
 }
@@ -157,7 +157,7 @@ input[type="range"].mindpath-slider::-moz-range-thumb {
   height: 24px;
   border-radius: 9999px;
   background: #FFFFFF;
-  border: 3.5px solid #257A64;
+  border: 3.5px solid #2F8F74;
   box-shadow: 0 2px 5px rgba(31, 36, 33, 0.18);
   cursor: pointer;
 }

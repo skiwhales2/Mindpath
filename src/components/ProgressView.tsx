@@ -147,10 +147,10 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
     <div className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#257A64] dark:text-[#6AD4B2]">
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#2F8F74] dark:text-[#6AD4B2]">
             Quiet momentum
           </p>
-          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#1F2421] dark:text-[#F8F5EE]">
+          <h1 className="mt-1 font-display text-3xl font-medium tracking-tight text-[#2B2733] dark:text-[#F8F5EE]">
             My progress
           </h1>
           <p className="mt-1 text-sm text-[#6B716E] dark:text-[#A9A5B5]">
@@ -167,7 +167,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
                 onClick={() => setTimeframe(tf)}
                 className={`rounded-lg px-3 py-1.5 text-xs font-medium capitalize transition-colors ${
                   timeframe === tf
-                    ? 'bg-white text-[#1F2421] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
+                    ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
                     : 'text-[#6B716E] dark:text-[#9A96A8]'
                 }`}
               >
@@ -179,7 +179,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
           <select
             value={selectedCourseId}
             onChange={(e) => setSelectedCourseId(e.target.value)}
-            className="rounded-xl border border-[#EAE5DA] bg-white px-3 py-2 text-xs text-[#1F2421] focus:border-[#257A64] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+            className="rounded-xl border border-[#EAE5DA] bg-white px-3 py-2 text-xs text-[#2B2733] focus:border-[#2F8F74] focus:outline-none dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
           >
             <option value="all">All courses</option>
             {courses.map((c) => (
@@ -193,7 +193,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
 
       {/* Highlight Banner */}
       <div className="flex items-start gap-3 rounded-2xl border border-[#B8D7CC] bg-[#DDF0E9] p-5 dark:border-[#2C5A4C] dark:bg-[#1E342E]">
-        <Lightbulb className="mt-0.5 h-5 w-5 shrink-0 text-[#257A64] dark:text-[#6AD4B2]" />
+        <Lightbulb className="mt-0.5 h-5 w-5 shrink-0 text-[#2F8F74] dark:text-[#6AD4B2]" />
         <div className="space-y-1 text-sm text-[#1D4B3D] dark:text-[#C6F0DF]">
           {insights.slice(0, 2).map((line, i) => (
             <p key={i} className={i === 0 ? 'font-semibold' : 'text-xs opacity-90'}>
@@ -208,9 +208,9 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
         <div className="rounded-2xl border border-[#EAE5DA] bg-white p-5 dark:border-[#363344] dark:bg-[#272531]">
           <div className="flex items-center justify-between text-xs text-[#6B716E] dark:text-[#9A96A8]">
             <span>Mastered ideas</span>
-            <CheckCircle2 className="h-4 w-4 text-[#257A64] dark:text-[#6AD4B2]" />
+            <CheckCircle2 className="h-4 w-4 text-[#2F8F74] dark:text-[#6AD4B2]" />
           </div>
-          <div className="mt-2 font-display text-3xl font-medium tabular-nums text-[#1F2421] dark:text-[#F8F5EE]">
+          <div className="mt-2 font-display text-3xl font-medium tabular-nums text-[#2B2733] dark:text-[#F8F5EE]">
             {maturityCounts.mastered}
             <span className="ml-1 text-base text-[#8E938F]">/ {allKcs.length}</span>
           </div>
@@ -220,7 +220,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
             <span>Average accuracy</span>
             <TrendingUp className="h-4 w-4 text-[#4E7EE6]" />
           </div>
-          <div className="mt-2 font-display text-3xl font-medium tabular-nums text-[#1F2421] dark:text-[#F8F5EE]">
+          <div className="mt-2 font-display text-3xl font-medium tabular-nums text-[#2B2733] dark:text-[#F8F5EE]">
             {avgAccuracy}%
           </div>
         </div>
@@ -229,7 +229,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
             <span>Questions tried</span>
             <Flame className="h-4 w-4 text-[#E09145]" />
           </div>
-          <div className="mt-2 font-display text-3xl font-medium tabular-nums text-[#1F2421] dark:text-[#F8F5EE]">
+          <div className="mt-2 font-display text-3xl font-medium tabular-nums text-[#2B2733] dark:text-[#F8F5EE]">
             {filteredAttempts.length}
           </div>
         </div>
@@ -238,7 +238,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
             <span>XP this {timeframe}</span>
             <Sparkles className="h-4 w-4 text-[#7C6BD6]" />
           </div>
-          <div className="mt-2 font-display text-3xl font-medium tabular-nums text-[#1F2421] dark:text-[#F8F5EE]">
+          <div className="mt-2 font-display text-3xl font-medium tabular-nums text-[#2B2733] dark:text-[#F8F5EE]">
             +{totalXpEarned}
           </div>
         </div>
@@ -246,13 +246,13 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
 
       {/* Concept Maturity Stacked Bar */}
       <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
-        <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+        <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
           Concept maturity
         </h2>
         <div className="mt-4 flex h-4 w-full overflow-hidden rounded-full bg-[#EFECE5] dark:bg-[#2C2A38]">
           {maturityCounts.mastered > 0 && (
             <div
-              className="h-full bg-[#257A64] dark:bg-[#6AD4B2]"
+              className="h-full bg-[#2F8F74] dark:bg-[#6AD4B2]"
               style={{ width: `${(maturityCounts.mastered / totalKcsSafe) * 100}%` }}
             />
           )}
@@ -271,7 +271,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
         </div>
         <div className="mt-3 flex flex-wrap gap-5 text-xs text-[#4F5A56] dark:text-[#C4C0CE]">
           <span className="inline-flex items-center gap-1.5">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#257A64] dark:bg-[#6AD4B2]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#2F8F74] dark:bg-[#6AD4B2]" />
             Mastered ({maturityCounts.mastered})
           </span>
           <span className="inline-flex items-center gap-1.5">
@@ -292,7 +292,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
       {/* Weekly Rhythm + Accuracy Trend */}
       <div className="grid gap-5 lg:grid-cols-2">
         <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
-          <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+          <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
             Weekly study rhythm
           </h2>
           <div className="mt-6 grid grid-cols-7 gap-2">
@@ -308,7 +308,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
                       style={{ height: `${h}px` }}
                       className={`w-full max-w-[34px] rounded-lg ${
                         day.count > 0
-                          ? 'bg-[#257A64] dark:bg-[#6AD4B2]'
+                          ? 'bg-[#2F8F74] dark:bg-[#6AD4B2]'
                           : 'bg-[#EFECE5] dark:bg-[#2C2A38]'
                       }`}
                     />
@@ -321,7 +321,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
         </div>
 
         <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
-          <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+          <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
             Accuracy trend
           </h2>
           {accuracyPoints ? (
@@ -333,7 +333,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   points={accuracyPoints.pts}
-                  className="stroke-[#257A64] dark:stroke-[#6AD4B2]"
+                  className="stroke-[#2F8F74] dark:stroke-[#6AD4B2]"
                 />
               </svg>
               <p className="mt-2 text-xs text-[#6B716E] dark:text-[#9A96A8]">
@@ -350,7 +350,7 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
 
       {/* Recent Attempts Ledger */}
       <div className="card-figma p-6 dark:border-[#363344] dark:bg-[#272531]">
-        <h2 className="font-display text-xl font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+        <h2 className="font-display text-xl font-medium text-[#2B2733] dark:text-[#F8F5EE]">
           Recent attempts
         </h2>
         {filteredAttempts.length === 0 ? (
@@ -372,11 +372,11 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
               <tbody className="divide-y divide-[#EFECE5] dark:divide-[#363344]">
                 {filteredAttempts.slice(0, 15).map((att) => (
                   <tr key={att.id}>
-                    <td className="py-3 pr-4 font-medium text-[#1F2421] dark:text-[#F8F5EE]">
+                    <td className="py-3 pr-4 font-medium text-[#2B2733] dark:text-[#F8F5EE]">
                       <button
                         type="button"
                         onClick={() => onStartPractice(att.courseId, att.kcId)}
-                        className="inline-flex items-center gap-1 hover:text-[#257A64] dark:hover:text-[#6AD4B2]"
+                        className="inline-flex items-center gap-1 hover:text-[#2F8F74] dark:hover:text-[#6AD4B2]"
                       >
                         <Target className="h-3 w-3 opacity-60" />
                         <span>{kcNameMap.get(att.kcId) || att.kcId}</span>
@@ -389,17 +389,17 @@ export const ProgressView: React.FC<ProgressViewProps> = ({
                       <span
                         className={`rounded-md px-2 py-0.5 text-[10px] font-bold uppercase ${
                           att.isCorrect
-                            ? 'bg-[#DDF0E9] text-[#195847] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
+                            ? 'bg-[#DDF0E9] text-[#1F6B56] dark:bg-[#1E342E] dark:text-[#6AD4B2]'
                             : 'bg-[#FDEBD5] text-[#9A581B] dark:bg-[#36281F] dark:text-[#F0BD89]'
                         }`}
                       >
                         {att.isCorrect ? 'Got it' : 'Revisit'}
                       </span>
                     </td>
-                    <td className="py-3 pr-4 text-right font-mono tabular-nums text-[#1F2421] dark:text-[#EAE6DD]">
+                    <td className="py-3 pr-4 text-right font-mono tabular-nums text-[#2B2733] dark:text-[#EAE6DD]">
                       {att.score}%
                     </td>
-                    <td className="py-3 text-right font-mono font-semibold tabular-nums text-[#257A64] dark:text-[#6AD4B2]">
+                    <td className="py-3 text-right font-mono font-semibold tabular-nums text-[#2F8F74] dark:text-[#6AD4B2]">
                       +{att.xpAwarded}
                     </td>
                   </tr>

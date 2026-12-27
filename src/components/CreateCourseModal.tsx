@@ -302,7 +302,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
   // Building Your Course progress screen matching Desktop___Building_your_course
   if (generating) {
     return (
-      <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FAF8F4] text-[#1F2421] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
+      <div className="fixed inset-0 z-50 overflow-y-auto bg-[#FBF6EE] text-[#2B2733] dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
         <div className="mx-auto max-w-5xl px-5 py-10 sm:px-8">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E5F2EE] px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-wide text-[#1D6452] dark:bg-[#1D3731] dark:text-[#7ADBBC]">
             <Sparkles className="h-3 w-3" />
@@ -319,13 +319,13 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
             <div className="card-figma p-6 shadow-xs lg:col-span-7 dark:border-[#363344] dark:bg-[#272531]">
               <div className="flex items-center justify-between text-sm font-semibold">
                 <span>Your course is taking shape</span>
-                <span className="font-mono tabular-nums text-[#257A64] dark:text-[#6AD4B2]">
+                <span className="font-mono tabular-nums text-[#2F8F74] dark:text-[#6AD4B2]">
                   {progressPct}%
                 </span>
               </div>
               <div className="mt-3 h-2 w-full overflow-hidden rounded-full bg-[#EFEBE2] dark:bg-[#2E2C3A]">
                 <div
-                  className="h-full rounded-full bg-[#257A64] transition-all duration-700 dark:bg-[#6AD4B2]"
+                  className="h-full rounded-full bg-[#2F8F74] transition-all duration-700 dark:bg-[#6AD4B2]"
                   style={{ width: `${progressPct}%` }}
                 />
               </div>
@@ -339,7 +339,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                       <span
                         className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 ${
                           done
-                            ? 'border-[#257A64] bg-[#257A64] text-white dark:border-[#6AD4B2] dark:bg-[#6AD4B2] dark:text-[#1C1B23]'
+                            ? 'border-[#2F8F74] bg-[#2F8F74] text-white dark:border-[#6AD4B2] dark:bg-[#6AD4B2] dark:text-[#1C1B23]'
                             : active
                               ? 'border-[#E09145] bg-[#FDF1E4] text-[#E09145] dark:bg-[#3B2E24]'
                               : 'border-[#E4DDD0] bg-[#F8F5EE] text-[#B5AEA1] dark:border-[#363344] dark:bg-[#292834]'
@@ -399,7 +399,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                           </span>
                           <span className="truncate text-sm font-medium">{title}</span>
                         </div>
-                        <Check className="h-4 w-4 shrink-0 text-[#257A64] dark:text-[#6AD4B2]" />
+                        <Check className="h-4 w-4 shrink-0 text-[#2F8F74] dark:text-[#6AD4B2]" />
                       </div>
                     ))
                   ) : (
@@ -440,7 +440,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-[#1C1B23]/50 p-3 backdrop-blur-xs sm:p-6">
-      <div className="mx-auto my-2 max-w-[980px] rounded-[28px] border border-[#EAE5DA] bg-[#FAF8F4] shadow-2xl dark:border-[#363344] dark:bg-[#1C1B23]">
+      <div className="mx-auto my-2 max-w-[980px] rounded-[28px] border border-[#EAE5DA] bg-[#FBF6EE] shadow-2xl dark:border-[#363344] dark:bg-[#1C1B23]">
         {/* Header */}
         <div className="flex items-start justify-between gap-4 border-b border-[#EAE5DA] px-6 py-5 sm:px-8 dark:border-[#2E2C3A]">
           <div>
@@ -480,7 +480,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                     onClick={() => setSourceTab(tab.id)}
                     className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-2 py-2.5 text-xs font-semibold transition-all ${
                       active
-                        ? 'bg-white text-[#1F2421] shadow-xs dark:bg-[#292834] dark:text-[#F4F1EB]'
+                        ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#292834] dark:text-[#F4F1EB]'
                         : 'text-[#6B726C] dark:text-[#9A968E]'
                     }`}
                   >
@@ -505,7 +505,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                     onChange={(e) => void handleFileUpload(e.target.files)}
                     className="hidden"
                   />
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#E5F2EE] text-[#257A64] dark:bg-[#23433A] dark:text-[#6AD4B2]">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#E5F2EE] text-[#2F8F74] dark:bg-[#23433A] dark:text-[#6AD4B2]">
                     {uploadingFile ? (
                       <Loader2 className="h-5 w-5 animate-spin" />
                     ) : (
@@ -518,7 +518,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                   <p className="mt-1 text-xs text-[#5F6761] dark:text-[#B3AFA6]">
                     Lecture PDFs, slides, handouts, photos of handwritten notes, Word docs.
                   </p>
-                  <span className="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-[#DFD8CA] bg-white px-4 py-2 text-xs font-medium text-[#1F2421] dark:border-[#3A384A] dark:bg-[#292834] dark:text-[#F4F1EB]">
+                  <span className="mt-4 inline-flex items-center gap-1.5 rounded-xl border border-[#DFD8CA] bg-white px-4 py-2 text-xs font-medium text-[#2B2733] dark:border-[#3A384A] dark:bg-[#292834] dark:text-[#F4F1EB]">
                     <FolderOpen className="h-3.5 w-3.5" />
                     Browse files
                   </span>
@@ -535,7 +535,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                       <button
                         type="button"
                         onClick={() => setSelectedMaterialIds([])}
-                        className="font-medium text-[#747C76] hover:text-[#1F2421]"
+                        className="font-medium text-[#747C76] hover:text-[#2B2733]"
                       >
                         Clear all
                       </button>
@@ -556,7 +556,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                             onClick={() => toggleMaterial(m.id)}
                             className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
                               checked
-                                ? 'border-[#257A64] bg-[#E5F2EE] text-[#1D6452] dark:border-[#6AD4B2] dark:bg-[#1D3731] dark:text-[#7ADBBC]'
+                                ? 'border-[#2F8F74] bg-[#E5F2EE] text-[#1D6452] dark:border-[#6AD4B2] dark:bg-[#1D3731] dark:text-[#7ADBBC]'
                                 : 'border-[#DFD8CA] bg-white text-[#4D554F] dark:border-[#363344] dark:bg-[#272531] dark:text-[#D5D1C8]'
                             }`}
                           >
@@ -674,19 +674,19 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                         onClick={() => setDepth(opt.id)}
                         className={`flex w-full items-center gap-3 rounded-2xl border px-3.5 py-3 text-left transition-all ${
                           active
-                            ? 'border-2 border-[#257A64] bg-[#F2FAF7] dark:border-[#6AD4B2] dark:bg-[#192B26]'
+                            ? 'border-2 border-[#2F8F74] bg-[#F2FAF7] dark:border-[#6AD4B2] dark:bg-[#192B26]'
                             : 'border-[#EAE5DA] bg-[#FBF9F5] dark:border-[#363344] dark:bg-[#1B1A22]'
                         }`}
                       >
                         <span
                           className={`flex h-4 w-4 shrink-0 items-center justify-center rounded-full border-2 ${
                             active
-                              ? 'border-[#257A64] dark:border-[#6AD4B2]'
+                              ? 'border-[#2F8F74] dark:border-[#6AD4B2]'
                               : 'border-[#C7BFB1]'
                           }`}
                         >
                           {active && (
-                            <span className="h-2 w-2 rounded-full bg-[#257A64] dark:bg-[#6AD4B2]" />
+                            <span className="h-2 w-2 rounded-full bg-[#2F8F74] dark:bg-[#6AD4B2]" />
                           )}
                         </span>
                         <div>

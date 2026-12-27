@@ -83,7 +83,7 @@ export const AppShell: React.FC<AppShellProps> = ({
   const initials = getInitials(profile.displayName);
 
   return (
-    <div className="flex min-h-screen bg-[#FAF8F4] text-[#1F2421] transition-colors dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
+    <div className="flex min-h-screen bg-[#FBF6EE] text-[#2B2733] transition-colors dark:bg-[#1C1B23] dark:text-[#F4F1EB]">
       {/* Persistent Desktop Sidebar — exact Figma proportions & warmth */}
       <aside className="sticky top-0 hidden h-screen w-[248px] shrink-0 flex-col border-r border-[#EAE5DA] bg-[#F8F5EE] px-4 py-5 lg:flex dark:border-[#2F2D3C] dark:bg-[#201F29]">
         <div className="flex shrink-0 flex-col gap-4">
@@ -100,7 +100,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               onClick={onToggleTheme}
               aria-label={theme === 'dark' ? 'Switch to daytime theme' : 'Switch to evening theme'}
               title={theme === 'dark' ? 'Daytime mode' : 'Evening mode'}
-              className="flex h-8 w-8 items-center justify-center rounded-full text-[#6B716C] transition-colors hover:bg-[#ECE7DC] hover:text-[#1F2421] dark:text-[#A6A2B5] dark:hover:bg-[#2E2C3B] dark:hover:text-[#F4F1EB]"
+              className="flex h-8 w-8 items-center justify-center rounded-full text-[#6B716C] transition-colors hover:bg-[#ECE7DC] hover:text-[#2B2733] dark:text-[#A6A2B5] dark:hover:bg-[#2E2C3B] dark:hover:text-[#F4F1EB]"
             >
               {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
@@ -118,7 +118,7 @@ export const AppShell: React.FC<AppShellProps> = ({
             <button
               type="button"
               onClick={onQuickCreateCourse}
-              className="flex w-full items-center gap-1.5 rounded-xl px-2.5 py-1 text-[13.5px] font-semibold text-[#257A64] transition-colors hover:bg-[#E3F1EC] dark:text-[#6AD4B2] dark:hover:bg-[#1F3631]"
+              className="flex w-full items-center gap-1.5 rounded-xl px-2.5 py-1 text-[13.5px] font-semibold text-[#2F8F74] transition-colors hover:bg-[#E3F1EC] dark:text-[#6AD4B2] dark:hover:bg-[#1F3631]"
             >
               <Plus className="h-4 w-4" />
               <span>New course</span>
@@ -141,8 +141,8 @@ export const AppShell: React.FC<AppShellProps> = ({
                 onClick={() => handleSelectNav(item.id)}
                 className={`flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-[14px] font-medium transition-colors whitespace-nowrap ${
                   active
-                    ? 'bg-[#DDF0E9] font-semibold text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
-                    : 'text-[#4F5650] hover:bg-[#EFEAE0] hover:text-[#1F2421] dark:text-[#B6B2C3] dark:hover:bg-[#2C2A39] dark:hover:text-[#F4F1EB]'
+                    ? 'bg-[#DDF0E9] font-semibold text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
+                    : 'text-[#4F5650] hover:bg-[#EFEAE0] hover:text-[#2B2733] dark:text-[#B6B2C3] dark:hover:bg-[#2C2A39] dark:hover:text-[#F4F1EB]'
                 }`}
               >
                 <span className="flex items-center gap-3">
@@ -184,8 +184,8 @@ export const AppShell: React.FC<AppShellProps> = ({
             onClick={() => handleSelectNav('settings')}
             className={`flex w-full items-center gap-3 rounded-xl px-3 py-2 text-[14px] font-medium transition-colors ${
               activeNav === 'settings'
-                ? 'bg-[#DDF0E9] font-semibold text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
-                : 'text-[#4F5650] hover:bg-[#EFEAE0] hover:text-[#1F2421] dark:text-[#B6B2C3] dark:hover:bg-[#2C2A39] dark:hover:text-[#F4F1EB]'
+                ? 'bg-[#DDF0E9] font-semibold text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
+                : 'text-[#4F5650] hover:bg-[#EFEAE0] hover:text-[#2B2733] dark:text-[#B6B2C3] dark:hover:bg-[#2C2A39] dark:hover:text-[#F4F1EB]'
             }`}
           >
             <Settings className="h-[17px] w-[17px] shrink-0" />
@@ -199,7 +199,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                 {initials}
               </span>
               <div className="min-w-0 flex-1">
-                <div className="truncate text-[12.5px] font-semibold text-[#1F2421] dark:text-[#F4F1EB]">
+                <div className="truncate text-[12.5px] font-semibold text-[#2B2733] dark:text-[#F4F1EB]">
                   {profile.displayName}
                 </div>
                 <div className="truncate font-mono text-[10.5px] tabular-nums text-[#7C827D] dark:text-[#9F9BB0]">
@@ -224,13 +224,13 @@ export const AppShell: React.FC<AppShellProps> = ({
       {/* Main Workspace Canvas */}
       <div className="flex min-w-0 flex-1 flex-col pb-[calc(5rem+env(safe-area-inset-bottom))] lg:pb-0">
         {/* Mobile Top Bar matching Mobile_web___Home */}
-        <header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-[#EAE5DA] bg-[#FAF8F4]/95 px-4 pt-[calc(0.75rem+env(safe-area-inset-top))] pb-3 backdrop-blur-xs lg:hidden dark:border-[#2F2D3C] dark:bg-[#1C1B23]/95">
+        <header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-[#EAE5DA] bg-[#FBF6EE]/95 px-4 pt-[calc(0.75rem+env(safe-area-inset-top))] pb-3 backdrop-blur-xs lg:hidden dark:border-[#2F2D3C] dark:bg-[#1C1B23]/95">
           <div className="flex min-w-0 items-center gap-2.5">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(true)}
               aria-label="Open navigation menu"
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-[#1F2421] hover:bg-[#EFEAE0] dark:text-[#F4F1EB] dark:hover:bg-[#2C2A39]"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-[#2B2733] hover:bg-[#EFEAE0] dark:text-[#F4F1EB] dark:hover:bg-[#2C2A39]"
             >
               <Menu className="h-5 w-5" />
             </button>
@@ -265,9 +265,9 @@ export const AppShell: React.FC<AppShellProps> = ({
         <button
           type="button"
           onClick={onOpenTutorDrawer}
-          className="fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] right-4 z-20 inline-flex items-center gap-2 rounded-full bg-[#257A64] px-4 py-2.5 text-sm font-semibold text-white shadow-[0_6px_18px_rgba(31,36,33,0.18)] transition-all hover:scale-[1.03] lg:bottom-6 lg:right-6 lg:bg-[#1F2421] lg:px-5 lg:py-3 lg:text-white lg:hover:bg-[#2E3531] dark:bg-[#6AD4B2] dark:text-[#132620] lg:dark:bg-[#FAF8F4] lg:dark:text-[#1C1B23] lg:dark:hover:bg-white"
+          className="fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] right-4 z-20 inline-flex items-center gap-2 rounded-full bg-[#2F8F74] px-4 py-2.5 text-sm font-semibold text-white shadow-[0_6px_18px_rgba(31,36,33,0.18)] transition-all hover:scale-[1.03] lg:bottom-6 lg:right-6 lg:bg-[#2B2733] lg:px-5 lg:py-3 lg:text-white lg:hover:bg-[#2E3531] dark:bg-[#6AD4B2] dark:text-[#132620] lg:dark:bg-[#FBF6EE] lg:dark:text-[#1C1B23] lg:dark:hover:bg-white"
         >
-          <MessageCircle className="h-4 w-4 text-white lg:text-[#6AD4B2] dark:text-[#132620] lg:dark:text-[#257A64]" />
+          <MessageCircle className="h-4 w-4 text-white lg:text-[#6AD4B2] dark:text-[#132620] lg:dark:text-[#2F8F74]" />
           <span>Ask tutor</span>
         </button>
       )}
@@ -279,7 +279,7 @@ export const AppShell: React.FC<AppShellProps> = ({
             className="fixed inset-0 bg-[#17161C]/45 backdrop-blur-[1px]"
             onClick={() => setMobileMenuOpen(false)}
           />
-          <div className="relative z-10 flex h-full w-[82vw] max-w-[310px] flex-col rounded-r-[28px] bg-[#FAF8F4] shadow-2xl dark:bg-[#201F29]">
+          <div className="relative z-10 flex h-full w-[82vw] max-w-[310px] flex-col rounded-r-[28px] bg-[#FBF6EE] shadow-2xl dark:bg-[#201F29]">
             <div className="flex shrink-0 items-center justify-between px-5 pt-5 pb-3">
               <MindPathLogo size="md" />
               <button
@@ -300,7 +300,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                     {initials}
                   </span>
                   <div className="min-w-0">
-                    <div className="truncate text-sm font-semibold text-[#1F2421] dark:text-[#F4F1EB]">
+                    <div className="truncate text-sm font-semibold text-[#2B2733] dark:text-[#F4F1EB]">
                       {profile.displayName}
                     </div>
                     <div className="truncate font-mono text-[11px] tabular-nums text-[#7C827D] dark:text-[#9F9BB0]">
@@ -338,7 +338,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                         onClick={() => handleSelectNav(item.id)}
                         className={`flex w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-[14.5px] font-medium ${
                           active
-                            ? 'bg-[#DDF0E9] font-semibold text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
+                            ? 'bg-[#DDF0E9] font-semibold text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
                             : 'text-[#3D4540] hover:bg-[#EFEAE0] dark:text-[#D5D1C8] dark:hover:bg-[#2C2A39]'
                         }`}
                       >
@@ -393,7 +393,7 @@ export const AppShell: React.FC<AppShellProps> = ({
       {/* Mobile Bottom 5-Tab Navigation */}
       <nav
         aria-label="Mobile quick navigation"
-        className="fixed bottom-0 left-0 right-0 z-30 flex items-center justify-around border-t border-[#EAE5DA] bg-[#FAF8F4]/95 px-2 pt-1.5 pb-[calc(0.375rem+env(safe-area-inset-bottom))] backdrop-blur-xs lg:hidden dark:border-[#2F2D3C] dark:bg-[#201F29]/95"
+        className="fixed bottom-0 left-0 right-0 z-30 flex items-center justify-around border-t border-[#EAE5DA] bg-[#FBF6EE]/95 px-2 pt-1.5 pb-[calc(0.375rem+env(safe-area-inset-bottom))] backdrop-blur-xs lg:hidden dark:border-[#2F2D3C] dark:bg-[#201F29]/95"
       >
         {[
           { id: 'dashboard' as const, label: 'Home', icon: Home },
@@ -411,7 +411,7 @@ export const AppShell: React.FC<AppShellProps> = ({
               onClick={() => handleSelectNav(item.id)}
               className={`flex min-h-[46px] flex-col items-center justify-center gap-0.5 rounded-xl px-3 text-[11px] transition-colors ${
                 active
-                  ? 'bg-[#DDF0E9]/80 font-semibold text-[#195847] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
+                  ? 'bg-[#DDF0E9]/80 font-semibold text-[#1F6B56] dark:bg-[#1F3A33] dark:text-[#7CE0BF]'
                   : 'font-medium text-[#7C827D] dark:text-[#9F9BB0]'
               }`}
             >

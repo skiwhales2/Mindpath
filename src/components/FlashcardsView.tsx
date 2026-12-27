@@ -73,66 +73,22 @@ function getBucketLabel(bucket: CardBucket): string {
   return 'NEW';
 }
 
-function getPlainEnglishRatings(card: Flashcard) {
-  const nextDaysGood =
-    card.repetitions === 0
-      ? 1
-      : card.repetitions === 1
-        ? 3
-        : Math.max(4, Math.round((card.intervalDays || 3) * (card.easeFactor || 2.5)));
-  const nextDaysEasy = Math.max(nextDaysGood + 2, 4);
-
-  const goodHint =
-    nextDaysGood <= 1
-      ? 'Come back tomorrow'
-      : nextDaysGood <= 5
-        ? 'In a few days'
-        : nextDaysGood <= 10
-          ? 'About a week'
-          : 'A couple of weeks';
-
-  const easyHint =
-    nextDaysEasy <= 5
-      ? 'In a few days'
-      : nextDaysEasy <= 12
-        ? 'See next week'
-        : 'See much later';
-
-  return [
-    {
-      id: 'again' as const,
-      label: "Didn't get it",
-      hint: 'Show again soon',
-      classes:
-        'border-[#F0C8BE] bg-[#FDEEE9] text-[#A44432] hover:bg-[#FADFD7] dark:border-[#623934] dark:bg-[#3A2322] dark:text-[#F4ACA0] dark:hover:bg-[#492C2B]',
-      dot: 'bg-[#C4533E]',
-    },
-    {
-      id: 'hard' as const,
-      label: 'A bit shaky',
-      hint: 'Come back tomorrow',
-      classes:
-        'border-[#F1D5B2] bg-[#FDEBD5] text-[#9A581B] hover:bg-[#F7E3CC] dark:border-[#624831] dark:bg-[#36281F] dark:text-[#F0BD89] dark:hover:bg-[#453326]',
-      dot: 'bg-[#E09145]',
-    },
-    {
-      id: 'good' as const,
-      label: 'Got it',
-      hint: goodHint,
-      classes:
-        'border-[#B8D7CC] bg-[#DDF0E9] text-[#195847] hover:bg-[#D4E7DF] dark:border-[#2C5A4C] dark:bg-[#1E342E] dark:text-[#6CD6B5] dark:hover:bg-[#25423A]',
-      dot: 'bg-[#257A64] dark:bg-[#6AD4B2]',
-    },
-    {
-      id: 'easy' as const,
-      label: 'Super easy',
-      hint: easyHint,
-      classes:
-        'border-[#C5D8F6] bg-[#EBF0FD] text-[#2F59B4] hover:bg-[#DCE7FA] dark:border-[#344A75] dark:bg-[#202B42] dark:text-[#8FB0F7] dark:hover:bg-[#293754]',
-      dot: 'bg-[#4E7EE6]',
-    },
-  ];
-}
+const RATINGS = [
+  {
+    id: 'again' as const,
+    label: 'Not yet',
+    hint: 'Show me this one again soon',
+    classes:
+      'border-[#F1D5B2] bg-[#FDEBD5] text-[#8A511B] hover:bg-[#F7E3CC] dark:border-[#624831] dark:bg-[#36281F] dark:text-[#F0BD89] dark:hover:bg-[#453326]',
+  },
+  {
+    id: 'good' as const,
+    label: 'I knew it',
+    hint: 'Show me this one later',
+    classes:
+      'border-[#B8D7CC] bg-[#DDF0E9] text-[#195847] hover:bg-[#D4E7DF] dark:border-[#2C5A4C] dark:bg-[#1E342E] dark:text-[#6CD6B5] dark:hover:bg-[#25423A]',
+  },
+];
 
 export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
   uid,
@@ -334,15 +290,9 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
         e.preventDefault();
         setFlipped(false);
         setCardIndex((i) => (i + 1) % reviewCards.length);
-      } else if (flipped && ['Digit1', 'Digit2', 'Digit3', 'Digit4'].includes(e.code)) {
+      } else if (flipped && (e.code === 'Digit1' || e.code === 'Digit2')) {
         e.preventDefault();
-        const map: Record<string, 'again' | 'hard' | 'good' | 'easy'> = {
-          Digit1: 'again',
-          Digit2: 'hard',
-          Digit3: 'good',
-          Digit4: 'easy',
-        };
-        void handleRate(map[e.code]);
+        void handleRate(e.code === 'Digit1' ? 'again' : 'good');
       }
     };
     window.addEventListener('keydown', onKey);
@@ -788,7 +738,6 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 
     const bucket = getCardBucket(currentCard);
     const kcName = kcMap.get(currentCard.kcId)?.name || currentCard.deckName || 'Concept';
-    const ratings = getPlainEnglishRatings(currentCard);
     const dotCount = Math.min(reviewCards.length, 14);
     const activeDot = reviewCards.length <= 14
       ? cardIndex % reviewCards.length
@@ -1007,7 +956,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 </button>
               </div>
               <p className="text-center text-[11.5px] text-[#7C827D] dark:text-[#9F9BB0]">
-                Browse freely with Previous and Next — rating is optional and helps MindPath know when to revisit a card.
+                Browse freely with Previous and Next — answering is optional and helps MindPath decide which cards to show you again.
               </p>
             </div>
 
@@ -1015,10 +964,10 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             {flipped ? (
               <div className="space-y-3 pt-1">
                 <p className="text-center text-[14px] font-bold text-[#1F2421] dark:text-[#F4F1EB]">
-                  How well did you remember?
+                  Did you know the answer?
                 </p>
-                <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-                  {ratings.map((r, idx) => (
+                <div className="grid grid-cols-2 gap-3">
+                  {RATINGS.map((r) => (
                     <button
                       key={r.id}
                       type="button"
@@ -1027,9 +976,6 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                     >
                       <span className="text-[13.5px] font-bold">{r.label}</span>
                       <span className="mt-1 text-[11px] opacity-85">{r.hint}</span>
-                      <span className="mt-1.5 font-mono text-[9.5px] font-semibold uppercase tracking-wider opacity-60">
-                        Key {idx + 1}
-                      </span>
                     </button>
                   ))}
                 </div>

@@ -942,7 +942,7 @@ export const CoursesView: React.FC<CoursesViewProps> = ({
       <div className="space-y-6">
         {/* Top Course Header Card */}
         <div className="card-figma p-6 shadow-xs sm:p-7 dark:border-[#363344] dark:bg-[#272531]">
-          <div className="flex flex-wrap items-start justify-between gap-4">
+          <div className="flex flex-col items-stretch gap-4 sm:flex-row sm:items-start sm:justify-between">
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5 text-xs text-[#6B716E] dark:text-[#9A96A8]">
                 <button
@@ -1059,18 +1059,6 @@ export const CoursesView: React.FC<CoursesViewProps> = ({
             >
               <GitBranch className="h-3.5 w-3.5" />
               <span>Concept journey</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => openEditorForCourse(selectedCourse)}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-medium transition-colors ${
-                activeSubTab === 'editor'
-                  ? 'bg-white text-[#2B2733] shadow-xs dark:bg-[#2C2A38] dark:text-[#F8F5EE]'
-                  : 'text-[#6B716E] hover:text-[#2B2733] dark:text-[#9A96A8]'
-              }`}
-            >
-              <Edit3 className="h-3.5 w-3.5" />
-              <span>Tweak outline</span>
             </button>
           </div>
 

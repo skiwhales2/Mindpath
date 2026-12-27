@@ -99,6 +99,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
   const [pasteText, setPasteText] = useState('');
   const [activeFolderFilter, setActiveFolderFilter] = useState<string>('All');
   const [viewFilter, setViewFilter] = useState<'all' | 'needs_look'>('all');
+  const [search, setSearch] = useState('');
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
   const [processingQueue, setProcessingQueue] = useState<
     Array<{
@@ -124,9 +125,11 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
     return materials.filter((m) => {
       if (activeFolderFilter !== 'All' && m.folder !== activeFolderFilter) return false;
       if (viewFilter === 'needs_look' && m.status === 'ready' && m.chunkCount > 0) return false;
+      const q = search.trim().toLowerCase();
+      if (q && !`${m.title} ${m.folder} ${m.summary}`.toLowerCase().includes(q)) return false;
       return true;
     });
-  }, [materials, activeFolderFilter, viewFilter]);
+  }, [materials, activeFolderFilter, viewFilter, search]);
 
   const runIngestion = async (
     tempId: string,
@@ -290,6 +293,15 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
             Keep slides, PDFs, photos of notes, and pasted excerpts ready to reuse anytime.
           </p>
         </div>
+
+        <input
+          type="search"
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+          placeholder="Search your files and notes"
+          aria-label="Search your files and notes"
+          className="w-full rounded-2xl border border-[#EAE5DA] bg-white px-4 py-2.5 text-sm text-[#2B2733] sm:w-72 dark:border-[#363344] dark:bg-[#272531] dark:text-[#F8F5EE]"
+        />
 
         {selectedIds.length > 0 && (
           <button
@@ -459,9 +471,9 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
       </div>
 
       {/* 3-Column Library: Folders | Materials List | Preview Rail */}
-      <div className="grid gap-5 lg:grid-cols-12">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12">
         {/* Folders Column */}
-        <aside className="card-figma p-4 lg:col-span-3 dark:border-[#363344] dark:bg-[#272531]">
+        <aside className="card-figma min-w-0 p-4 lg:col-span-3 dark:border-[#363344] dark:bg-[#272531]">
           <p className="px-2 text-[11px] font-semibold uppercase tracking-widest text-[#6B716E] dark:text-[#9A96A8]">
             Folders
           </p>
@@ -489,7 +501,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
         </aside>
 
         {/* Materials List Column */}
-        <div className="space-y-3 lg:col-span-5">
+        <div className="min-w-0 space-y-3 lg:col-span-5">
           <div className="flex items-center justify-between gap-2 px-1">
             <div className="flex items-center gap-1 rounded-xl bg-[#F3EFE6] p-1 dark:bg-[#1E1D25]">
               <button
@@ -527,7 +539,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
                 Nothing here yet
               </p>
               <p className="mt-1 text-xs text-[#6B716E] dark:text-[#9A96A8]">
-                Drop a file above to see it indexed and ready to study.
+                {search ? 'No files match your search.' : 'Drop a file above to see it indexed and ready to study.'}
               </p>
             </div>
           ) : (
@@ -591,7 +603,7 @@ export const MaterialsView: React.FC<MaterialsViewProps> = ({
         </div>
 
         {/* Live Preview Rail */}
-        <aside className="card-figma p-5 lg:col-span-4 dark:border-[#363344] dark:bg-[#272531]">
+        <aside className="card-figma min-w-0 p-5 lg:col-span-4 dark:border-[#363344] dark:bg-[#272531]">
           {!previewMaterial ? (
             <div className="flex h-full min-h-[200px] flex-col items-center justify-center text-center text-xs text-[#6B716E] dark:text-[#9A96A8]">
               <FileText className="h-7 w-7 opacity-40" />

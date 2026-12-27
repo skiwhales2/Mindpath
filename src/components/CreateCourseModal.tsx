@@ -370,7 +370,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
               </div>
             </div>
 
-            <div className="space-y-5 lg:col-span-5">
+            <div className="space-y-5 min-w-0 lg:col-span-5">
               {warnings.length > 0 && (
                 <div className="rounded-3xl border border-[#F5E0A3] bg-[#FFF8E4] p-5 text-xs dark:border-[#5C4B1D] dark:bg-[#2E2716]">
                   <div className="font-semibold text-[#6F520B] dark:text-[#F5DC8E]">
@@ -462,9 +462,9 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
           </button>
         </div>
 
-        <form onSubmit={(e) => void handleSubmit(e)} className="grid gap-6 p-6 sm:p-8 lg:grid-cols-12">
+        <form onSubmit={(e) => void handleSubmit(e)} className="grid grid-cols-1 gap-6 p-3 sm:p-8 lg:grid-cols-12">
           {/* Left Column: Sources */}
-          <div className="space-y-5 card-figma p-5 lg:col-span-7 dark:border-[#363344] dark:bg-[#272531]">
+          <div className="min-w-0 space-y-5 card-figma p-4 sm:p-5 lg:col-span-7 dark:border-[#363344] dark:bg-[#272531]">
             <div className="grid grid-cols-3 gap-1 rounded-2xl bg-[#F8F5EE] p-1 dark:bg-[#1B1A22]">
               {[
                 { id: 'upload' as const, label: 'Upload files', icon: Upload },
@@ -484,8 +484,8 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
                         : 'text-[#6B726C] dark:text-[#9A968E]'
                     }`}
                   >
-                    <Icon className="h-3.5 w-3.5 shrink-0" />
-                    <span className="truncate">{tab.label}</span>
+                    <Icon className="hidden h-3.5 w-3.5 shrink-0 sm:block" />
+                    <span>{tab.label}</span>
                   </button>
                 );
               })}
@@ -641,7 +641,7 @@ export const CreateCourseModal: React.FC<CreateCourseModalProps> = ({
           </div>
 
           {/* Right Column: Settings & Create CTA */}
-          <div className="space-y-4 lg:col-span-5">
+          <div className="space-y-4 min-w-0 lg:col-span-5">
             <div className="space-y-5 card-figma p-5 dark:border-[#363344] dark:bg-[#272531]">
               <div>
                 <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#858D86]">
